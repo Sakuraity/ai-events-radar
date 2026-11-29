@@ -1,9 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
 import EventCard from "../components/EventCard.astro";
-import Insights from "../components/Insights.astro";
+import NotesTeaser from "../components/NotesTeaser.astro";
 import data from "../../data/events.json";
-import insights from "../../data/insights.json";
+import notesData from "../../data/notes.json";
 import {
   FORMAT_LABELS,
   TOPIC_ORDER,
@@ -15,8 +15,8 @@ import {
 const now = new Date();
 const grouped = groupEvents(data.events, now);
 const updated = formatUpdatedShort(data.last_updated);
+const notesUpdated = formatUpdatedShort(notesData.updated_at);
 const topicCounts = countByTopic(data.events);
-const eventTitles = new Map(data.events.map((event) => [event.id, event.title]));
 const formatOrder = ["Workshop", "Office Hours", "Webinar", "Roundtable", "Masterclass"];
 const formats = [...new Set(data.events.map((event) => event.format).filter(Boolean))];
 formats.sort((a, b) => {
@@ -24,6 +24,11 @@ formats.sort((a, b) => {
   const bi = formatOrder.indexOf(b);
   return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi) || a.localeCompare(b, "en");
 });
+const teaserNotes = [
+  notesData.notes.find((note) => note.id === "replay-is-the-business-model"),
+  notesData.notes.find((note) => note.id === "the-name-is-not-settled"),
+  notesData.notes.find((note) => note.id === "voice-is-the-new-scarcity"),
+].filter(Boolean);
 const description =
   "海外线上 AI 活动雷达：增长策略、品牌叙事、GTM，以及少量 AIGC / 创作。时间均为上海时间，并标明主讲人、价格和回放状态。";
 const pastTotal = grouped.past.length;
@@ -36,7 +41,7 @@ const pastTotal = grouped.past.length;
   skipLinks={[
     { href: "#filters", label: "跳到筛选" },
     { href: "#groups", label: "跳到活动列表" },
-    { href: "#insights", label: "跳到活动特征总结" },
+    { href: "#notes-teaser", label: "跳到 Notes 摘录" },
   ]}
 >
   <main class="page-main">
@@ -184,7 +189,7 @@ const pastTotal = grouped.past.length;
           </div>
         </section>
 
-        <Insights insights={insights} eventTitles={eventTitles} />
+        <NotesTeaser notes={teaserNotes} updatedAt={notesData.updated_at} updatedLabel={notesUpdated} />
 
         <section class="section-block" id="past">
           <h2 class="section-heading">

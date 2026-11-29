@@ -12,7 +12,7 @@ import "../styles/global.css";
 interface Props {
   title: string;
   description: string;
-  current?: "events" | "inspiration";
+  current?: "events" | "notes" | "inspiration";
   skipLinks?: Array<{ href: string; label: string }>;
 }
 
@@ -98,7 +98,7 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
 
         <nav class="nav-desktop" aria-label="站点导航">
           <a href="/" aria-current={current === "events" ? "page" : undefined}>活动 Events</a>
-          <a href="/#insights">观察 Notes</a>
+          <a href="/notes/" aria-current={current === "notes" ? "page" : undefined}>Notes</a>
           <a href="/inspiration/" aria-current={current === "inspiration" ? "page" : undefined}
             >灵感 Inspiration</a
           >
@@ -131,7 +131,7 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
       </div>
       <nav class="nav-mobile" aria-label="移动导航">
         <a href="/" aria-current={current === "events" ? "page" : undefined}>活动</a>
-        <a href="/#insights">观察</a>
+        <a href="/notes/" aria-current={current === "notes" ? "page" : undefined}>Notes</a>
         <a href="/inspiration/" aria-current={current === "inspiration" ? "page" : undefined}>灵感</a>
       </nav>
     </header>
@@ -154,7 +154,7 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
           <h4 class="footer-heading">Pages</h4>
           <ul>
             <li><a href="/">活动</a></li>
-            <li><a href="/#insights">观察</a></li>
+            <li><a href="/notes/">Notes</a></li>
             <li><a href="/inspiration/">灵感</a></li>
           </ul>
         </div>
@@ -162,6 +162,7 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
           <h4 class="footer-heading">Data</h4>
           <ul>
             <li><a href="/events.json">events.json</a></li>
+            <li><a href="/notes.json">notes.json</a></li>
             <li><a href="/insights.json">insights.json</a></li>
             <li><a href="/inspiration.json">inspiration.json</a></li>
             <li>

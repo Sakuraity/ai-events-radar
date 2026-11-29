@@ -2,17 +2,21 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import data from "../data/events.json" with { type: "json" };
 import insights from "../data/insights.json" with { type: "json" };
+import notes from "../data/notes.json" with { type: "json" };
 import inspiration from "../data/inspiration.json" with { type: "json" };
 import { containsBlockedTerm } from "./validate-inspiration.mjs";
 
 const html = readFileSync(new URL("../dist/index.html", import.meta.url), "utf8");
+const notesHtml = readFileSync(new URL("../dist/notes/index.html", import.meta.url), "utf8");
 const inspirationHtml = readFileSync(new URL("../dist/inspiration/index.html", import.meta.url), "utf8");
 const published = readFileSync(new URL("../dist/events.json", import.meta.url), "utf8");
 const publishedInsights = readFileSync(new URL("../dist/insights.json", import.meta.url), "utf8");
+const publishedNotes = readFileSync(new URL("../dist/notes.json", import.meta.url), "utf8");
 const publishedInspiration = readFileSync(new URL("../dist/inspiration.json", import.meta.url), "utf8");
 
 assert.equal(published, readFileSync(new URL("../data/events.json", import.meta.url), "utf8"));
 assert.equal(publishedInsights, readFileSync(new URL("../data/insights.json", import.meta.url), "utf8"));
+assert.equal(publishedNotes, readFileSync(new URL("../data/notes.json", import.meta.url), "utf8"));
 assert.equal(
   publishedInspiration,
   readFileSync(new URL("../data/inspiration.json", import.meta.url), "utf8"),
@@ -35,10 +39,11 @@ assert.match(html, /无回放/);
 assert.match(html, /活动页/);
 assert.match(html, /举办方/);
 assert.match(html, /内容标签/);
-assert.match(html, /活动特征总结/);
-assert.match(html, /初步观察/);
-assert.match(html, /id="insights"/);
-assert.match(html, /href="\/inspiration\/"/);
+assert.match(html, /id="notes-teaser"/);
+assert.match(html, /href="\/notes\/"/);
+assert.match(html, /打开 Notes 笔记本/);
+assert.doesNotMatch(html, /id="insights"/);
+assert.doesNotMatch(html, /活动特征总结/);
 assert.match(published, /"topics"/);
 assert.equal((html.match(/data-group="topic"/g) ?? []).length, 10);
 assert.doesNotMatch(html, /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
@@ -46,6 +51,8 @@ assert.doesNotMatch(html, /用户决定|mailto:/);
 assert.doesNotMatch(published, /用户决定|mailto:/);
 assert.doesNotMatch(publishedInsights, /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
 assert.doesNotMatch(publishedInsights, /mailto:/i);
+assert.doesNotMatch(publishedNotes, /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+assert.equal(containsBlockedTerm(publishedNotes), false);
 
 function decode(value) {
   return value
@@ -68,20 +75,17 @@ for (const event of data.events) {
   assert.ok(decoded.includes(JSON.stringify(event.topics)), `missing topics data: ${event.id}`);
 }
 
-for (const section of insights.sections) {
-  assert.ok(html.includes(`id="insight-${section.id}"`), `missing insight section: ${section.id}`);
-  assert.ok(decoded.includes(section.title), `missing insight title: ${section.title}`);
-  assert.ok(decoded.includes(section.summary), `missing insight summary: ${section.id}`);
-  for (const point of section.points) {
-    assert.ok(decoded.includes(point.text), `missing insight point: ${section.id}`);
-    for (const id of point.event_ids ?? []) {
-      assert.ok(html.includes(`href="#${id}"`), `missing insight event link: ${id}`);
-    }
-  }
+const teaserHooks = [
+  "同样是录了像，有人挂上官网，有人锁进会员库，有人只发邮件，三条路对应三种生意。",
+  "大家还在为它叫什么吵，说明谁也没拿到定义权。",
+  "AI 让内容变便宜之后，最贵的形容词变成了「有人味」。",
+];
+for (const hook of teaserHooks) {
+  assert.ok(decoded.includes(hook), `missing teaser hook: ${hook.slice(0, 20)}`);
 }
 
 const articles = html.match(/<article\b/g) ?? [];
-assert.equal(articles.length, data.events.length + insights.sections.length);
+assert.equal(articles.length, data.events.length);
 
 const schedules = [...html.matchAll(/data-schedule="([^"]*)"/g)];
 assert.equal(schedules.length, data.events.length);
@@ -91,11 +95,57 @@ for (const [, raw] of schedules) {
   assert.ok(schedule.every((session) => "start" in session && "date" in session && "label" in session));
 }
 
+const notesDecoded = decode(notesHtml);
+assert.match(notesHtml, /<h1>Notes<\/h1>/);
+assert.match(notesHtml, /这是一本观察笔记本，不是统计报表/);
+assert.match(notesHtml, /还在盯的问题/);
+assert.match(notesHtml, /href="\/"/);
+assert.match(notesHtml, /href="\/notes\/"/);
+assert.match(notesHtml, /数据概览/);
+assert.equal(containsBlockedTerm(notesHtml), false);
+assert.doesNotMatch(notesHtml, /[^@\s]+@[^@\s]+\.[^@\s]+/);
+
+for (const note of notes.notes) {
+  assert.ok(notesHtml.includes(`id="${note.id}"`), `missing note id: ${note.id}`);
+  assert.ok(notesDecoded.includes(note.title), `missing note title: ${note.title}`);
+  assert.ok(notesDecoded.includes(note.hook), `missing note hook: ${note.id}`);
+  assert.ok(notesDecoded.includes(note.body), `missing note body: ${note.id}`);
+  assert.ok(notesDecoded.includes(note.falsify), `missing falsify: ${note.id}`);
+  for (const item of note.evidence) {
+    assert.ok(notesDecoded.includes(item.fact), `missing evidence fact on ${note.id}`);
+    assert.ok(notesDecoded.includes(item.title), `missing evidence title on ${note.id}`);
+    if (item.event_id) {
+      assert.ok(
+        notesHtml.includes(`href="/#${item.event_id}"`) || notesHtml.includes(`href="/#${item.event_id}"`),
+        `missing event evidence link ${item.event_id}`,
+      );
+    } else {
+      assert.ok(notesHtml.includes(item.url), `missing external evidence url on ${note.id}`);
+    }
+  }
+  for (const tag of note.tags) {
+    assert.ok(notesDecoded.includes(tag), `missing tag ${tag} on ${note.id}`);
+  }
+}
+
+for (const question of notes.questions) {
+  assert.ok(notesDecoded.includes(question), `missing question: ${question.slice(0, 24)}`);
+}
+
+for (const section of insights.sections) {
+  assert.ok(notesHtml.includes(`id="insight-${section.id}"`), `missing archived insight: ${section.id}`);
+  assert.ok(notesDecoded.includes(section.title), `missing archived insight title: ${section.title}`);
+}
+
+const noteArticles = notesHtml.match(/<article\b[^>]*class="[^"]*note-card/g) ?? [];
+assert.equal(noteArticles.length, notes.notes.length);
+
 const inspirationDecoded = decode(inspirationHtml);
 assert.match(inspirationHtml, /产品社区与灵感模块观察/);
 assert.match(inspirationHtml, /最近变化/);
 assert.match(inspirationHtml, /跨产品模式/);
 assert.match(inspirationHtml, /href="\/"/);
+assert.match(inspirationHtml, /href="\/notes\/"/);
 assert.ok(inspirationDecoded.includes(inspiration.disclaimer), "missing disclaimer text");
 assert.match(inspirationHtml, /每周一、周四/);
 assert.equal(containsBlockedTerm(inspirationHtml), false);
@@ -204,5 +254,5 @@ const productArticles = inspirationHtml.match(/<article\b[^>]*class="[^"]*produc
 assert.equal(productArticles.length, inspiration.products.length);
 
 console.log(
-  `页面检查通过：${data.events.length} 场活动、${insights.sections.length} 节特征总结、${inspiration.products.length} 个灵感产品已写入 dist`,
+  `页面检查通过：${data.events.length} 场活动、${notes.notes.length} 条 Notes、${inspiration.products.length} 个灵感产品已写入 dist`,
 );

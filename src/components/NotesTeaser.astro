@@ -1,0 +1,36 @@
+---
+const { notes, updatedAt, updatedLabel } = Astro.props;
+---
+
+<section class="notes-teaser section-block" id="notes-teaser" aria-labelledby="notes-teaser-heading">
+  <div class="notes-teaser-head">
+    <div class="insights-title-row">
+      <h2 id="notes-teaser-heading">Notes</h2>
+      <span class="stamp">观察笔记</span>
+    </div>
+    <p class="notes-teaser-lede">
+      不做统计，只记活动页角落里的信号。每条都附依据；标「脑洞」的是推测。
+    </p>
+    <p class="insights-meta-line">
+      <span>更新于 <time datetime={updatedAt}>{updatedLabel}</time></span>
+    </p>
+  </div>
+  <ol class="notes-teaser-list">
+    {
+      notes.map((note) => (
+        <li>
+          <a href={`/notes/#${note.id}`}>
+            <span class="notes-teaser-kind">{note.kind}</span>
+            <span class="notes-teaser-hook">{note.hook}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+  <p class="notes-teaser-more">
+    <a class="arrow-link" href="/notes/">
+      打开 Notes 笔记本
+      <span class="ext-mark" aria-hidden="true">→</span>
+    </a>
+  </p>
+</section>

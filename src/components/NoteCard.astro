@@ -1,0 +1,79 @@
+---
+const { note } = Astro.props;
+const isSpeculation = note.kind === "脑洞";
+const evidenceCount = note.evidence.length;
+---
+
+<article
+  id={note.id}
+  class:list={["note-card", isSpeculation && "is-speculation"]}
+  data-kind={note.kind}
+  data-confidence={note.confidence}
+  data-tags={JSON.stringify(note.tags)}
+  data-search={`${note.title} ${note.hook} ${note.body} ${note.tags.join(" ")} ${note.kind}`.toLowerCase()}
+>
+  {
+    isSpeculation && (
+      <span class="note-ribbon" aria-hidden="true">
+        推测
+      </span>
+    )
+  }
+
+  <div class="note-card-head">
+    <div class="note-meta-row">
+      <span class="stamp stamp-sm">{note.kind}</span>
+      <span class:list={["note-confidence", `conf-${note.confidence}`]}>置信 {note.confidence}</span>
+      <button type="button" class="note-copy-link" data-note-id={note.id} aria-label={`复制链接：${note.title}`}>
+        复制链接
+      </button>
+    </div>
+    <h2 class="note-title">
+      <a href={`#${note.id}`}>{note.title}</a>
+    </h2>
+    <p class="note-hook">{note.hook}</p>
+    <button type="button" class="note-toggle" aria-expanded="false" data-note-toggle>
+      <span class="note-toggle-label">展开</span>
+      <span class="note-evidence-count">{evidenceCount} 条依据</span>
+    </button>
+  </div>
+
+  <div class="note-card-body" hidden>
+    <p class="note-body">{note.body}</p>
+
+    <h3 class="note-subhead">依据</h3>
+    <ul class="note-evidence-list">
+      {
+        note.evidence.map((item) => (
+          <li>
+            <p class="note-fact">{item.fact}</p>
+            <p class="note-source">
+              {item.event_id ? (
+                <a href={`/#${item.event_id}`} title={item.title}>
+                  {item.title}
+                </a>
+              ) : (
+                <a href={item.url} target="_blank" rel="noopener noreferrer">
+                  {item.title}
+                  <span class="ext-mark" aria-hidden="true">
+                    ↗
+                  </span>
+                  <span class="sr-only">（新窗口打开）</span>
+                </a>
+              )}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="note-falsify">
+      <h3 class="note-subhead">什么会推翻它</h3>
+      <p>{note.falsify}</p>
+    </div>
+
+    <ul class="note-tags" aria-label="标签">
+      {note.tags.map((tag) => <li>{tag}</li>)}
+    </ul>
+  </div>
+</article>

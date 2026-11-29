@@ -1,0 +1,213 @@
+---
+import Base from "../../layouts/Base.astro";
+import NoteCard from "../../components/NoteCard.astro";
+import notesData from "../../../data/notes.json";
+import insights from "../../../data/insights.json";
+import { formatUpdatedShort } from "../../lib/classify.mjs";
+
+const updated = formatUpdatedShort(notesData.updated_at);
+const kindCounts = Object.fromEntries(notesData.kinds.map((kind) => [kind, 0]));
+const confidenceCounts = { 高: 0, 中: 0, 低: 0 };
+const tagCounts = new Map();
+
+for (const note of notesData.notes) {
+  kindCounts[note.kind] = (kindCounts[note.kind] ?? 0) + 1;
+  confidenceCounts[note.confidence] = (confidenceCounts[note.confidence] ?? 0) + 1;
+  for (const tag of note.tags) {
+    tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+  }
+}
+
+const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh"));
+const description =
+  "海外线上 AI 活动观察笔记本：回放去向、报名门槛、讲台座位、时区与缺席信号。每条附依据；标脑洞的是推测。";
+---
+
+<Base
+  title="Notes · AI Events Radar"
+  description={description}
+  current="notes"
+  skipLinks={[
+    { href: "#filters", label: "跳到筛选" },
+    { href: "#notes-list", label: "跳到笔记列表" },
+    { href: "#open-questions", label: "跳到还在盯的问题" },
+  ]}
+>
+  <main class="page-main">
+    <header class="masthead">
+      <p class="meta-row">
+        <span class="meta-accent">观察笔记</span>
+        <span class="meta-rule" aria-hidden="true"></span>
+        <span
+          >{notesData.sample.event_count} 场活动 · {notesData.sample.session_count} 个场次 · 更新于{" "}
+          <time datetime={notesData.updated_at}>{updated}</time></span
+        >
+      </p>
+      <h1>Notes</h1>
+      <p class="slogan-line" aria-label="Observe, Speculate, Falsify">
+        <span class="slogan-word" style="animation-delay: 0s">Observe</span>
+        <span class="slogan-dot" aria-hidden="true">·</span>
+        <span class="slogan-word" style="animation-delay: 2.2s">Speculate</span>
+        <span class="slogan-dot" aria-hidden="true">·</span>
+        <span class="slogan-word" style="animation-delay: 4.4s">Falsify</span>
+      </p>
+      <p class="lede">{notesData.intro}</p>
+      <p class="disclaimer">这是一本观察笔记本，不是统计报表。</p>
+    </header>
+
+    <div class="page-body">
+      <div class="toolbar" id="filters">
+        <div class="toolbar-row">
+          <label class="search">
+            <span>搜索</span>
+            <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14z"></path>
+            </svg>
+            <input id="q" type="search" placeholder="标题、钩子、正文或标签" autocomplete="off" enterkeyhint="search" />
+          </label>
+
+          <div class="desktop-only segmented" role="group" aria-label="置信度">
+            <button type="button" data-group="confidence" data-value="all" aria-pressed="true">全部</button>
+            {
+              ["高", "中", "低"].map((level) => (
+                <button type="button" data-group="confidence" data-value={level} aria-pressed="false">
+                  {level}
+                  <span class="choice-count">{confidenceCounts[level]}</span>
+                </button>
+              ))
+            }
+          </div>
+
+          <button type="button" class="more-filters-btn desktop-only" id="more-filters-toggle" aria-expanded="false">
+            更多
+            <span class="filter-badge" id="more-filters-badge" hidden></span>
+          </button>
+          <button type="button" id="clear" hidden>清除筛选</button>
+        </div>
+
+        <fieldset class="filter-group notes-kind-row">
+          <legend>类型</legend>
+          <div class="choices">
+            <button type="button" data-group="kind" data-value="all" aria-pressed="true">全部</button>
+            {
+              notesData.kinds.map((kind) => (
+                <button type="button" data-group="kind" data-value={kind} aria-pressed="false">
+                  {kind}
+                  <span class="choice-count">{kindCounts[kind]}</span>
+                </button>
+              ))
+            }
+          </div>
+        </fieldset>
+
+        <div id="more-filters" hidden>
+          <fieldset class="filter-group mobile-filter-panel-only">
+            <legend>类型</legend>
+            <div class="choices">
+              <button type="button" data-group="kind" data-value="all" aria-pressed="true">全部</button>
+              {
+                notesData.kinds.map((kind) => (
+                  <button type="button" data-group="kind" data-value={kind} aria-pressed="false">
+                    {kind}
+                    <span class="choice-count">{kindCounts[kind]}</span>
+                  </button>
+                ))
+              }
+            </div>
+          </fieldset>
+          <fieldset class="filter-group mobile-filter-panel-only">
+            <legend>置信度</legend>
+            <div class="choices">
+              <button type="button" data-group="confidence" data-value="all" aria-pressed="true">全部</button>
+              {
+                ["高", "中", "低"].map((level) => (
+                  <button type="button" data-group="confidence" data-value={level} aria-pressed="false">
+                    {level}
+                    <span class="choice-count">{confidenceCounts[level]}</span>
+                  </button>
+                ))
+              }
+            </div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend>标签</legend>
+            <div class="choices">
+              <button type="button" data-group="tag" data-value="all" aria-pressed="true">全部</button>
+              {
+                tags.map(([tag, count]) => (
+                  <button type="button" data-group="tag" data-value={tag} aria-pressed="false">
+                    {tag}
+                    <span class="choice-count">{count}</span>
+                  </button>
+                ))
+              }
+            </div>
+          </fieldset>
+          <div class="filter-panel-actions">
+            <button type="button" class="filter-done" id="filter-done">完成</button>
+          </div>
+        </div>
+      </div>
+
+      <p id="summary" aria-live="polite">共 {notesData.notes.length} 条笔记</p>
+      <noscript>
+        <p class="noscript">筛选需要 JavaScript。下面仍列出全部笔记，可直接展开阅读。</p>
+      </noscript>
+
+      <div class="notes-list" id="notes-list">
+        {notesData.notes.map((note) => <NoteCard note={note} />)}
+        <p id="empty" hidden>没有符合条件的笔记。</p>
+      </div>
+
+      <section class="section-block questions-block" id="open-questions" aria-labelledby="questions-heading">
+        <h2 class="section-heading" id="questions-heading">还在盯的问题</h2>
+        <ol class="questions-list">
+          {notesData.questions.map((question) => <li>{question}</li>)}
+        </ol>
+      </section>
+
+      <details class="section-block insights-archive">
+        <summary>数据概览（旧版活动特征总结）</summary>
+        <p class="insights-disclaimer">{insights.disclaimer}</p>
+        <p class="insights-meta-line">
+          <span
+            >{insights.sample.event_count} 场活动{typeof insights.sample.session_count === "number"
+              ? ` · ${insights.sample.session_count} 场次`
+              : ""}</span
+          >
+          <span class="meta-rule" aria-hidden="true"></span>
+          <span>
+            <time datetime={insights.sample.date_range.start}>{insights.sample.date_range.start}</time>
+            {" – "}
+            <time datetime={insights.sample.date_range.end}>{insights.sample.date_range.end}</time>
+          </span>
+        </p>
+        <div class="insights-sections">
+          {
+            insights.sections.map((section) => (
+              <article class="insight-section" id={`insight-${section.id}`}>
+                <h3>{section.title}</h3>
+                <p class="insight-summary">{section.summary}</p>
+              </article>
+            ))
+          }
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <Fragment slot="footer-note">
+    <p class="footer-note">
+      本页只收录公开页面观察，不收录邮箱、密码或报名资料。标「脑洞」的条目是推测，并写明什么情况能推翻它。
+    </p>
+  </Fragment>
+
+  <script>
+    import { initNotes } from "../../scripts/notes.mjs";
+    initNotes();
+  </script>
+</Base>
