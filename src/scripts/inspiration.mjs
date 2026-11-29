@@ -19,6 +19,17 @@ function mountInspiration() {
   }));
 
   let state = readState();
+  let changelogExpanded = false;
+
+  const morePanel = document.querySelector("#more-filters");
+  const moreToggle = document.querySelector("#more-filters-toggle");
+  const mobileOpen = document.querySelector("#mobile-filter-open");
+  const filterDone = document.querySelector("#filter-done");
+  const showAllChangelog = document.querySelector("#show-all-changelog");
+
+  if (!isDefault(state) && morePanel) {
+    setMoreOpen(true);
+  }
 
   document.querySelector(".toolbar")?.addEventListener("click", (event) => {
     const choice = event.target.closest("button[data-group]");
@@ -30,15 +41,48 @@ function mountInspiration() {
     if (event.target.closest("#clear")) {
       state = { group: "all", status: "all", q: "" };
       apply();
+      return;
+    }
+    if (event.target.closest("#more-filters-toggle") || event.target.closest("#mobile-filter-open")) {
+      setMoreOpen(!(moreToggle?.getAttribute("aria-expanded") === "true"));
+      return;
+    }
+    if (event.target.closest("#filter-done")) {
+      setMoreOpen(false);
     }
   });
 
   document.querySelector("#q")?.addEventListener("input", (event) => {
     state = { ...state, q: event.target.value };
     apply();
+    if (state.q.trim()) {
+      const rect = groups.getBoundingClientRect();
+      if (rect.top > window.innerHeight * 0.6 || rect.bottom < 0) {
+        groups.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
   });
 
+  showAllChangelog?.addEventListener("click", () => {
+    changelogExpanded = true;
+    for (const item of document.querySelectorAll(".changelog-overflow")) {
+      item.hidden = false;
+      item.classList.remove("changelog-overflow");
+    }
+    showAllChangelog.hidden = true;
+  });
+
+  if (mobileOpen) mobileOpen.hidden = false;
+
   apply();
+
+  function setMoreOpen(open) {
+    if (!morePanel) return;
+    morePanel.hidden = !open;
+    morePanel.classList.toggle("is-open", open);
+    if (moreToggle) moreToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    if (mobileOpen) mobileOpen.setAttribute("aria-expanded", open ? "true" : "false");
+  }
 
   function apply() {
     const counts = new Map();
@@ -78,7 +122,31 @@ function mountInspiration() {
     if (input && input.value !== state.q) input.value = state.q;
     const clear = document.querySelector("#clear");
     if (clear) clear.hidden = isDefault(state);
+
+    updateFilterBadges(state);
     writeState(state);
+  }
+}
+
+function updateFilterBadges(state) {
+  let n = 0;
+  if (state.group !== "all") n += 1;
+  if (state.status !== "all") n += 1;
+  const badge = document.getElementById("more-filters-badge");
+  const mobileBadge = document.getElementById("mobile-filter-badge");
+  for (const el of [badge, mobileBadge]) {
+    if (!el) continue;
+    if (n > 0) {
+      el.hidden = false;
+      el.textContent = String(n);
+    } else {
+      el.hidden = true;
+    }
+  }
+  const moreToggle = document.getElementById("more-filters-toggle");
+  if (moreToggle) {
+    const label = n > 0 ? `分组 / 状态 · ${n}` : "分组 / 状态";
+    moreToggle.childNodes[0].textContent = label;
   }
 }
 

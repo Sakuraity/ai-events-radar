@@ -202,7 +202,11 @@ export function groupEvents(events, now) {
     else past.push(item);
   }
   upcoming.sort((a, b) => a.sortKey - b.sortKey || byTitle(a, b));
-  past.sort((a, b) => b.sortKey - a.sortKey || byTitle(a, b));
+  past.sort((a, b) => {
+    const ar = a.event.replay?.status === "replay_available" ? 0 : 1;
+    const br = b.event.replay?.status === "replay_available" ? 0 : 1;
+    return ar - br || b.sortKey - a.sortKey || byTitle(a, b);
+  });
   return {
     upcoming: upcoming.map((item) => item.event),
     past: past.map((item) => item.event),
@@ -231,6 +235,31 @@ export function formatSession(session) {
   const dateLine = `${part.year}年${Number(part.month)}月${Number(part.day)}日 ${weekday}`;
   const timeLine = session.start ? `${part.hour}:${part.minute}` : session.label;
   return { dateLine, timeLine, sleep: isSleepSession(session) };
+}
+
+/** Compact date rail: `12/1` + `周二 18:30`. */
+export function formatDateRail(session) {
+  const instant = session.start
+    ? new Date(session.start)
+    : new Date(`${session.date}T12:00:00+08:00`);
+  const part = shanghaiParts(instant);
+  const weekday = new Intl.DateTimeFormat("zh-CN", {
+    timeZone: "Asia/Shanghai",
+    weekday: "short",
+  }).format(instant);
+  const md = `${Number(part.month)}/${Number(part.day)}`;
+  const clock = session.start ? `${part.hour}:${part.minute}` : session.label || "";
+  return {
+    md,
+    weekday,
+    clock,
+    line: clock ? `${weekday} ${clock}` : weekday,
+  };
+}
+
+export function formatUpdatedShort(iso) {
+  const part = shanghaiParts(new Date(iso));
+  return `${part.year}年${Number(part.month)}月${Number(part.day)}日 ${part.hour}:${part.minute}`;
 }
 
 /** 还没开始：当天写「今天」，之后写「x 天后」。开始时间一到就写「已结束」。 */

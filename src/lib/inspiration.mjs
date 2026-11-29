@@ -41,6 +41,15 @@ export function formatDateZh(date) {
   return `${year}年${Number(month)}月${Number(day)}日`;
 }
 
+export function hostnameOf(url) {
+  if (typeof url !== "string" || !url) return "";
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+}
+
 export function searchBlob(product) {
   const parts = [
     product.name,

@@ -1,40 +1,43 @@
 ---
-import { formatUpdated } from "../lib/classify.mjs";
+import { formatUpdatedShort } from "../lib/classify.mjs";
 
 const { insights, eventTitles } = Astro.props;
-const updated = formatUpdated(insights.last_updated);
+const updated = formatUpdatedShort(insights.last_updated);
 const { sample } = insights;
 ---
 
-<section class="insights" id="insights" aria-labelledby="insights-heading">
+<section class="insights section-block" id="insights" aria-labelledby="insights-heading">
   <div class="insights-head">
     <div class="insights-title-row">
       <h2 id="insights-heading">活动特征总结</h2>
-      <span class="insights-badge">初步观察</span>
+      <span class="stamp">初步观察</span>
     </div>
     <p class="insights-disclaimer">{insights.disclaimer}</p>
-    <dl class="insights-meta">
-      <div>
-        <dt>样本规模</dt>
-        <dd>
-          {sample.event_count} 场活动
-          {typeof sample.session_count === "number" ? ` · ${sample.session_count} 场次` : ""}
-        </dd>
-      </div>
-      <div>
-        <dt>日期范围</dt>
-        <dd>
-          <time datetime={sample.date_range.start}>{sample.date_range.start}</time>
-          {" – "}
-          <time datetime={sample.date_range.end}>{sample.date_range.end}</time>
-        </dd>
-      </div>
-      <div>
-        <dt>观察更新</dt>
-        <dd><time datetime={insights.last_updated}>{updated}</time></dd>
-      </div>
-    </dl>
-    {sample.note && <p class="insights-note">{sample.note}</p>}
+    <p class="insights-meta-line">
+      <span
+        >{sample.event_count} 场活动{typeof sample.session_count === "number"
+          ? ` · ${sample.session_count} 场次`
+          : ""}</span
+      >
+      <span class="meta-rule" aria-hidden="true"></span>
+      <span>
+        <time datetime={sample.date_range.start}>{sample.date_range.start}</time>
+        {" – "}
+        <time datetime={sample.date_range.end}>{sample.date_range.end}</time>
+      </span>
+      <span class="meta-rule" aria-hidden="true"></span>
+      <span>更新于 <time datetime={insights.last_updated}>{updated}</time></span>
+    </p>
+    {
+      sample.note && (
+        <details class="notes">
+          <summary>口径说明</summary>
+          <div class="notes-body">
+            <p class="insights-note">{sample.note}</p>
+          </div>
+        </details>
+      )
+    }
   </div>
 
   <nav class="insights-toc" aria-label="总结小节">
@@ -51,25 +54,47 @@ const { sample } = insights;
         <article class="insight-section" id={`insight-${section.id}`}>
           <h3>{section.title}</h3>
           <p class="insight-summary">{section.summary}</p>
-          <ul class="insight-points">
-            {section.points.map((point) => (
-              <li>
-                <p>{point.text}</p>
-                {point.event_ids?.length > 0 && (
-                  <p class="insight-examples">
-                    <span class="k">例证</span>
-                    <span class="insight-links">
-                      {point.event_ids.map((id) => (
-                        <a href={`#${id}`} title={eventTitles.get(id) ?? id}>
-                          {eventTitles.get(id) ?? id}
-                        </a>
-                      ))}
-                    </span>
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
+          <details class="notes">
+            <summary>展开 {section.points.length} 条观察</summary>
+            <ul class="insight-points">
+              {section.points.map((point) => {
+                const ids = point.event_ids ?? [];
+                const shown = ids.slice(0, 3);
+                const rest = ids.slice(3);
+                return (
+                  <li>
+                    <p>{point.text}</p>
+                    {ids.length > 0 && (
+                      <p class="insight-examples">
+                        <span>例证：</span>
+                        {shown.map((id, index) => (
+                          <>
+                            {index > 0 && "、"}
+                            <a href={`#${id}`} title={eventTitles.get(id) ?? id}>
+                              {eventTitles.get(id) ?? id}
+                            </a>
+                          </>
+                        ))}
+                        {rest.length > 0 && (
+                          <>
+                            {"、等 "}
+                            {ids.length} 场
+                            <span class="sr-only">
+                              {rest.map((id) => (
+                                <a href={`#${id}`} title={eventTitles.get(id) ?? id}>
+                                  {eventTitles.get(id) ?? id}
+                                </a>
+                              ))}
+                            </span>
+                          </>
+                        )}
+                      </p>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
         </article>
       ))
     }

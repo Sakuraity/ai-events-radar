@@ -1,0 +1,191 @@
+---
+import "@fontsource/eb-garamond/400.css";
+import "@fontsource/eb-garamond/500.css";
+import "@fontsource/eb-garamond/700.css";
+import "@fontsource/eb-garamond/400-italic.css";
+import "@fontsource/noto-serif-sc/400.css";
+import "@fontsource/noto-serif-sc/700.css";
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/600.css";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  current?: "events" | "inspiration";
+  skipLinks?: Array<{ href: string; label: string }>;
+}
+
+const { title, description, current = "events", skipLinks = [] } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <noscript>
+      <style>
+        .past-overflow,
+        .changelog-overflow {
+          display: revert !important;
+        }
+        .show-more-wrap {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#EEEEE6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      (function applyTheme() {
+        const theme =
+          typeof localStorage !== "undefined" && localStorage.getItem("theme")
+            ? localStorage.getItem("theme")
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.classList.toggle("dark", theme === "dark");
+        try {
+          localStorage.setItem("theme", theme);
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body class="site-body">
+    {
+      skipLinks.length > 0 && (
+        <nav class="skip-nav" aria-label="跳过导航">
+          {skipLinks.map((link) => (
+            <a class="skip" href={link.href}>
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      )
+    }
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="brand-lockup" href="/">
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+            <circle cx="24" cy="24" r="10" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+            <circle cx="24" cy="24" r="2.2" fill="currentColor"></circle>
+            <path
+              d="M24 24 L36.5 14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"></path>
+          </svg>
+          <span class="brand-name">AI Events Radar</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="站点导航">
+          <a href="/" aria-current={current === "events" ? "page" : undefined}>活动 Events</a>
+          <a href="/#insights">观察 Notes</a>
+          <a href="/inspiration/" aria-current={current === "inspiration" ? "page" : undefined}
+            >灵感 Inspiration</a
+          >
+        </nav>
+
+        <div class="header-tools">
+          <button type="button" class="filter-trigger mobile-only" id="mobile-filter-open" hidden>
+            筛选
+            <span class="filter-badge" id="mobile-filter-badge" hidden></span>
+          </button>
+          <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深色模式">
+            <svg class="icon-sun" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+              ></path>
+            </svg>
+            <svg class="icon-moon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <nav class="nav-mobile" aria-label="移动导航">
+        <a href="/" aria-current={current === "events" ? "page" : undefined}>活动</a>
+        <a href="/#insights">观察</a>
+        <a href="/inspiration/" aria-current={current === "inspiration" ? "page" : undefined}>灵感</a>
+      </nav>
+    </header>
+
+    <slot />
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="footer-col">
+          <p class="footer-brand">AI Events Radar</p>
+          <p class="footer-tagline">海外线上 AI 活动与产品灵感观察，持续更新。</p>
+          <p class="footer-byline">
+            <a href="https://kangyuan.me/" target="_blank" rel="noopener noreferrer">
+              by Kangyuan <span aria-hidden="true">↗</span>
+              <span class="sr-only">（新窗口打开）</span>
+            </a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Pages</h4>
+          <ul>
+            <li><a href="/">活动</a></li>
+            <li><a href="/#insights">观察</a></li>
+            <li><a href="/inspiration/">灵感</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Data</h4>
+          <ul>
+            <li><a href="/events.json">events.json</a></li>
+            <li><a href="/insights.json">insights.json</a></li>
+            <li><a href="/inspiration.json">inspiration.json</a></li>
+            <li>
+              <a href="https://github.com/Sakuraity/ai-events-radar" target="_blank" rel="noopener noreferrer"
+                >源代码 <span class="sr-only">（新窗口打开）</span></a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col-end">
+          <slot name="footer-note" />
+          <p class="footer-meta"><span>MIT</span> · <span>© 2026</span></p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function initThemeToggle() {
+        const btn = document.getElementById("theme-toggle");
+        if (!btn || btn.dataset.initialized) return;
+        btn.addEventListener("click", () => {
+          const root = document.documentElement;
+          const next = root.classList.contains("dark") ? "light" : "dark";
+          root.classList.toggle("dark", next === "dark");
+          try {
+            localStorage.setItem("theme", next);
+          } catch (_) {}
+        });
+        btn.dataset.initialized = "true";
+      }
+      initThemeToggle();
+    </script>
+  </body>
+</html>

@@ -1,5 +1,5 @@
 ---
-import { STATUS_CLASS, STATUS_LABELS, SPOTLIGHT_LABELS } from "../lib/inspiration.mjs";
+import { STATUS_CLASS, STATUS_LABELS, SPOTLIGHT_LABELS, hostnameOf } from "../lib/inspiration.mjs";
 import { searchBlob } from "../lib/inspiration.mjs";
 
 const { product, groupName } = Astro.props;
@@ -17,6 +17,19 @@ const unconfirmed = Array.isArray(product.unconfirmed) ? product.unconfirmed : [
 function spotlightLabel(key) {
   return SPOTLIGHT_LABELS[key] ?? key;
 }
+
+function moduleTone(status) {
+  if (status === "active") return "";
+  if (status === "changed") return "is-wait";
+  return "is-none";
+}
+
+const hintParts = [
+  "内容类型",
+  "来源",
+  examples.length > 0 ? `示例 ${examples.length}` : null,
+  unconfirmed.length > 0 ? `待确认 ${unconfirmed.length}` : null,
+].filter(Boolean);
 ---
 
 <article
@@ -27,248 +40,259 @@ function spotlightLabel(key) {
   data-name={product.name}
   data-search={searchBlob(product).replaceAll("\n", " ")}
 >
-  <div class="product-head">
+  <p class="product-kicker">
+    <span>{groupName}</span>
+    <span class="meta-rule" aria-hidden="true"></span>
+    <span>证据：{product.evidence}</span>
+  </p>
+
+  <div class="product-head-row">
     <h3>{product.name}</h3>
-    <p class="value-line">
-      <span class:list={["pill", statusClass]}>{statusLabel}</span>
-      <span class="meta-chip">{groupName}</span>
-      <span class="meta-chip">id：{product.id}</span>
-      <span class="meta-chip">group_id：{product.group_id}</span>
-      <span class="meta-chip">证据：{product.evidence}</span>
-    </p>
+    <span class:list={["pill", statusClass]}>{statusLabel}</span>
   </div>
 
-  {product.profile && <p class="profile blurb">{product.profile}</p>}
+  {product.profile && <p class="profile">{product.profile}</p>}
 
-  {product.status_note && (
-    <div class="fact">
-      <span class="k">状态说明</span>
-      <p class="blurb">{product.status_note}</p>
-    </div>
-  )}
-
-  {product.evidence_note && (
-    <div class="fact">
-      <span class="k">证据补充</span>
-      <p class="blurb">{product.evidence_note}</p>
-    </div>
-  )}
-
-  <div class="fact">
-    <span class="k">模块</span>
-    <ul class="module-list">
-      {product.modules.map((module) => (
-        <li class:list={["module-item", `is-${STATUS_CLASS[module.status] ?? "active"}`]}>
-          <p class="module-title">
-            {module.url ? (
-              <a href={module.url} target="_blank" rel="noopener noreferrer">
-                {module.name}
-                <span class="sr-only">（新窗口打开）</span>
-              </a>
-            ) : (
-              <span>{module.name}</span>
-            )}
-            <span class="meta-chip">{module.kind}</span>
-            <span class:list={["pill", STATUS_CLASS[module.status] ?? "active"]}>
-              {STATUS_LABELS[module.status] ?? module.status}
+  <div class="module-pills">
+    {
+      product.modules.map((module) =>
+        module.url ? (
+          <a
+            class:list={["module-pill", moduleTone(module.status)]}
+            href={module.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            title={module.kind}
+          >
+            <span class="dot" aria-hidden="true" />
+            <span>{module.name}</span>
+            <span class="host">{hostnameOf(module.url)}</span>
+            <span class="ext-mark" aria-hidden="true">↗</span>
+            <span class="sr-only">
+              {module.kind}（新窗口打开）
             </span>
-          </p>
-          {module.url && (
-            <p class="url-line">
-              <a href={module.url} target="_blank" rel="noopener noreferrer">
-                {module.url}
-                <span class="sr-only">（新窗口打开）</span>
-              </a>
-            </p>
-          )}
-          {!module.url && <p class="muted-line">无公开直链</p>}
-          {module.status_note && <p class="blurb">{module.status_note}</p>}
-        </li>
-      ))}
-    </ul>
-  </div>
-
-  <div class="fact">
-    <span class="k">入口位置</span>
-    <p class="blurb">{product.placement || "（空）"}</p>
-  </div>
-
-  <div class="fact">
-    <span class="k">内容类型</span>
-    <p class="blurb">{product.content_types || "（空）"}</p>
-  </div>
-
-  <div class="fact">
-    <span class="k">内容来源</span>
-    <p class="blurb">{product.content_source || "（空）"}</p>
-  </div>
-
-  <div class="fact">
-    <span class="k">组织方式</span>
-    <p class="blurb">{product.organization || "（空）"}</p>
-  </div>
-
-  <div class="fact">
-    <span class="k">互动机制</span>
-    <p class="blurb">{product.interaction || "（空）"}</p>
-  </div>
-
-  {typeof product.rewards === "string" && product.rewards && (
-    <div class="fact">
-      <span class="k">激励权益</span>
-      <p class="blurb">{product.rewards}</p>
-    </div>
-  )}
-
-  <div class="fact">
-    <span class="k">转化路径</span>
-    <p class="blurb">{product.conversion || "（空）"}</p>
-  </div>
-
-  {typeof product.scale === "string" && product.scale && (
-    <div class="fact">
-      <span class="k">规模</span>
-      <p class="blurb">{product.scale}</p>
-    </div>
-  )}
-
-  {typeof product.update_cadence === "string" && product.update_cadence && (
-    <div class="fact">
-      <span class="k">更新节奏</span>
-      <p class="blurb">{product.update_cadence}</p>
-    </div>
-  )}
-
-  <div class="fact">
-    <span class="k">近期变化</span>
-    <p class="blurb">{product.recent_updates || "（空）"}</p>
-  </div>
-
-  {examples.length > 0 && (
-    <div class="fact">
-      <span class="k">具体条目</span>
-      <ul class="example-list">
-        {examples.map((example) => (
-          <li class="example-item">
-            <p class="example-title">
-              {example.url ? (
-                <a href={example.url} target="_blank" rel="noopener noreferrer">
-                  {example.title}
-                  <span class="sr-only">（新窗口打开）</span>
-                </a>
-              ) : (
-                <span>{example.title}</span>
-              )}
-            </p>
-            {example.url && (
-              <p class="url-line">
-                <a href={example.url} target="_blank" rel="noopener noreferrer">
-                  {example.url}
-                  <span class="sr-only">（新窗口打开）</span>
-                </a>
-              </p>
-            )}
-            {example.note && <p class="blurb">{example.note}</p>}
-          </li>
-        ))}
-      </ul>
-    </div>
-  )}
-
-  {unconfirmed.length > 0 && (
-    <div class="fact">
-      <span class="k">待确认</span>
-      <ul class="unconfirmed-list">
-        {unconfirmed.map((item) => (
-          <li class="blurb">{item}</li>
-        ))}
-      </ul>
-    </div>
-  )}
-
-  <div class="fact">
-    <span class="k">首次记录</span>
-    <p><time datetime={product.first_seen}>{product.first_seen}</time></p>
-  </div>
-
-  <div class="fact">
-    <span class="k">最近核对</span>
-    <p><time datetime={product.last_checked}>{product.last_checked}</time></p>
-  </div>
-
-  <div class="fact">
-    <span class="k">来源</span>
-    <ul class="source-list">
-      {product.sources.map((source) => (
-        <li>
-          <a href={source.url} target="_blank" rel="noopener noreferrer">
-            {source.label}
-            <span class="sr-only">（新窗口打开）</span>
           </a>
-          <p class="url-line">
-            <a href={source.url} target="_blank" rel="noopener noreferrer">
-              {source.url}
-              <span class="sr-only">（新窗口打开）</span>
-            </a>
-          </p>
-        </li>
-      ))}
-    </ul>
+        ) : (
+          <span class:list={["module-pill", moduleTone(module.status)]} title={module.kind}>
+            <span class="dot" aria-hidden="true" />
+            <span>{module.name}</span>
+            <span class="sr-only">{module.kind}</span>
+          </span>
+        ),
+      )
+    }
   </div>
 
-  {product.notes && (
-    <details class="notes" open>
-      <summary>备注</summary>
-      <p class="blurb">{product.notes}</p>
-    </details>
-  )}
+  <div class="fact-grid">
+    <div class="fact-cell">
+      <span class="k">入口位置</span>
+      <p class="v">{product.placement || "（空）"}</p>
+    </div>
+    <div class="fact-cell">
+      <span class="k">组织方式</span>
+      <p class="v">{product.organization || "（空）"}</p>
+    </div>
+    <div class="fact-cell">
+      <span class="k">互动机制</span>
+      <p class="v">{product.interaction || "（空）"}</p>
+    </div>
+    <div class="fact-cell">
+      <span class="k">转化路径</span>
+      <p class="v">{product.conversion || "（空）"}</p>
+    </div>
+  </div>
 
-  {hasSpotlight && (
-    <details class="notes spotlight" open>
-      <summary>补充观察（spotlight）</summary>
-      <div class="spotlight-body">
-        {spotlightEntries.map(([key, value]) => (
-          <div class="fact fact-stack">
-            <span class="k">{spotlightLabel(key)} <span class="field-key">{key}</span></span>
-            <p class="blurb">{value}</p>
+  <details class="notes">
+    <summary>
+      <span>完整记录</span>
+      <span class="expand-hint">{hintParts.join(" · ")}</span>
+    </summary>
+    <div class="expand-block">
+      <div>
+        <span class="k">内容类型</span>
+        <p class="v">{product.content_types || "（空）"}</p>
+      </div>
+      <div>
+        <span class="k">内容来源</span>
+        <p class="v">{product.content_source || "（空）"}</p>
+      </div>
+      {
+        typeof product.rewards === "string" && product.rewards && (
+          <div>
+            <span class="k">激励权益</span>
+            <p class="v">{product.rewards}</p>
           </div>
-        ))}
-        {scoringRules.length > 0 && (
-          <div class="fact fact-stack">
-            <span class="k">{spotlightLabel("scoring_rules")} <span class="field-key">scoring_rules</span></span>
-            <div class="score-table-wrap">
-              <table class="score-table">
-                <thead>
-                  <tr>
-                    <th scope="col">action</th>
-                    <th scope="col">score</th>
-                    <th scope="col">credit</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {scoringRules.map((rule) => (
-                    <tr>
-                      <td>{rule.action}</td>
-                      <td>{rule.score}</td>
-                      <td>{rule.credit}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+        )
+      }
+      {
+        typeof product.scale === "string" && product.scale && (
+          <div>
+            <span class="k">规模</span>
+            <p class="v">{product.scale}</p>
+          </div>
+        )
+      }
+      {
+        typeof product.update_cadence === "string" && product.update_cadence && (
+          <div>
+            <span class="k">更新节奏</span>
+            <p class="v">{product.update_cadence}</p>
+          </div>
+        )
+      }
+      <div>
+        <span class="k">近期变化</span>
+        <p class="v">{product.recent_updates || "（空）"}</p>
+      </div>
+      {
+        product.status_note && (
+          <div>
+            <span class="k">状态说明</span>
+            <p class="v">{product.status_note}</p>
+          </div>
+        )
+      }
+      {
+        product.evidence_note && (
+          <div>
+            <span class="k">证据补充</span>
+            <p class="v">{product.evidence_note}</p>
+          </div>
+        )
+      }
+      {
+        product.modules.some((m) => m.status_note) && (
+          <div>
+            <span class="k">模块说明</span>
+            <ul class="module-note-list">
+              {product.modules
+                .filter((m) => m.status_note)
+                .map((module) => (
+                  <li class="blurb">
+                    <strong>{module.name}</strong> — {module.status_note}
+                  </li>
+                ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        hasSpotlight && (
+          <div>
+            <span class="k">补充观察</span>
+            <div class="expand-block">
+              {spotlightEntries.map(([key, value]) => (
+                <div>
+                  <span class="k">{spotlightLabel(key)}</span>
+                  <p class="v">{value}</p>
+                </div>
+              ))}
+              {scoringRules.length > 0 && (
+                <div>
+                  <span class="k">{spotlightLabel("scoring_rules")}</span>
+                  <div class="score-table-wrap">
+                    <table class="score-table">
+                      <thead>
+                        <tr>
+                          <th scope="col">action</th>
+                          <th scope="col">score</th>
+                          <th scope="col">credit</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {scoringRules.map((rule) => (
+                          <tr>
+                            <td>{rule.action}</td>
+                            <td>{rule.score}</td>
+                            <td>{rule.credit}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )}
+              {observations.length > 0 && (
+                <div>
+                  <span class="k">{spotlightLabel("observations")}</span>
+                  <ul class="observation-list">
+                    {observations.map((item) => (
+                      <li class="blurb">{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           </div>
-        )}
-        {observations.length > 0 && (
-          <div class="fact fact-stack">
-            <span class="k">{spotlightLabel("observations")} <span class="field-key">observations</span></span>
-            <ul class="observation-list">
-              {observations.map((item) => (
+        )
+      }
+      {
+        examples.length > 0 && (
+          <div>
+            <span class="k">示例</span>
+            <ul class="example-list">
+              {examples.map((example) => (
+                <li>
+                  {example.url ? (
+                    <a class="host-link" href={example.url} target="_blank" rel="noopener noreferrer">
+                      <span>{example.title}</span>
+                      <span class="host">{hostnameOf(example.url)}</span>
+                      <span class="ext-mark" aria-hidden="true">↗</span>
+                      <span class="sr-only">（新窗口打开）</span>
+                    </a>
+                  ) : (
+                    <span>{example.title}</span>
+                  )}
+                  {example.note && <p class="blurb">{example.note}</p>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        unconfirmed.length > 0 && (
+          <div>
+            <span class="k">待确认</span>
+            <ul class="unconfirmed-list">
+              {unconfirmed.map((item) => (
                 <li class="blurb">{item}</li>
               ))}
             </ul>
           </div>
-        )}
+        )
+      }
+      <div>
+        <span class="k">首次记录</span>
+        <p class="v"><time datetime={product.first_seen}>{product.first_seen}</time></p>
       </div>
-    </details>
-  )}
+      <div>
+        <span class="k">最近核对</span>
+        <p class="v"><time datetime={product.last_checked}>{product.last_checked}</time></p>
+      </div>
+      <div>
+        <span class="k">来源</span>
+        <ul class="source-list">
+          {product.sources.map((source) => (
+            <li>
+              <a class="host-link" href={source.url} target="_blank" rel="noopener noreferrer">
+                <span>{source.label}</span>
+                <span class="host">{hostnameOf(source.url)}</span>
+                <span class="ext-mark" aria-hidden="true">↗</span>
+                <span class="sr-only">（新窗口打开）</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      {
+        product.notes && (
+          <div>
+            <span class="k">备注</span>
+            <p class="v">{product.notes}</p>
+          </div>
+        )
+      }
+    </div>
+  </details>
 </article>

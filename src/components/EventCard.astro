@@ -4,6 +4,7 @@ import {
   LINK_GROUP_ORDER,
   REPLAY_LABELS,
   TAG_LABELS,
+  formatDateRail,
   formatLabel,
   formatPrice,
   formatSession,
@@ -15,7 +16,7 @@ import {
   isSleepSession,
 } from "../lib/classify.mjs";
 
-const { event, now, group } = Astro.props;
+const { event, now, group, pastIndex = 0 } = Astro.props;
 const price = formatPrice(event.price);
 const sleep = sleepCoverage(event.schedule);
 const scheduleData = JSON.stringify(
@@ -29,6 +30,7 @@ const linkGroups = LINK_GROUP_ORDER.map((type) => ({
   label: LINK_GROUP_LABELS[type],
   links: (event.links ?? []).filter((link) => link.type === type),
 })).filter((entry) => entry.links.length > 0);
+const eventPage = (event.links ?? []).find((link) => link.type === "event");
 const replayClass = {
   upcoming: "upcoming",
   awaiting_replay: "awaiting",
@@ -36,16 +38,40 @@ const replayClass = {
   no_replay: "none",
 }[event.replay.status];
 
+const nextSession =
+  event.schedule.find((session) => relativeWhen(session, now) !== "已结束") ?? event.schedule[0];
+const rail = formatDateRail(nextSession);
+const rel = relativeWhen(nextSession, now);
+const nextTiming = formatTiming(nextSession);
+
+const speakers = event.speakers ?? [];
+const speakerPreview = speakers.slice(0, 3);
+const speakerExtra = speakers.length - speakerPreview.length;
+
+const topicText = (event.topics ?? []).join(" · ");
+const formatText = formatLabel(event.format);
+const tagLabels = (event.tags ?? []).map((tag) => TAG_LABELS[tag] ?? tag);
+const hasNotesBlock =
+  Boolean(event.notes) || event.schedule.length > 1 || speakers.length > 3 || Boolean(event.summary);
+
 function relativeClass(text) {
   if (text === "已结束") return "is-past";
   if (text === "今天") return "is-today";
   return "is-future";
 }
+
+const isPast = group === "past";
+const pastOverflow = isPast && pastIndex >= 8;
+const pastRail = formatDateRail(event.schedule[event.schedule.length - 1] ?? nextSession);
 ---
 
 <article
   id={event.id}
-  class:list={["card", group === "upcoming" ? "is-upcoming" : "is-past"]}
+  class:list={[
+    "card",
+    isPast ? "is-past" : "is-upcoming",
+    pastOverflow ? "past-overflow" : null,
+  ]}
   data-title={event.title}
   data-price={event.price.type}
   data-replay={event.replay.status}
@@ -54,152 +80,299 @@ function relativeClass(text) {
   data-search={searchBlob(event).replaceAll("\n", " ")}
   data-schedule={scheduleData}
 >
-  <h3>{event.title}</h3>
-  {event.topics?.length > 0 && (
-    <p class="topics">
-      {event.topics.map((topic) => (
-        <span>{topic}</span>
-      ))}
-    </p>
-  )}
-  {event.tags?.length > 0 && (
-    <p class="tags">
-      {event.tags.map((tag) => (
-        <span>{TAG_LABELS[tag] ?? tag}</span>
-      ))}
-    </p>
-  )}
-
-  {event.host && (
-    <div class="fact">
-      <span class="k">举办方</span>
-      <p>{event.host}</p>
-    </div>
-  )}
-
-  {event.speakers?.length > 0 && (
-    <div class="fact">
-      <span class="k">主讲人</span>
-      <ul class="people">
-        {event.speakers.map((speaker) => (
-          <li>
-            <span class="name">{speaker.name}</span>
-            {speaker.title && <span class="role">{speaker.title}</span>}
-          </li>
-        ))}
-      </ul>
-    </div>
-  )}
-
-  <div class="fact">
-    <span class="k">开始</span>
-    <div class="schedule-block">
-      <p class="tz">
-        <span>上海时间</span>
-        {event.schedule.length > 1 && <span>共 {event.schedule.length} 场</span>}
-        {sleep === "all" && (
-          <span class="badge sleep" title="上海时间 00:00 至 08:00 之间开始（不含 08:00）">熬夜场</span>
-        )}
-      </p>
-      <ol class="sessions">
-        {event.schedule.map((session) => {
-          const formatted = formatSession(session);
-          const rel = relativeWhen(session, now);
-          const timing = formatTiming(session);
-          return (
-            <li class:list={["session", { "is-done": rel === "已结束" }]}>
-              <p class="when-line">
-                <time datetime={session.start ?? session.date}>
-                  {formatted.dateLine} {formatted.timeLine}
-                </time>
-                <span
-                  class:list={["rel", relativeClass(rel)]}
-                  data-start={session.start ?? undefined}
-                  data-date={session.date}
-                  data-label={session.label ?? undefined}
-                >
-                  {rel}
-                </span>
-                {sleep === "some" && isSleepSession(session) && (
-                  <span class="badge sleep" title="上海时间 00:00 至 08:00 之间开始（不含 08:00）">熬夜场</span>
+  {
+    isPast ? (
+      <>
+        <div class="past-row">
+          <span class="past-date">{pastRail.md}</span>
+          <details class="past-title">
+            <summary>{event.title}</summary>
+            <div class="past-details">
+              {topicText && (
+                <p class="card-kicker">
+                  <span class="topics-text">{topicText}</span>
+                  {formatText && (
+                    <>
+                      <span class="meta-rule" aria-hidden="true" />
+                      <span>{formatText}</span>
+                    </>
+                  )}
+                </p>
+              )}
+              {event.host && (
+                <p class="host-line">
+                  <span class="inline-k">举办方</span>
+                  {event.host}
+                </p>
+              )}
+              {event.summary && (
+                <p class="blurb" style="-webkit-line-clamp:unset;display:block;overflow:visible">
+                  <span class="sr-only">简介</span>
+                  {event.summary}
+                </p>
+              )}
+              <div class="status-row">
+                {linkGroups.map((entry) =>
+                  entry.links.map((link) => (
+                    <a class="arrow-link" href={link.url} target="_blank" rel="noopener noreferrer">
+                      {link.label}
+                      <span class="ext-mark" aria-hidden="true">↗</span>
+                      <span class="sr-only">（新窗口打开）</span>
+                    </a>
+                  )),
                 )}
-              </p>
-              {session.start && session.label && <p class="subtitle">{session.label}</p>}
-              {timing && <p class="timing">时长 {timing}</p>}
-            </li>
-          );
-        })}
-      </ol>
-    </div>
-  </div>
+              </div>
+              {event.missing?.length > 0 && (
+                <p class="status-row">
+                  {event.missing.map((field) => (
+                    <span class="badge gap">待补：{missingLabel(field)}</span>
+                  ))}
+                </p>
+              )}
+              {event.notes && (
+                <details class="notes">
+                  <summary>备注</summary>
+                  <div class="notes-body">
+                    <p>{event.notes}</p>
+                  </div>
+                </details>
+              )}
+              {/* Keep schedule/rel hooks for radar.mjs */}
+              <div class="sr-only" aria-hidden="true">
+                {event.schedule.map((session) => {
+                  const r = relativeWhen(session, now);
+                  return (
+                    <span
+                      class:list={["rel", relativeClass(r)]}
+                      data-start={session.start ?? undefined}
+                      data-date={session.date}
+                      data-label={session.label ?? undefined}
+                    >
+                      {r}
+                    </span>
+                  );
+                })}
+                <span>上海时间</span>
+                {event.platform}
+                {(event.tags ?? []).map((tag) => (
+                  <span>{TAG_LABELS[tag] ?? tag}</span>
+                ))}
+              </div>
+            </div>
+          </details>
+          <div class="past-replay">
+            <span class:list={["pill", replayClass, { "is-solid": event.replay.status === "replay_available" }]}>
+              {REPLAY_LABELS[event.replay.status]}
+            </span>
+            {replayHref && (
+              <a class="arrow-link" href={replayHref} target="_blank" rel="noopener noreferrer">
+                观看回放
+                <span class="ext-mark" aria-hidden="true">↗</span>
+                <span class="sr-only">（新窗口打开）</span>
+              </a>
+            )}
+          </div>
+        </div>
+      </>
+    ) : (
+      <>
+        <div class="date-rail">
+          <span class="md">{rail.md}</span>
+          <span class="dow">{rail.line}</span>
+          <span
+            class:list={["rel", relativeClass(rel)]}
+            data-start={nextSession.start ?? undefined}
+            data-date={nextSession.date}
+            data-label={nextSession.label ?? undefined}
+          >
+            {rel}
+          </span>
+          {event.schedule.length > 1 && <span class="multi">共 {event.schedule.length} 场</span>}
+          {event.schedule.length > 1 && (
+            <span class="next-hint">下一场 {rail.md}</span>
+          )}
+          {sleep !== "none" && (
+            <span class="badge sleep" title="上海时间 00:00 至 08:00 之间开始（不含 08:00）">
+              熬夜场
+            </span>
+          )}
+          {/* Extra session badges for multi-session relative updates */}
+          {event.schedule.length > 1 && (
+            <span class="sr-only">
+              {event.schedule.map((session) => {
+                if (session === nextSession) return null;
+                const r = relativeWhen(session, now);
+                return (
+                  <span
+                    class:list={["rel", relativeClass(r)]}
+                    data-start={session.start ?? undefined}
+                    data-date={session.date}
+                    data-label={session.label ?? undefined}
+                  >
+                    {r}
+                  </span>
+                );
+              })}
+            </span>
+          )}
+        </div>
 
-  {event.format && (
-    <div class="fact">
-      <span class="k">形式</span>
-      <p>{formatLabel(event.format)}</p>
-    </div>
-  )}
-  {event.platform && (
-    <div class="fact">
-      <span class="k">平台</span>
-      <p>{event.platform}</p>
-    </div>
-  )}
-  {event.summary && (
-    <div class="fact">
-      <span class="k">简介</span>
-      <p class="blurb">{event.summary}</p>
-    </div>
-  )}
+        <div class="card-body">
+          {(topicText || formatText) && (
+            <p class="card-kicker">
+              {topicText && <span class="topics-text">{topicText}</span>}
+              {topicText && formatText && <span class="meta-rule" aria-hidden="true" />}
+              {formatText && <span>{formatText}</span>}
+            </p>
+          )}
+          {tagLabels.length > 0 && (
+            <p class="sr-only">
+              {tagLabels.map((label) => (
+                <span>{label}</span>
+              ))}
+            </p>
+          )}
 
-  <div class="fact">
-    <span class="k">价格</span>
-    <p class="value-line">
-      <span class:list={["pill", event.price.type]}>{price.label}</span>
-      {price.note && <span class="price-note">{price.note}</span>}
-    </p>
-  </div>
+          <h3 class="card-title">
+            {eventPage ? (
+              <a href={eventPage.url} target="_blank" rel="noopener noreferrer">
+                {event.title}
+                <span class="ext-mark" aria-hidden="true">↗</span>
+                <span class="sr-only">（新窗口打开）</span>
+              </a>
+            ) : (
+              event.title
+            )}
+          </h3>
 
-  <div class="fact">
-    <span class="k">回放</span>
-    <p class="value-line">
-      <span class:list={["pill", replayClass]}>{REPLAY_LABELS[event.replay.status]}</span>
-      {event.replay.channel && <span class="channel">{event.replay.channel}</span>}
-      {replayHref && (
-        <a href={replayHref} target="_blank" rel="noopener noreferrer">
-          观看回放
-          <span class="sr-only">（新窗口打开）</span>
-        </a>
-      )}
-    </p>
-  </div>
+          {(event.host || speakers.length > 0) && (
+            <p class="host-line">
+              {event.host && (
+                <>
+                  <span class="inline-k">举办方</span>
+                  {event.host}
+                </>
+              )}
+              {event.host && speakers.length > 0 && <span aria-hidden="true"> · </span>}
+              {speakers.length > 0 && (
+                <>
+                  <span class="inline-k">主讲人</span>
+                  {speakerPreview
+                    .map((s) => (s.title ? `${s.name}（${s.title}）` : s.name))
+                    .join("，")}
+                  {speakerExtra > 0 && ` 等 ${speakers.length} 位`}
+                </>
+              )}
+            </p>
+          )}
 
-  {linkGroups.map((entry) => (
-    <div class="fact">
-      <span class="k">{entry.label}</span>
-      <p class="link-row">
-        {entry.links.map((link) => (
-          <a href={link.url} target="_blank" rel="noopener noreferrer">
-            {link.label}
-            <span class="sr-only">（新窗口打开）</span>
-          </a>
-        ))}
-      </p>
-    </div>
-  ))}
+          {event.summary && (
+            <p class="blurb">
+              <span class="sr-only">简介</span>
+              {event.summary}
+            </p>
+          )}
 
-  {event.missing?.length > 0 && (
-    <p class="missing">
-      {event.missing.map((field) => (
-        <span class="badge gap">待补：{missingLabel(field)}</span>
-      ))}
-    </p>
-  )}
+          <div class="status-row">
+            <span class:list={["pill", event.price.type]}>
+              {
+                event.price.type === "free"
+                  ? "免费"
+                  : `付费${price.note ? ` · ${price.note}` : price.label ? ` · ${price.label}` : ""}`
+              }
+            </span>
+            <span class:list={["pill", replayClass, { "is-solid": event.replay.status === "replay_available" }]}>
+              {REPLAY_LABELS[event.replay.status]}
+            </span>
+            {replayHref && (
+              <a class="arrow-link" href={replayHref} target="_blank" rel="noopener noreferrer">
+                观看回放
+                <span class="ext-mark" aria-hidden="true">↗</span>
+                <span class="sr-only">（新窗口打开）</span>
+              </a>
+            )}
+            {event.replay.channel && <span class="status-muted">{event.replay.channel}</span>}
+            {event.platform && <span class="status-muted">{event.platform}</span>}
+            {nextTiming && <span class="status-muted">{nextTiming}</span>}
+            {linkGroups.map((entry) =>
+              entry.links.map((link) => (
+                <a class="arrow-link" href={link.url} target="_blank" rel="noopener noreferrer">
+                  {entry.type === "event" || entry.type === "host" ? entry.label : link.label}
+                  <span class="ext-mark" aria-hidden="true">↗</span>
+                  <span class="sr-only">（新窗口打开）</span>
+                </a>
+              )),
+            )}
+            {event.missing?.map((field) => (
+              <span class="badge gap">待补：{missingLabel(field)}</span>
+            ))}
+          </div>
 
-  {event.notes && (
-    <details class="notes">
-      <summary>备注</summary>
-      <p>{event.notes}</p>
-    </details>
-  )}
+          {hasNotesBlock && (
+            <details class="notes">
+              <summary>{event.schedule.length > 1 || speakers.length > 3 ? "备注与全部场次" : "备注"}</summary>
+              <div class="notes-body">
+                <div class="notes-dl">
+                  {event.schedule.length > 0 && (
+                    <div>
+                      <dt>全部场次 · 上海时间</dt>
+                      <dd>
+                        <ol class="sessions" style="list-style:none;padding:0;margin:0;display:grid;gap:8px">
+                          {event.schedule.map((session) => {
+                            const formatted = formatSession(session);
+                            const r = relativeWhen(session, now);
+                            const timing = formatTiming(session);
+                            return (
+                              <li class:list={["session", { "is-done": r === "已结束" }]}>
+                                <time datetime={session.start ?? session.date}>
+                                  {formatted.dateLine} {formatted.timeLine}
+                                </time>
+                                {session.start && session.label && <span> · {session.label}</span>}
+                                {timing && <span> · {timing}</span>}
+                                {sleep === "some" && isSleepSession(session) && (
+                                  <span class="badge sleep">熬夜场</span>
+                                )}
+                              </li>
+                            );
+                          })}
+                        </ol>
+                      </dd>
+                    </div>
+                  )}
+                  {speakers.length > 3 && (
+                    <div>
+                      <dt>全部主讲人</dt>
+                      <dd>
+                        {speakers.map((s) => (s.title ? `${s.name}（${s.title}）` : s.name)).join("，")}
+                      </dd>
+                    </div>
+                  )}
+                  {event.summary && (
+                    <div>
+                      <dt>简介</dt>
+                      <dd>{event.summary}</dd>
+                    </div>
+                  )}
+                  {event.notes && (
+                    <div>
+                      <dt>备注</dt>
+                      <dd>{event.notes}</dd>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </details>
+          )}
+          {!hasNotesBlock && event.notes && (
+            <details class="notes">
+              <summary>备注</summary>
+              <div class="notes-body">
+                <p>{event.notes}</p>
+              </div>
+            </details>
+          )}
+        </div>
+      </>
+    )
+  }
 </article>
