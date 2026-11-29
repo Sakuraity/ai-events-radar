@@ -2,22 +2,10 @@
 import Base from "../../layouts/Base.astro";
 import NoteCard from "../../components/NoteCard.astro";
 import notesData from "../../../data/notes.json";
+import { formatNotesDate, notesFreshBaseline } from "../../lib/notes.mjs";
 
-function mdFromIsoDate(value) {
-  if (typeof value !== "string" || value.length < 10) return value;
-  const month = Number(value.slice(5, 7));
-  const day = Number(value.slice(8, 10));
-  return `${month}/${day}`;
-}
-
-function isFresh(updated, now = new Date()) {
-  const stamp = Date.parse(`${updated}T12:00:00+08:00`);
-  if (Number.isNaN(stamp)) return false;
-  return now.getTime() - stamp <= 7 * 24 * 60 * 60 * 1000;
-}
-
-const updatedShort = mdFromIsoDate(notesData.updated_at);
-const now = new Date();
+const updatedShort = formatNotesDate(notesData.updated_at);
+const freshBaseline = notesFreshBaseline(notesData);
 
 const themeBlocks = notesData.themes.map((theme) => {
   const cards = notesData.insights.filter((insight) => insight.theme_id === theme.id);
@@ -32,7 +20,7 @@ const themeBlocks = notesData.themes.map((theme) => {
     visible,
     retired,
     countLabel: `${visible.length} 张`,
-    updatedLabel: latestUpdated ? mdFromIsoDate(latestUpdated) : updatedShort,
+    updatedLabel: latestUpdated ? formatNotesDate(latestUpdated) : updatedShort,
   };
 });
 
@@ -49,7 +37,7 @@ const description =
     { href: "#notes-themes", label: "跳到笔记列表" },
   ]}
 >
-  <main class="page-main" id="notes-page">
+  <main class="page-main" id="notes-page" data-fresh-baseline={freshBaseline}>
     <header class="masthead">
       <p class="meta-row">
         <span class="meta-accent">观察笔记</span>
@@ -96,7 +84,7 @@ const description =
 
               <div class="notes-timeline">
                 {visible.map((insight) => (
-                  <NoteCard insight={insight} isFresh={isFresh(insight.updated, now)} />
+                  <NoteCard insight={insight} />
                 ))}
               </div>
 

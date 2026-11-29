@@ -1,7 +1,9 @@
 ---
-const { insight, isFresh = false } = Astro.props;
+import { formatNotesDate } from "../lib/notes.mjs";
+
+const { insight } = Astro.props;
 const evidenceCount = insight.evidence.length;
-const updatedLabel = insight.updated.slice(5).replace("-", "/");
+const updatedShort = formatNotesDate(insight.updated);
 const historyNewestFirst = [...insight.history].reverse();
 const historyVisible = historyNewestFirst.slice(0, 3);
 const historyExtra = historyNewestFirst.slice(3);
@@ -9,20 +11,20 @@ const lowConfidence = insight.confidence === "低";
 const metaConfidence = lowConfidence ? "置信 低 · 猜测" : `置信 ${insight.confidence}`;
 ---
 
-<article id={insight.id} class="note-card" data-theme={insight.theme_id} data-status={insight.status}>
+<article
+  id={insight.id}
+  class="note-card"
+  data-theme={insight.theme_id}
+  data-status={insight.status}
+  data-updated={insight.updated}
+>
   <details class="note-details">
     <summary class="note-summary">
       <p class="note-meta-row">
         <span class="note-meta-text"
           >{metaConfidence} · {evidenceCount} 条依据 ·{" "}
-          <span class:list={["note-updated", isFresh && "is-fresh"]}>{updatedLabel} 更新</span>
-          {
-            isFresh && (
-              <span class="note-fresh-mark" aria-label="最近更新">
-                新
-              </span>
-            )
-          }</span
+          <span class="note-updated">{updatedShort} 更新</span>
+          <span class="note-fresh-mark" data-fresh-mark hidden aria-label="最近更新">新</span></span
         >
       </p>
       <h3 class="note-title">{insight.title}</h3>
@@ -66,7 +68,7 @@ const metaConfidence = lowConfidence ? "置信 低 · 猜测" : `置信 ${insigh
         {
           historyVisible.map((entry) => (
             <li>
-              <time datetime={entry.date}>{entry.date.slice(5).replace("-", "/")}</time>
+              <time datetime={entry.date}>{formatNotesDate(entry.date)}</time>
               <span>{entry.change}</span>
             </li>
           ))
@@ -79,7 +81,7 @@ const metaConfidence = lowConfidence ? "置信 低 · 猜测" : `置信 ${insigh
             <ol class="note-history-list">
               {historyExtra.map((entry) => (
                 <li>
-                  <time datetime={entry.date}>{entry.date.slice(5).replace("-", "/")}</time>
+                  <time datetime={entry.date}>{formatNotesDate(entry.date)}</time>
                   <span>{entry.change}</span>
                 </li>
               ))}

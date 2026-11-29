@@ -11,11 +11,12 @@ import {
   formatUpdatedShort,
   groupEvents,
 } from "../lib/classify.mjs";
+import { formatNotesDate, pickTeaserInsights } from "../lib/notes.mjs";
 
 const now = new Date();
 const grouped = groupEvents(data.events, now);
 const updated = formatUpdatedShort(data.last_updated);
-const notesUpdated = formatUpdatedShort(notesData.updated_at);
+const notesUpdated = formatNotesDate(notesData.updated_at);
 const topicCounts = countByTopic(data.events);
 const formatOrder = ["Workshop", "Office Hours", "Webinar", "Roundtable", "Masterclass"];
 const formats = [...new Set(data.events.map((event) => event.format).filter(Boolean))];
@@ -24,10 +25,7 @@ formats.sort((a, b) => {
   const bi = formatOrder.indexOf(b);
   return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi) || a.localeCompare(b, "en");
 });
-const teaserInsights = [...notesData.insights]
-  .filter((insight) => insight.status !== "retired")
-  .sort((a, b) => b.updated.localeCompare(a.updated) || a.id.localeCompare(b.id))
-  .slice(0, 3);
+const teaserInsights = pickTeaserInsights(notesData, 3);
 const description =
   "海外线上 AI 活动雷达：增长策略、品牌叙事、GTM，以及少量 AIGC / 创作。时间均为上海时间，并标明主讲人、价格和回放状态。";
 const pastTotal = grouped.past.length;

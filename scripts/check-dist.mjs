@@ -7,6 +7,7 @@ import insights from "../data/insights.json" with { type: "json" };
 import notes from "../data/notes.json" with { type: "json" };
 import inspiration from "../data/inspiration.json" with { type: "json" };
 import { containsBlockedTerm } from "./validate-inspiration.mjs";
+import { formatNotesDate, pickTeaserInsights } from "../src/lib/notes.mjs";
 
 const html = readFileSync(new URL("../dist/index.html", import.meta.url), "utf8");
 const notesHtml = readFileSync(new URL("../dist/notes/index.html", import.meta.url), "utf8");
@@ -89,10 +90,17 @@ for (const event of data.events) {
   assert.ok(decoded.includes(JSON.stringify(event.topics)), `missing topics data: ${event.id}`);
 }
 
-const teaserInsights = [...notes.insights]
-  .filter((insight) => insight.status !== "retired")
-  .sort((a, b) => b.updated.localeCompare(a.updated) || a.id.localeCompare(b.id))
-  .slice(0, 3);
+const teaserInsights = pickTeaserInsights(notes, 3);
+assert.equal(teaserInsights.length, 3);
+assert.equal(
+  new Set(teaserInsights.map((insight) => insight.theme_id)).size,
+  teaserInsights.length,
+  "teaser cards must come from different themes",
+);
+assert.match(html, /notes-teaser-meta/);
+assert.match(html, /meta-accent">观察笔记/);
+assert.doesNotMatch(html, /id="notes-teaser"[\s\S]*?class="stamp"/);
+assert.ok(decoded.includes(formatNotesDate(notes.updated_at)), "teaser uses short date");
 for (const insight of teaserInsights) {
   assert.ok(decoded.includes(insight.title), `missing teaser title: ${insight.id}`);
   assert.ok(decoded.includes(insight.summary), `missing teaser summary: ${insight.id}`);
@@ -112,10 +120,21 @@ for (const [, raw] of schedules) {
 const notesDecoded = decode(notesHtml);
 assert.match(notesHtml, /<h1>Notes<\/h1>/);
 assert.match(notesHtml, /data-theme-tab="all"/);
+assert.match(notesHtml, /data-fresh-baseline=/);
+assert.match(notesHtml, /data-fresh-mark[^>]*hidden/);
+assert.doesNotMatch(notesHtml, /note-updated is-fresh/);
 assert.match(notesHtml, /href="\/"/);
 assert.match(notesHtml, /href="\/notes\/"/);
 assert.doesNotMatch(notesHtml, /slogan-line|Observe|Speculate|Falsify/);
 assert.doesNotMatch(notesHtml, /id="q"|搜索框|data-group="confidence"|data-group="kind"|data-group="tag"/);
+
+const cssHref = notesHtml.match(/href="(\/_astro\/[^"]+\.css)"/)?.[1];
+assert.ok(cssHref, "notes page links a stylesheet");
+const notesCss = readFileSync(new URL(`../dist${cssHref}`, import.meta.url), "utf8");
+assert.match(notesCss, /mask-image:linear-gradient|mask-image:\s*linear-gradient/);
+assert.match(notesCss, /\.notes-intro\{[^}]*font-style:normal/);
+assert.match(notesCss, /\.note-next\{[^}]*font-style:normal/);
+assert.doesNotMatch(notesCss, /\.note-evidence-list>li\{[^}]*border-left/);
 assertPrivacyClean("notes html", notesHtml);
 assertPrivacyClean("notes json", publishedNotes);
 assertPrivacyClean("home html", html);

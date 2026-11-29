@@ -2074,7 +2074,7 @@ iframe {
 /* —— Notes page —— */
 .notes-intro {
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 17px;
   line-height: 1.7;
   color: var(--muted);
@@ -2082,6 +2082,7 @@ iframe {
 }
 
 .theme-tabs {
+  position: relative;
   display: flex;
   flex-wrap: nowrap;
   gap: 8px 20px;
@@ -2092,6 +2093,8 @@ iframe {
   padding: 4px 0 18px;
   margin-bottom: 12px;
   border-bottom: 1px solid var(--line-soft);
+  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%);
 }
 
 .theme-tab {
@@ -2183,11 +2186,24 @@ iframe {
   margin-bottom: 20px;
 }
 
+.notes-teaser-meta {
+  margin-bottom: 0;
+}
+
+.notes-teaser-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: 1.2;
+}
+
 .notes-teaser-lede {
   max-width: 60ch;
   color: var(--muted);
   font-size: 15px;
   line-height: 1.7;
+  font-style: normal;
 }
 
 .notes-teaser-list {
@@ -2377,8 +2393,7 @@ iframe {
 }
 
 .note-evidence-list > li {
-  padding-left: 12px;
-  border-left: 2px solid var(--line);
+  padding: 0;
 }
 
 .note-fact {
@@ -2406,14 +2421,13 @@ iframe {
   margin: 0;
   max-width: var(--reading);
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 15px;
   line-height: 1.7;
   color: var(--muted);
 }
 
 .note-next-label {
-  font-style: normal;
   color: var(--ink);
 }
 
@@ -2505,6 +2519,7 @@ iframe {
   .theme-tabs {
     margin-inline: -4px;
     padding-inline: 4px;
+    padding-right: 20px;
   }
 
   .segmented {
@@ -2514,5 +2529,12 @@ iframe {
 
   #more-filters.is-open {
     background: var(--bg);
+  }
+}
+
+@media (min-width: 768px) {
+  .theme-tabs {
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 }

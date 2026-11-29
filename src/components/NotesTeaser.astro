@@ -5,16 +5,15 @@ const themeTitle = Object.fromEntries(themes.map((theme) => [theme.id, theme.tit
 
 <section class="notes-teaser section-block" id="notes-teaser" aria-labelledby="notes-teaser-heading">
   <div class="notes-teaser-head">
-    <div class="insights-title-row">
-      <h2 id="notes-teaser-heading">Notes</h2>
-      <span class="stamp">观察笔记</span>
-    </div>
-    <p class="notes-teaser-lede">按主题记下活动里看到的关键洞察。每张卡会随新活动更新，并链到具体依据。</p>
-    <p class="insights-meta-line">
+    <p class="meta-row notes-teaser-meta">
+      <span class="meta-accent">观察笔记</span>
+      <span class="meta-rule" aria-hidden="true"></span>
       <span
         >{themes.length} 个主题 · 更新于 <time datetime={updatedAt}>{updatedLabel}</time></span
       >
     </p>
+    <h2 id="notes-teaser-heading">Notes</h2>
+    <p class="notes-teaser-lede">按主题记下活动里看到的关键洞察。每张卡会随新活动更新，并链到具体依据。</p>
   </div>
   <ol class="notes-teaser-list">
     {

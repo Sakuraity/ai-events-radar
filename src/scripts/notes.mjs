@@ -1,3 +1,5 @@
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
 export function initNotes() {
   try {
     mountNotes();
@@ -14,6 +16,7 @@ function mountNotes() {
   const sections = [...root.querySelectorAll("[data-theme-section]")];
   const cards = [...root.querySelectorAll("article.note-card")];
 
+  applyFreshMarks(root, cards);
   applyHash({ scroll: false });
 
   root.addEventListener("click", (event) => {
@@ -64,7 +67,10 @@ function mountNotes() {
     }
 
     if (push) {
-      const next = themeId === "all" ? `${location.pathname}${location.search}` : `${location.pathname}${location.search}#${themeId}`;
+      const next =
+        themeId === "all"
+          ? `${location.pathname}${location.search}`
+          : `${location.pathname}${location.search}#${themeId}`;
       const current = `${location.pathname}${location.search}${location.hash}`;
       if (next !== current) history.pushState(null, "", next);
     }
@@ -73,6 +79,42 @@ function mountNotes() {
       const target = document.getElementById(themeId);
       target?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
+  }
+}
+
+/**
+ * Show 「新」 only when:
+ * - not every visible card shares the same `updated` date
+ * - card.updated is strictly after the dataset baseline (earliest first_seen)
+ * - card.updated is within the last 7 days at view time
+ */
+export function applyFreshMarks(root, cards, now = Date.now()) {
+  const marks = cards.map((card) => ({
+    card,
+    updated: card.dataset.updated || "",
+    mark: card.querySelector("[data-fresh-mark]"),
+    dateEl: card.querySelector(".note-updated"),
+  }));
+
+  for (const item of marks) {
+    if (item.mark) item.mark.hidden = true;
+    item.dateEl?.classList.remove("is-fresh");
+  }
+
+  if (marks.length === 0) return;
+
+  const dates = marks.map((item) => item.updated).filter(Boolean);
+  if (dates.length === 0) return;
+  if (dates.every((date) => date === dates[0])) return;
+
+  const baseline = root.dataset.freshBaseline || "2026-11-29";
+
+  for (const item of marks) {
+    if (!item.updated || item.updated <= baseline) continue;
+    const stamp = Date.parse(`${item.updated}T12:00:00+08:00`);
+    if (Number.isNaN(stamp) || now - stamp > WEEK_MS) continue;
+    if (item.mark) item.mark.hidden = false;
+    item.dateEl?.classList.add("is-fresh");
   }
 }
 
