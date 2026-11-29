@@ -24,11 +24,10 @@ formats.sort((a, b) => {
   const bi = formatOrder.indexOf(b);
   return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi) || a.localeCompare(b, "en");
 });
-const teaserNotes = [
-  notesData.notes.find((note) => note.id === "replay-is-the-business-model"),
-  notesData.notes.find((note) => note.id === "the-name-is-not-settled"),
-  notesData.notes.find((note) => note.id === "voice-is-the-new-scarcity"),
-].filter(Boolean);
+const teaserInsights = [...notesData.insights]
+  .filter((insight) => insight.status !== "retired")
+  .sort((a, b) => b.updated.localeCompare(a.updated) || a.id.localeCompare(b.id))
+  .slice(0, 3);
 const description =
   "海外线上 AI 活动雷达：增长策略、品牌叙事、GTM，以及少量 AIGC / 创作。时间均为上海时间，并标明主讲人、价格和回放状态。";
 const pastTotal = grouped.past.length;
@@ -189,7 +188,12 @@ const pastTotal = grouped.past.length;
           </div>
         </section>
 
-        <NotesTeaser notes={teaserNotes} updatedAt={notesData.updated_at} updatedLabel={notesUpdated} />
+        <NotesTeaser
+          insights={teaserInsights}
+          themes={notesData.themes}
+          updatedAt={notesData.updated_at}
+          updatedLabel={notesUpdated}
+        />
 
         <section class="section-block" id="past">
           <h2 class="section-heading">

@@ -2,25 +2,42 @@
 import Base from "../../layouts/Base.astro";
 import NoteCard from "../../components/NoteCard.astro";
 import notesData from "../../../data/notes.json";
-import insights from "../../../data/insights.json";
-import { formatUpdatedShort } from "../../lib/classify.mjs";
 
-const updated = formatUpdatedShort(notesData.updated_at);
-const kindCounts = Object.fromEntries(notesData.kinds.map((kind) => [kind, 0]));
-const confidenceCounts = { 高: 0, 中: 0, 低: 0 };
-const tagCounts = new Map();
-
-for (const note of notesData.notes) {
-  kindCounts[note.kind] = (kindCounts[note.kind] ?? 0) + 1;
-  confidenceCounts[note.confidence] = (confidenceCounts[note.confidence] ?? 0) + 1;
-  for (const tag of note.tags) {
-    tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
-  }
+function mdFromIsoDate(value) {
+  if (typeof value !== "string" || value.length < 10) return value;
+  const month = Number(value.slice(5, 7));
+  const day = Number(value.slice(8, 10));
+  return `${month}/${day}`;
 }
 
-const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh"));
+function isFresh(updated, now = new Date()) {
+  const stamp = Date.parse(`${updated}T12:00:00+08:00`);
+  if (Number.isNaN(stamp)) return false;
+  return now.getTime() - stamp <= 7 * 24 * 60 * 60 * 1000;
+}
+
+const updatedShort = mdFromIsoDate(notesData.updated_at);
+const now = new Date();
+
+const themeBlocks = notesData.themes.map((theme) => {
+  const cards = notesData.insights.filter((insight) => insight.theme_id === theme.id);
+  const visible = cards.filter((insight) => insight.status !== "retired");
+  const retired = cards.filter((insight) => insight.status === "retired");
+  const latestUpdated = visible
+    .map((insight) => insight.updated)
+    .sort()
+    .at(-1);
+  return {
+    theme,
+    visible,
+    retired,
+    countLabel: `${visible.length} 张`,
+    updatedLabel: latestUpdated ? mdFromIsoDate(latestUpdated) : updatedShort,
+  };
+});
+
 const description =
-  "海外线上 AI 活动观察笔记本：回放去向、报名门槛、讲台座位、时区与缺席信号。每条附依据；标脑洞的是推测。";
+  "海外线上 AI 活动观察笔记：按主题记下关键洞察，每张卡附依据与更新记录，标低置信的是猜测。";
 ---
 
 <Base
@@ -28,181 +45,95 @@ const description =
   description={description}
   current="notes"
   skipLinks={[
-    { href: "#filters", label: "跳到筛选" },
-    { href: "#notes-list", label: "跳到笔记列表" },
-    { href: "#open-questions", label: "跳到还在盯的问题" },
+    { href: "#theme-tabs", label: "跳到主题" },
+    { href: "#notes-themes", label: "跳到笔记列表" },
   ]}
 >
-  <main class="page-main">
+  <main class="page-main" id="notes-page">
     <header class="masthead">
       <p class="meta-row">
         <span class="meta-accent">观察笔记</span>
         <span class="meta-rule" aria-hidden="true"></span>
         <span
-          >{notesData.sample.event_count} 场活动 · {notesData.sample.session_count} 个场次 · 更新于{" "}
-          <time datetime={notesData.updated_at}>{updated}</time></span
+          >{notesData.sample.event_count} 场活动 · 更新于{" "}
+          <time datetime={notesData.updated_at}>{updatedShort}</time></span
         >
       </p>
       <h1>Notes</h1>
-      <p class="slogan-line" aria-label="Observe, Speculate, Falsify">
-        <span class="slogan-word" style="animation-delay: 0s">Observe</span>
-        <span class="slogan-dot" aria-hidden="true">·</span>
-        <span class="slogan-word" style="animation-delay: 2.2s">Speculate</span>
-        <span class="slogan-dot" aria-hidden="true">·</span>
-        <span class="slogan-word" style="animation-delay: 4.4s">Falsify</span>
-      </p>
-      <p class="lede">{notesData.intro}</p>
-      <p class="disclaimer">这是一本观察笔记本，不是统计报表。</p>
+      <p class="lede notes-intro">{notesData.intro}</p>
     </header>
 
     <div class="page-body">
-      <div class="toolbar" id="filters">
-        <div class="toolbar-row">
-          <label class="search">
-            <span>搜索</span>
-            <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14z"></path>
-            </svg>
-            <input id="q" type="search" placeholder="标题、钩子、正文或标签" autocomplete="off" enterkeyhint="search" />
-          </label>
-
-          <div class="desktop-only segmented" role="group" aria-label="置信度">
-            <button type="button" data-group="confidence" data-value="all" aria-pressed="true">全部</button>
-            {
-              ["高", "中", "低"].map((level) => (
-                <button type="button" data-group="confidence" data-value={level} aria-pressed="false">
-                  {level}
-                  <span class="choice-count">{confidenceCounts[level]}</span>
-                </button>
-              ))
-            }
-          </div>
-
-          <button type="button" class="more-filters-btn desktop-only" id="more-filters-toggle" aria-expanded="false">
-            更多
-            <span class="filter-badge" id="more-filters-badge" hidden></span>
-          </button>
-          <button type="button" id="clear" hidden>清除筛选</button>
-        </div>
-
-        <fieldset class="filter-group notes-kind-row">
-          <legend>类型</legend>
-          <div class="choices">
-            <button type="button" data-group="kind" data-value="all" aria-pressed="true">全部</button>
-            {
-              notesData.kinds.map((kind) => (
-                <button type="button" data-group="kind" data-value={kind} aria-pressed="false">
-                  {kind}
-                  <span class="choice-count">{kindCounts[kind]}</span>
-                </button>
-              ))
-            }
-          </div>
-        </fieldset>
-
-        <div id="more-filters" hidden>
-          <fieldset class="filter-group mobile-filter-panel-only">
-            <legend>类型</legend>
-            <div class="choices">
-              <button type="button" data-group="kind" data-value="all" aria-pressed="true">全部</button>
-              {
-                notesData.kinds.map((kind) => (
-                  <button type="button" data-group="kind" data-value={kind} aria-pressed="false">
-                    {kind}
-                    <span class="choice-count">{kindCounts[kind]}</span>
-                  </button>
-                ))
-              }
-            </div>
-          </fieldset>
-          <fieldset class="filter-group mobile-filter-panel-only">
-            <legend>置信度</legend>
-            <div class="choices">
-              <button type="button" data-group="confidence" data-value="all" aria-pressed="true">全部</button>
-              {
-                ["高", "中", "低"].map((level) => (
-                  <button type="button" data-group="confidence" data-value={level} aria-pressed="false">
-                    {level}
-                    <span class="choice-count">{confidenceCounts[level]}</span>
-                  </button>
-                ))
-              }
-            </div>
-          </fieldset>
-          <fieldset class="filter-group">
-            <legend>标签</legend>
-            <div class="choices">
-              <button type="button" data-group="tag" data-value="all" aria-pressed="true">全部</button>
-              {
-                tags.map(([tag, count]) => (
-                  <button type="button" data-group="tag" data-value={tag} aria-pressed="false">
-                    {tag}
-                    <span class="choice-count">{count}</span>
-                  </button>
-                ))
-              }
-            </div>
-          </fieldset>
-          <div class="filter-panel-actions">
-            <button type="button" class="filter-done" id="filter-done">完成</button>
-          </div>
-        </div>
+      <div class="theme-tabs" id="theme-tabs" role="toolbar" aria-label="主题">
+        <button type="button" class="theme-tab is-active" data-theme-tab="all" aria-pressed="true">全部</button>
+        {
+          notesData.themes.map((theme) => (
+            <button type="button" class="theme-tab" data-theme-tab={theme.id} aria-pressed="false">
+              {theme.title}
+            </button>
+          ))
+        }
       </div>
 
-      <p id="summary" aria-live="polite">共 {notesData.notes.length} 条笔记</p>
-      <noscript>
-        <p class="noscript">筛选需要 JavaScript。下面仍列出全部笔记，可直接展开阅读。</p>
-      </noscript>
+      <div class="notes-themes" id="notes-themes">
+        {
+          themeBlocks.map(({ theme, visible, retired, countLabel, updatedLabel }) => (
+            <section
+              class="theme-block"
+              id={theme.id}
+              data-theme-section={theme.id}
+              aria-labelledby={`theme-heading-${theme.id}`}
+            >
+              <div class="theme-head">
+                <h2 class="theme-title" id={`theme-heading-${theme.id}`}>
+                  {theme.title}
+                </h2>
+                <p class="theme-meta">
+                  {countLabel} · {updatedLabel}
+                </p>
+              </div>
+              <p class="theme-watch">盯的方向：{theme.watch}</p>
 
-      <div class="notes-list" id="notes-list">
-        {notesData.notes.map((note) => <NoteCard note={note} />)}
-        <p id="empty" hidden>没有符合条件的笔记。</p>
+              <div class="notes-timeline">
+                {visible.map((insight) => (
+                  <NoteCard insight={insight} isFresh={isFresh(insight.updated, now)} />
+                ))}
+              </div>
+
+              {theme.open_questions.length > 0 && (
+                <div class="theme-questions">
+                  <h3 class="theme-questions-heading">还在追的问题</h3>
+                  <ul class="theme-questions-list">
+                    {theme.open_questions.map((question) => (
+                      <li>{question}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {retired.length > 0 && (
+                <details class="theme-retired">
+                  <summary>已撤下 {retired.length} 张</summary>
+                  <ul class="theme-retired-list">
+                    {retired.map((insight) => (
+                      <li>
+                        <span class="theme-retired-title">{insight.title}</span>
+                        <span class="theme-retired-reason">{insight.history.at(-1)?.change ?? ""}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+            </section>
+          ))
+        }
       </div>
-
-      <section class="section-block questions-block" id="open-questions" aria-labelledby="questions-heading">
-        <h2 class="section-heading" id="questions-heading">还在盯的问题</h2>
-        <ol class="questions-list">
-          {notesData.questions.map((question) => <li>{question}</li>)}
-        </ol>
-      </section>
-
-      <details class="section-block insights-archive">
-        <summary>数据概览（旧版活动特征总结）</summary>
-        <p class="insights-disclaimer">{insights.disclaimer}</p>
-        <p class="insights-meta-line">
-          <span
-            >{insights.sample.event_count} 场活动{typeof insights.sample.session_count === "number"
-              ? ` · ${insights.sample.session_count} 场次`
-              : ""}</span
-          >
-          <span class="meta-rule" aria-hidden="true"></span>
-          <span>
-            <time datetime={insights.sample.date_range.start}>{insights.sample.date_range.start}</time>
-            {" – "}
-            <time datetime={insights.sample.date_range.end}>{insights.sample.date_range.end}</time>
-          </span>
-        </p>
-        <div class="insights-sections">
-          {
-            insights.sections.map((section) => (
-              <article class="insight-section" id={`insight-${section.id}`}>
-                <h3>{section.title}</h3>
-                <p class="insight-summary">{section.summary}</p>
-              </article>
-            ))
-          }
-        </div>
-      </details>
     </div>
   </main>
 
   <Fragment slot="footer-note">
     <p class="footer-note">
-      本页只收录公开页面观察，不收录邮箱、密码或报名资料。标「脑洞」的条目是推测，并写明什么情况能推翻它。
+      本页只收录公开页面观察，不收录邮箱、密码或报名资料。标「置信 低 · 猜测」的条目主要是推测。
     </p>
   </Fragment>
 

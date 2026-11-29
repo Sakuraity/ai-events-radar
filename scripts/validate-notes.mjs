@@ -5,34 +5,50 @@ import { blockedTerms, containsBlockedTerm } from "./validate-inspiration.mjs";
 
 export { blockedTerms, containsBlockedTerm };
 
-export const ROOT_KEYS = ["updated_at", "intro", "sample", "kinds", "notes", "questions"];
+export const ROOT_KEYS = ["schema_version", "updated_at", "intro", "sample", "themes", "insights"];
 export const SAMPLE_KEYS = ["event_count", "session_count", "source"];
-export const NOTE_KEYS = [
+export const THEME_KEYS = ["id", "title", "watch", "open_questions"];
+export const INSIGHT_KEYS = [
   "id",
+  "theme_id",
   "title",
-  "kind",
-  "hook",
+  "summary",
   "body",
-  "evidence",
   "confidence",
-  "falsify",
-  "tags",
+  "status",
+  "first_seen",
+  "updated",
+  "evidence",
+  "next",
+  "history",
 ];
 export const EVIDENCE_KEYS = ["event_id", "title", "url", "fact"];
+export const HISTORY_KEYS = ["date", "change"];
 export const CONFIDENCE_VALUES = ["高", "中", "低"];
-export const DEFAULT_KINDS = ["观察", "脑洞", "反常识", "缺席信号", "词汇信号"];
+export const STATUS_VALUES = ["active", "watching", "retired"];
 export const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 export const EMAIL = /[^@\s]+@[^@\s]+\.[^@\s]+/;
+
+const TITLE_NOT_RATHER = /不是.+而是/;
+const BODY_HYPOTHESIS = /假设：/;
+const BODY_TO_VERIFY = /要验证/;
+
+function charLen(value) {
+  return typeof value === "string" ? [...value].length : 0;
+}
 
 export function validateNotes(data, eventsData, rawText = null) {
   const errors = [];
+  const warnings = [];
   const fail = (path, message) => errors.push(`${path}: ${message}`);
+  const warn = (path, message) => warnings.push(`${path}: ${message}`);
 
   if (!data || typeof data !== "object" || Array.isArray(data)) {
-    return ["根节点: 必须是对象"];
+    return { errors: ["根节点: 必须是对象"], warnings };
   }
   if (!eventsData || typeof eventsData !== "object" || !Array.isArray(eventsData.events)) {
-    return ["events: 必须提供含 events 数组的活动数据以便交叉校验"];
+    return { errors: ["events: 必须提供含 events 数组的活动数据以便交叉校验"], warnings };
   }
 
   if (rawText !== null) {
@@ -48,6 +64,10 @@ export function validateNotes(data, eventsData, rawText = null) {
     if (!ROOT_KEYS.includes(key)) fail("根节点", `有多余字段 ${key}`);
   }
 
+  if (data.schema_version !== 3) {
+    fail("schema_version", "必须是 3");
+  }
+
   if (!isExactShanghaiIso(data.updated_at)) {
     fail("updated_at", "必须是带 +08:00 的 ISO 8601 日期时间");
   }
@@ -55,42 +75,44 @@ export function validateNotes(data, eventsData, rawText = null) {
 
   validateSample(data.sample, eventsData, fail);
 
-  if (!Array.isArray(data.kinds) || data.kinds.length === 0) {
-    fail("kinds", "必须是非空数组");
+  const themeIds = new Set();
+  if (!Array.isArray(data.themes) || data.themes.length < 4 || data.themes.length > 6) {
+    fail("themes", "必须是 4 到 6 个的数组");
   } else {
-    for (let index = 0; index < data.kinds.length; index += 1) {
-      checkNonEmptyString(data.kinds[index], `kinds[${index}]`, fail);
-    }
-    for (const expected of DEFAULT_KINDS) {
-      if (!data.kinds.includes(expected)) {
-        fail("kinds", `缺少类型 ${expected}`);
-      }
+    for (let index = 0; index < data.themes.length; index += 1) {
+      validateTheme(data.themes[index], `themes[${index}]`, themeIds, fail);
     }
   }
 
-  if (!Array.isArray(data.notes) || data.notes.length < 12 || data.notes.length > 18) {
-    fail("notes", "必须是 12 到 18 条的数组");
-  }
+  const insightIds = new Set();
+  const activeByTheme = Object.fromEntries([...themeIds].map((id) => [id, 0]));
 
-  if (!Array.isArray(data.questions) || data.questions.length < 5 || data.questions.length > 8) {
-    fail("questions", "必须是 5 到 8 项的数组");
+  if (!Array.isArray(data.insights) || data.insights.length < 12 || data.insights.length > 30) {
+    fail("insights", "必须是 12 到 30 张的数组");
   } else {
-    for (let index = 0; index < data.questions.length; index += 1) {
-      checkNonEmptyString(data.questions[index], `questions[${index}]`, fail);
+    const eventIds = new Set(eventsData.events.map((event) => event.id));
+    for (let index = 0; index < data.insights.length; index += 1) {
+      validateInsight(
+        data.insights[index],
+        `insights[${index}]`,
+        themeIds,
+        eventIds,
+        insightIds,
+        activeByTheme,
+        fail,
+        warn,
+      );
     }
   }
 
-  const eventIds = new Set(eventsData.events.map((event) => event.id));
-  const noteIds = new Set();
-  const kinds = Array.isArray(data.kinds) ? data.kinds : [];
-
-  if (Array.isArray(data.notes)) {
-    for (let index = 0; index < data.notes.length; index += 1) {
-      validateNote(data.notes[index], `notes[${index}]`, kinds, eventIds, noteIds, fail);
+  for (const themeId of themeIds) {
+    const count = activeByTheme[themeId] ?? 0;
+    if (count < 2 || count > 5) {
+      fail("insights", `主题 ${themeId} 需要 2–5 张 status != retired 的卡（当前 ${count}）`);
     }
   }
 
-  return errors;
+  return { errors, warnings };
 }
 
 function validateSample(sample, eventsData, fail) {
@@ -132,64 +154,138 @@ function validateSample(sample, eventsData, fail) {
   checkNonEmptyString(sample.source, "sample.source", fail);
 }
 
-function validateNote(note, path, kinds, eventIds, noteIds, fail) {
-  if (!note || typeof note !== "object" || Array.isArray(note)) {
+function validateTheme(theme, path, themeIds, fail) {
+  if (!theme || typeof theme !== "object" || Array.isArray(theme)) {
     fail(path, "必须是对象");
     return;
   }
-  for (const key of NOTE_KEYS) {
-    if (!(key in note)) fail(path, `缺少字段 ${key}`);
+  for (const key of THEME_KEYS) {
+    if (!(key in theme)) fail(path, `缺少字段 ${key}`);
   }
-  for (const key of Object.keys(note)) {
-    if (!NOTE_KEYS.includes(key)) fail(path, `有多余字段 ${key}`);
+  for (const key of Object.keys(theme)) {
+    if (!THEME_KEYS.includes(key)) fail(path, `有多余字段 ${key}`);
   }
 
-  if (typeof note.id !== "string" || !ID_PATTERN.test(note.id)) {
+  if (typeof theme.id !== "string" || !ID_PATTERN.test(theme.id)) {
     fail(`${path}.id`, "必须是 kebab-case（小写字母、数字和连字符）");
-  } else if (noteIds.has(note.id)) {
-    fail(`${path}.id`, `id 重复：${note.id}`);
+  } else if (themeIds.has(theme.id)) {
+    fail(`${path}.id`, `id 重复：${theme.id}`);
   } else {
-    noteIds.add(note.id);
+    themeIds.add(theme.id);
   }
 
-  checkNonEmptyString(note.title, `${path}.title`, fail);
-  checkNonEmptyString(note.hook, `${path}.hook`, fail);
-  checkNonEmptyString(note.falsify, `${path}.falsify`, fail);
+  checkNonEmptyString(theme.title, `${path}.title`, fail);
+  checkNonEmptyString(theme.watch, `${path}.watch`, fail);
 
-  if (typeof note.kind !== "string" || !kinds.includes(note.kind)) {
-    fail(`${path}.kind`, `必须是 kinds 中的值（当前 kinds：${kinds.join(" / ")}）`);
+  if (!Array.isArray(theme.open_questions) || theme.open_questions.length > 3) {
+    fail(`${path}.open_questions`, "必须是 0–3 项的数组");
+  } else {
+    for (let index = 0; index < theme.open_questions.length; index += 1) {
+      checkNonEmptyString(theme.open_questions[index], `${path}.open_questions[${index}]`, fail);
+    }
+  }
+}
+
+function validateInsight(insight, path, themeIds, eventIds, insightIds, activeByTheme, fail, warn) {
+  if (!insight || typeof insight !== "object" || Array.isArray(insight)) {
+    fail(path, "必须是对象");
+    return;
+  }
+  for (const key of INSIGHT_KEYS) {
+    if (!(key in insight)) fail(path, `缺少字段 ${key}`);
+  }
+  for (const key of Object.keys(insight)) {
+    if (!INSIGHT_KEYS.includes(key)) fail(path, `有多余字段 ${key}`);
   }
 
-  if (typeof note.body !== "string") {
+  if (typeof insight.id !== "string" || !ID_PATTERN.test(insight.id)) {
+    fail(`${path}.id`, "必须是 kebab-case（小写字母、数字和连字符）");
+  } else if (insightIds.has(insight.id)) {
+    fail(`${path}.id`, `id 重复：${insight.id}`);
+  } else {
+    insightIds.add(insight.id);
+  }
+
+  if (typeof insight.theme_id !== "string" || !themeIds.has(insight.theme_id)) {
+    fail(`${path}.theme_id`, "必须是某个 themes[].id");
+  }
+
+  if (typeof insight.title !== "string" || insight.title.trim() === "") {
+    fail(`${path}.title`, "必须是非空字符串");
+  } else if (charLen(insight.title) > 32) {
+    fail(`${path}.title`, "不能超过 32 字");
+  } else {
+    if (insight.title.includes("其实") || TITLE_NOT_RATHER.test(insight.title)) {
+      warn(`${path}.title`, "文风：避免「其实」「不是…而是」");
+    }
+  }
+
+  if (typeof insight.summary !== "string" || insight.summary.trim() === "") {
+    fail(`${path}.summary`, "必须是非空字符串");
+  } else if (charLen(insight.summary) > 60) {
+    fail(`${path}.summary`, "不能超过 60 字");
+  }
+
+  if (typeof insight.body !== "string") {
     fail(`${path}.body`, "必须是字符串");
-  } else if (note.body.trim() !== note.body || note.body.length < 150 || note.body.length > 400) {
-    fail(`${path}.body`, "必须是 150 到 400 字的纯文本");
-  } else if (/[*_`#\[\]]/.test(note.body)) {
+  } else if (insight.body.trim() !== insight.body || charLen(insight.body) < 100 || charLen(insight.body) > 240) {
+    fail(`${path}.body`, "必须是 100 到 240 字符的纯文本");
+  } else if (/[*_`#\[\]]/.test(insight.body)) {
     fail(`${path}.body`, "不得包含 Markdown 标记");
+  } else {
+    if (BODY_HYPOTHESIS.test(insight.body) || BODY_TO_VERIFY.test(insight.body)) {
+      warn(`${path}.body`, "文风：避免「假设：」「要验证」");
+    }
   }
 
-  if (!CONFIDENCE_VALUES.includes(note.confidence)) {
+  if (!CONFIDENCE_VALUES.includes(insight.confidence)) {
     fail(`${path}.confidence`, '只能是 "高"、"中"、"低"');
   }
 
-  if (!Array.isArray(note.tags) || note.tags.length === 0) {
-    fail(`${path}.tags`, "必须是非空字符串数组");
-  } else {
-    for (let index = 0; index < note.tags.length; index += 1) {
-      checkNonEmptyString(note.tags[index], `${path}.tags[${index}]`, fail);
-    }
+  if (!STATUS_VALUES.includes(insight.status)) {
+    fail(`${path}.status`, '只能是 "active"、"watching"、"retired"');
+  } else if (insight.status !== "retired" && insight.theme_id && themeIds.has(insight.theme_id)) {
+    activeByTheme[insight.theme_id] = (activeByTheme[insight.theme_id] ?? 0) + 1;
   }
 
-  if (!Array.isArray(note.evidence) || note.evidence.length < 2) {
+  checkDate(insight.first_seen, `${path}.first_seen`, fail);
+  checkDate(insight.updated, `${path}.updated`, fail);
+  if (
+    DATE_PATTERN.test(insight.first_seen) &&
+    DATE_PATTERN.test(insight.updated) &&
+    insight.first_seen > insight.updated
+  ) {
+    fail(`${path}.first_seen`, "必须 <= updated");
+  }
+
+  checkNonEmptyString(insight.next, `${path}.next`, fail);
+
+  if (!Array.isArray(insight.evidence) || insight.evidence.length < 2) {
     fail(`${path}.evidence`, "必须至少有 2 条");
   } else {
-    for (let index = 0; index < note.evidence.length; index += 1) {
-      validateEvidence(note.evidence[index], `${path}.evidence[${index}]`, eventIds, fail);
+    for (let index = 0; index < insight.evidence.length; index += 1) {
+      validateEvidence(insight.evidence[index], `${path}.evidence[${index}]`, eventIds, fail);
     }
   }
 
-  if (note.kind === "脑洞" && typeof note.falsify === "string" && note.falsify.trim() === "") {
-    fail(`${path}.falsify`, "脑洞类笔记必须填写 falsify");
+  if (!Array.isArray(insight.history) || insight.history.length < 1) {
+    fail(`${path}.history`, "必须至少有 1 条");
+  } else {
+    for (let index = 0; index < insight.history.length; index += 1) {
+      validateHistory(insight.history[index], `${path}.history[${index}]`, fail);
+    }
+    for (let index = 1; index < insight.history.length; index += 1) {
+      const prev = insight.history[index - 1];
+      const curr = insight.history[index];
+      if (DATE_PATTERN.test(prev?.date) && DATE_PATTERN.test(curr?.date) && prev.date > curr.date) {
+        fail(`${path}.history`, "必须按日期不降序排列");
+        break;
+      }
+    }
+    const last = insight.history[insight.history.length - 1];
+    if (last && DATE_PATTERN.test(last.date) && insight.updated !== last.date) {
+      fail(`${path}.updated`, "必须等于 history 最后一条的 date");
+    }
   }
 }
 
@@ -216,6 +312,33 @@ function validateEvidence(evidence, path, eventIds, fail) {
   checkNonEmptyString(evidence.title, `${path}.title`, fail);
   checkNonEmptyString(evidence.fact, `${path}.fact`, fail);
   checkHttpsUrl(evidence.url, `${path}.url`, fail);
+}
+
+function validateHistory(entry, path, fail) {
+  if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+    fail(path, "必须是对象");
+    return;
+  }
+  for (const key of HISTORY_KEYS) {
+    if (!(key in entry)) fail(path, `缺少字段 ${key}`);
+  }
+  for (const key of Object.keys(entry)) {
+    if (!HISTORY_KEYS.includes(key)) fail(path, `有多余字段 ${key}`);
+  }
+  checkDate(entry.date, `${path}.date`, fail);
+  checkNonEmptyString(entry.change, `${path}.change`, fail);
+}
+
+function checkDate(value, path, fail) {
+  if (typeof value !== "string" || !DATE_PATTERN.test(value)) {
+    fail(path, "必须是 YYYY-MM-DD");
+    return;
+  }
+  const [year, month, day] = value.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (date.getUTCFullYear() !== year || date.getUTCMonth() + 1 !== month || date.getUTCDate() !== day) {
+    fail(path, "必须是有效日期");
+  }
 }
 
 function checkNonEmptyString(value, path, fail) {
@@ -250,6 +373,9 @@ function checkSafetyText(text, path, fail) {
   if (/\bpassword\b/i.test(text) || text.includes("密码")) {
     fail(path, "不得出现密码相关内容");
   }
+  if (/代报|报名资料|注册详情/.test(text)) {
+    fail(path, "不得出现报名或注册细节");
+  }
 }
 
 function loadJson(url) {
@@ -276,14 +402,15 @@ function main() {
     process.exit(1);
   }
 
-  const errors = validateNotes(data, eventsData, raw);
+  const { errors, warnings } = validateNotes(data, eventsData, raw);
+  for (const warning of warnings) console.warn(`警告: ${warning}`);
   if (errors.length > 0) {
     console.error(`notes 校验失败（${errors.length}）`);
     for (const error of errors) console.error(`- ${error}`);
     process.exit(1);
   }
   console.log(
-    `notes 校验通过：${data.notes.length} 条 · 样本 ${data.sample.event_count} 场 / ${data.sample.session_count} 场次`,
+    `notes 校验通过：${data.themes.length} 主题 · ${data.insights.length} 张卡 · 样本 ${data.sample.event_count} 场 / ${data.sample.session_count} 场次`,
   );
 }
 

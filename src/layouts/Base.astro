@@ -105,10 +105,20 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
         </nav>
 
         <div class="header-tools">
-          <button type="button" class="filter-trigger mobile-only" id="mobile-filter-open" aria-expanded="false" aria-controls="more-filters">
-            筛选
-            <span class="filter-badge" id="mobile-filter-badge" hidden></span>
-          </button>
+          {
+            current !== "notes" && (
+              <button
+                type="button"
+                class="filter-trigger mobile-only"
+                id="mobile-filter-open"
+                aria-expanded="false"
+                aria-controls="more-filters"
+              >
+                筛选
+                <span class="filter-badge" id="mobile-filter-badge" hidden></span>
+              </button>
+            )
+          }
           <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深色模式">
             <svg class="icon-sun" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path

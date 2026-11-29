@@ -1,78 +1,92 @@
 ---
-const { note } = Astro.props;
-const isSpeculation = note.kind === "脑洞";
-const evidenceCount = note.evidence.length;
+const { insight, isFresh = false } = Astro.props;
+const evidenceCount = insight.evidence.length;
+const updatedLabel = insight.updated.slice(5).replace("-", "/");
+const historyNewestFirst = [...insight.history].reverse();
+const historyVisible = historyNewestFirst.slice(0, 3);
+const historyExtra = historyNewestFirst.slice(3);
+const lowConfidence = insight.confidence === "低";
+const metaConfidence = lowConfidence ? "置信 低 · 猜测" : `置信 ${insight.confidence}`;
 ---
 
-<article
-  id={note.id}
-  class:list={["note-card", isSpeculation && "is-speculation"]}
-  data-kind={note.kind}
-  data-confidence={note.confidence}
-  data-tags={JSON.stringify(note.tags)}
-  data-search={`${note.title} ${note.hook} ${note.body} ${note.tags.join(" ")} ${note.kind}`.toLowerCase()}
->
-  <div class="note-card-head">
-    <div class="note-meta-row">
-      <span class="stamp stamp-sm">{note.kind}</span>
+<article id={insight.id} class="note-card" data-theme={insight.theme_id} data-status={insight.status}>
+  <details class="note-details">
+    <summary class="note-summary">
+      <p class="note-meta-row">
+        <span class="note-meta-text"
+          >{metaConfidence} · {evidenceCount} 条依据 ·{" "}
+          <span class:list={["note-updated", isFresh && "is-fresh"]}>{updatedLabel} 更新</span>
+          {
+            isFresh && (
+              <span class="note-fresh-mark" aria-label="最近更新">
+                新
+              </span>
+            )
+          }</span
+        >
+      </p>
+      <h3 class="note-title">{insight.title}</h3>
+      <p class="note-hook">{insight.summary}</p>
+      <span class="note-toggle-label"></span>
+    </summary>
+
+    <div class="note-card-body">
+      <p class="note-body">{insight.body}</p>
+
+      <h4 class="note-subhead">依据</h4>
+      <ul class="note-evidence-list">
+        {
+          insight.evidence.map((item) => (
+            <li>
+              <p class="note-fact">{item.fact}</p>
+              <p class="note-source">
+                {item.event_id ? (
+                  <a href={`/#${item.event_id}`} title={item.title}>
+                    {item.title}
+                  </a>
+                ) : (
+                  <a href={item.url} target="_blank" rel="noopener noreferrer">
+                    {item.title}
+                    <span class="ext-mark" aria-hidden="true">
+                      ↗
+                    </span>
+                    <span class="sr-only">（新窗口打开）</span>
+                  </a>
+                )}
+              </p>
+            </li>
+          ))
+        }
+      </ul>
+
+      <p class="note-next"><span class="note-next-label">接下来看：</span>{insight.next}</p>
+
+      <h4 class="note-subhead">更新记录</h4>
+      <ol class="note-history-list">
+        {
+          historyVisible.map((entry) => (
+            <li>
+              <time datetime={entry.date}>{entry.date.slice(5).replace("-", "/")}</time>
+              <span>{entry.change}</span>
+            </li>
+          ))
+        }
+      </ol>
       {
-        isSpeculation && (
-          <span class="note-ribbon" aria-hidden="true">
-            推测
-          </span>
+        historyExtra.length > 0 && (
+          <details class="note-history-more">
+            <summary>更早 {historyExtra.length} 条</summary>
+            <ol class="note-history-list">
+              {historyExtra.map((entry) => (
+                <li>
+                  <time datetime={entry.date}>{entry.date.slice(5).replace("-", "/")}</time>
+                  <span>{entry.change}</span>
+                </li>
+              ))}
+            </ol>
+          </details>
         )
       }
-      <span class:list={["note-confidence", `conf-${note.confidence}`]}>置信 {note.confidence}</span>
-      <button type="button" class="note-copy-link" data-note-id={note.id} aria-label={`复制链接：${note.title}`}>
-        复制链接
-      </button>
     </div>
-    <h2 class="note-title">
-      <a href={`#${note.id}`}>{note.title}</a>
-    </h2>
-    <p class="note-hook">{note.hook}</p>
-    <button type="button" class="note-toggle" aria-expanded="false" data-note-toggle>
-      <span class="note-toggle-label">展开</span>
-      <span class="note-evidence-count">{evidenceCount} 条依据</span>
-    </button>
-  </div>
-
-  <div class="note-card-body" hidden>
-    <p class="note-body">{note.body}</p>
-
-    <h3 class="note-subhead">依据</h3>
-    <ul class="note-evidence-list">
-      {
-        note.evidence.map((item) => (
-          <li>
-            <p class="note-fact">{item.fact}</p>
-            <p class="note-source">
-              {item.event_id ? (
-                <a href={`/#${item.event_id}`} title={item.title}>
-                  {item.title}
-                </a>
-              ) : (
-                <a href={item.url} target="_blank" rel="noopener noreferrer">
-                  {item.title}
-                  <span class="ext-mark" aria-hidden="true">
-                    ↗
-                  </span>
-                  <span class="sr-only">（新窗口打开）</span>
-                </a>
-              )}
-            </p>
-          </li>
-        ))
-      }
-    </ul>
-
-    <div class="note-falsify">
-      <h3 class="note-subhead">什么会推翻它</h3>
-      <p>{note.falsify}</p>
-    </div>
-
-    <ul class="note-tags" aria-label="标签">
-      {note.tags.map((tag) => <li>{tag}</li>)}
-    </ul>
-  </div>
+  </details>
 </article>

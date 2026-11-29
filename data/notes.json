@@ -1,281 +1,170 @@
 {
-  "updated_at": "2026-11-29T16:30:00+08:00",
-  "intro": "这一页不做统计，专门记那些藏在活动页角落里的东西，比如回放流向哪里、报名表问了什么、讲台上坐的是谁、时间排在几点、哪些话题没人提。每条都附上依据的活动和事实；标「脑洞」的是推测，同时写明什么情况能推翻它。样本来自本站收录的海外线上活动，外加少量主办方和产品官网，不代表整个行业。",
+  "schema_version": 3,
+  "updated_at": "2026-11-29T18:00:00+08:00",
+  "intro": "按主题记我从这些海外线上活动里看到的关键洞察。每张卡会随新活动更新，改动记在卡片的更新记录里。依据都链到具体活动或公开页面，标低置信的是我的猜测。",
   "sample": {
     "event_count": 43,
     "session_count": 56,
     "source": "data/events.json"
   },
-  "kinds": [
-    "观察",
-    "脑洞",
-    "反常识",
-    "缺席信号",
-    "词汇信号"
+  "themes": [
+    {
+      "id": "ai-visibility",
+      "title": "AI 搜索可见度",
+      "watch": "品牌怎么进 AI 的回答里，这个领域的打法、归属和衡量往哪走。",
+      "open_questions": [
+        "GEO 这个名字什么时候会定下来，跟着谁定？",
+        "AI 可见度的预算最后归 SEO、公关还是品牌？"
+      ]
+    },
+    {
+      "id": "gtm",
+      "title": "AI 时代的增长与 GTM",
+      "watch": "人人都能做产品以后，获客和 GTM 的重心怎么变，团队真正在用 AI 做什么。",
+      "open_questions": [
+        "要审批的免费工作坊，会后多久会有销售联系？"
+      ]
+    },
+    {
+      "id": "brand-voice",
+      "title": "品牌叙事与内容",
+      "watch": "AI 内容变便宜之后，品牌和个人怎么守住自己的声音，怎么把品牌变成 AI 能用的东西。",
+      "open_questions": [
+        "「像你自己」会不会变成一类单独的产品？"
+      ]
+    },
+    {
+      "id": "ai-app-education",
+      "title": "AI 产品怎么教用户",
+      "watch": "Manus 这类 AI 应用和模型、创作工具，怎么做课程、社区和教学。",
+      "open_questions": [
+        "Manus Fellow、Claude Community Leader 这类身份，之后会不会配统一课件和考核？"
+      ]
+    },
+    {
+      "id": "events-as-growth",
+      "title": "活动本身怎么做增长",
+      "watch": "主办方怎么把一场线上活动变成获客、销售或内容资产。",
+      "open_questions": [
+        "公开的活动文字稿，会不会真的出现在 AI 搜索的引用里？"
+      ]
+    }
   ],
-  "notes": [
+  "insights": [
     {
-      "id": "replay-is-the-business-model",
-      "kind": "观察",
-      "title": "回放流向哪里，钱就从哪里来",
-      "hook": "同样是录了像，有人挂上官网，有人锁进会员库，有人只发邮件，三条路对应三种生意。",
-      "body": "把回放的去向排一排，比看主题更能看清主办方靠什么活。做工具的 Wellows、Deepline、Gohvio 把录像放到自己官网，Deepline 连章节和逐段文字稿都整理出来，录像在这里就是长期挂着的内容资产。Willa 把二十多场工作坊的回放锁在会员库里，回放本身就是它卖的东西。DataXGrowth 和 Livestorm 只在会后给报名者发邮件，录像换来的是一个继续跟进的理由。Midjourney 干脆不留录像。下次碰到一个陌生主办方，先问一句回放去哪了，多半就能猜到它的收入结构。",
-      "evidence": [
-        {
-          "event_id": "deepline-deepdives-gtm-ai-office-hours",
-          "title": "Deepline Deepdives",
-          "url": "https://deepline.com/office-hours",
-          "fact": "office hours 页面为每场公开录像、摘要、要点、章节和逐段文字稿"
-        },
-        {
-          "event_id": "wellows-s4-make-ai-quote-you",
-          "title": "Wellows Session 4: Make AI Quote You",
-          "url": "https://wellows.com/webinars/make-ai-quote-you/",
-          "fact": "回放公开挂在 Wellows 官网 webinars 栏目"
-        },
-        {
-          "event_id": null,
-          "title": "Willa Replays (members only)",
-          "url": "https://www.joinwilla.com/events/past",
-          "fact": "往期工作坊回放列表全部标注 Members Watch This，加入会员才能看"
-        },
-        {
-          "event_id": "building-your-marketing-ai-operating-system",
-          "title": "Building Your Marketing AI Operating System",
-          "url": "https://dataxgrowth.com/webinars/marketing-ai-operating-system/",
-          "fact": "页面写明会后一小时内通过邮件把录像和两页清单发给报名者"
-        },
-        {
-          "event_id": "midjourney-office-hours",
-          "title": "Midjourney Office Hours",
-          "url": "https://luma.com/midjourney",
-          "fact": "每周例会，已结束场次未见公开录屏"
-        }
-      ],
+      "id": "offsite-consensus",
+      "theme_id": "ai-visibility",
+      "title": "AI 推荐看的是别人怎么说你，GEO 课大半在讲站外",
+      "summary": "好几场 GEO 课把重点放在评测站、Reddit 这类站外来源上，改自家网站只是其中一块。",
+      "body": "Wellows 第三场直接讲 AI 的推荐来自评测站、Reddit 和「最佳」榜单。Coalition 的电商课说外部共识来自新闻、Reddit 和评论。UnitedAds 和 Tenacious Marketing 都把站外提及、第三方评测列成单独一块，Cassie Egli 那场把 YouTube、播客嘉宾和公关放在一起讲。我的感觉是 GEO 正在变得越来越像公关和口碑，单靠 SEO 那套不够。",
       "confidence": "高",
-      "falsify": "如果某个工具公司把回放锁起来、某个会员社区反而全部公开，而两者收入结构没有相应变化，这条对应关系就站不住。",
-      "tags": ["回放", "商业模式", "内容资产"]
-    },
-    {
-      "id": "events-as-ai-training-food",
-      "kind": "脑洞",
-      "title": "办活动，其实是在给 AI 喂料",
-      "hook": "教人怎么被 AI 引用的公司，正在用自己的活动文字稿去争取被 AI 引用。",
-      "body": "Deepline 每场 office hours 都整理成带时间戳的问答文字稿，问题写得像搜索词，回答里反复出现自家产品名和 Claude Code。Wellows 在官网放了 llms.txt 和一页写给 AI 看的公司说明，把 AEO、GEO、LLMO 这些叫法全列一遍，回放页也公开挂着。假设：这类公司办活动的一个隐藏目的，是批量生产「真实专家问答」形态的语料，让 AI 回答相关问题时更容易引用到它们。要验证，可以拿文字稿里的典型问题去问 ChatGPT 或 Perplexity，看引用来源里有没有这些页面；如果几个月后仍然从不出现，这个脑洞就可以放下。",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
-          "event_id": "deepline-deepdives-gtm-ai-office-hours",
-          "title": "Deepline Deepdives",
-          "url": "https://deepline.com/office-hours",
-          "fact": "11/10 场公开 60 分钟录像、章节和逐段发言稿，含 Clay 迁移到 Claude Code 的问答"
-        },
-        {
-          "event_id": null,
-          "title": "Wellows AI Info",
-          "url": "https://wellows.com/ai-info/",
-          "fact": "官网有一页专门写给 AI 的公司说明，列出 AEO、GEO、AI SEO、LLMO 等同义叫法"
-        },
-        {
-          "event_id": null,
-          "title": "Wellows llms.txt",
-          "url": "https://wellows.com/llms.txt",
-          "fact": "提供 llms.txt，并说明旧的产品定位已过时"
-        },
-        {
           "event_id": "wellows-s3-why-ai-trusts-your-competitors",
-          "title": "Wellows Session 3",
-          "url": "https://wellows.com/webinars/why-ai-trusts-your-competitors/",
-          "fact": "回放公开在官网"
-        }
-      ],
-      "confidence": "低",
-      "falsify": "用文字稿里的问题在主流 AI 搜索里反复查询，若这些页面始终不被引用，或主办方从不更新这些页面，就说明它们只是普通的回放存档。",
-      "tags": ["GEO", "内容资产", "假设"]
-    },
-    {
-      "id": "webinar-series-before-black-friday",
-      "kind": "脑洞",
-      "title": "五周连播，正好停在黑五前一天",
-      "hook": "一套免费课的节奏表，可能就是一张促销日历。",
-      "body": "Wellows 的系列直播每周四一场，第五场「30 天 AI 可见度计划」排在美东 11 月 26 日，也就是感恩节当天，收官后紧接着就是黑五。它的定价页随后挂出黑五折扣，前三个月七折，优惠码叫 CITED30。第五场有 540 人参加，讲的正好是「回去照这个计划做」，而照计划做需要一个能每天追踪引用的工具。假设：这五周就是一条拉长的购买前教育，最后一课把需求推到顶点，第二天折扣接住。证据还差一环，就是确认折扣开始的日期，以及参会者有没有收到专属优惠。",
-      "evidence": [
-        {
-          "event_id": "wellows-s5-30-day-ai-visibility-plan",
-          "title": "Wellows Session 5: Your 30-Day AI Visibility Plan, Built Live",
-          "url": "https://luma.com/ojdo9nr5",
-          "fact": "收官场排在上海时间 11/27 00:00（美东 11/26），Luma 显示 540 人参加"
-        },
-        {
-          "event_id": null,
-          "title": "Wellows Pricing",
-          "url": "https://wellows.com/pricing/",
-          "fact": "定价页挂出 Black Friday 前三个月 30% off，优惠码 CITED30"
-        },
-        {
-          "event_id": "wellows-s3-why-ai-trusts-your-competitors",
-          "title": "Wellows Session 3",
+          "title": "Wellows Webinar, Session 3: Why AI Trusts Your Competitors",
           "url": "https://luma.com/5gvy9c70",
-          "fact": "系列固定在周四 11:00 AM ET"
-        }
-      ],
-      "confidence": "低",
-      "falsify": "如果折扣在系列开始之前就已上线，或参会者没有收到任何与课程相关的优惠，这条节奏就只是巧合。",
-      "tags": ["定价", "系列活动", "转化", "假设"]
-    },
-    {
-      "id": "approval-gate-is-a-sales-filter",
-      "kind": "观察",
-      "title": "「需审批」三个字，是销售在筛人",
-      "hook": "免费活动加一道审批，要挡的往往是不会成为客户的人。",
-      "body": "Metadata 的智能体 GTM 工作坊写明只面向 B2B 科技公司的 CMO 和营销副总裁，免费但要审批，第三场已经满员，报名列表里有三百五十人左右。Metadata 自己卖的就是 B2B 广告和获客，两小时讲自己怎么搭引擎，台下坐的正好是它最想见的买家。Sphere 把 GEO 圆桌写成私人场，MNG Summit、INTRO Marketing 的场次也要审批。免费是为了让人愿意来，审批是为了只让对的人进来。对外看这是「限额保证质量」，对内这份名单的价值大概不亚于一场展会。",
-      "evidence": [
-        {
-          "event_id": "agentic-gtm-engine-round-3",
-          "title": "Building an Agentic GTM Engine Workshop - Round 3",
-          "url": "https://luma.com/agentic_gtm_round3",
-          "fact": "面向 B2B 科技公司 CMO 与营销 VP，页面显示 Event Full，报名者约 350 人"
-        },
-        {
-          "event_id": "agentic-gtm-engine-round-2",
-          "title": "Building an Agentic GTM Engine Workshop - Round 2",
-          "url": "https://luma.com/agentic_gtm_round2",
-          "fact": "同一内容第二场，免费需审批"
-        },
-        {
-          "event_id": "why-geo-why-now",
-          "title": "Why Geo, Why Now?",
-          "url": "https://luma.com/ni4xk1ja",
-          "fact": "日历注明私人线上圆桌，需审批"
-        },
-        {
-          "event_id": "stand-out-on-linkedin-personal-branding-ai",
-          "title": "Stand out on LinkedIn",
-          "url": "https://luma.com/r0yrir43",
-          "fact": "报名需主办方审批"
-        }
-      ],
-      "confidence": "中",
-      "falsify": "如果审批几乎全部通过、会后也没有任何销售跟进，审批就只是控制人数，谈不上筛选客户。",
-      "tags": ["获客", "ICP", "报名门槛"]
-    },
-    {
-      "id": "form-fields-draw-the-map",
-      "kind": "观察",
-      "title": "报名表上的必填项，画出了真正的目标人群",
-      "hook": "线上活动人人能点进来，表单却悄悄问你住在哪、是不是创始人。",
-      "body": "Queens Tech + Innovation Challenge 的 AI GTM 工作坊在 Zoom 上开，看起来全球可达，报名表却要填邮编、创始人身份和参赛意向，课程本身是一个最高两万美元本地创业资助的入口。英国政府的 Business Academy 讲 AI 搜索里的品牌辨识度，要先登录政府学院账号。KiwiSaaS 通过 Humanitix 报名，电话是必填项；Alknz Praxis 要选国家；Learnmore 用 Microsoft Teams，需要微软账号。eComOne 更直接，文案写明面向年营收 300 万英镑以上的电商品牌。表单问什么，就说明主办方会拿你做什么。",
-      "evidence": [
-        {
-          "event_id": "building-an-ai-assisted-gtm-strategy",
-          "title": "Building an AI-Assisted GTM Strategy",
-          "url": "https://luma.com/o8t7dxsv",
-          "fact": "挂在 2027 Queens Tech + Innovation Challenge 下，可申请最高 $20K 资助，报名表含邮编与创始人身份等必填项"
-        },
-        {
-          "event_id": "uk-business-academy-distinctiveness-in-ai-search",
-          "title": "Distinctiveness in AI search",
-          "url": "https://www.business.gov.uk/business-academy/events/distinctiveness-in-ai-search-how-to-stand-out-and-get-found-16-december-2026/",
-          "fact": "报名需登录英国政府 Business Academy"
-        },
-        {
-          "event_id": "geo-for-b2b-saas-whats-working-now",
-          "title": "GEO for B2B SaaS",
-          "url": "https://events.humanitix.com/geo-for-b2b-saas-what-s-working-now",
-          "fact": "Humanitix 报名页电话为必填"
-        },
-        {
-          "event_id": "ecomone-geo-for-growing-ecommerce-brands",
-          "title": "Earn Authority, Win Visibility",
-          "url": "https://www.eventbrite.co.uk/e/earn-authority-win-visibility-geo-for-growing-ecommerce-brands-tickets-2004808656660",
-          "fact": "文案写明面向年营收 £3m 以上电商品牌"
-        }
-      ],
-      "confidence": "中",
-      "falsify": "如果这些字段在会后从未被用于筛选资格或联系，它们只是平台默认模板。",
-      "tags": ["ICP", "报名表", "本地化"]
-    },
-    {
-      "id": "panel-seats-are-for-sale",
-      "kind": "观察",
-      "title": "讲台上的座位，很多是买来的",
-      "hook": "看一场「媒体直播」，先数数台上有几家供应商。",
-      "body": "Search Engine Journal 的三小时 SEJ Live，三节各配一位外部嘉宾，分别来自 AirOps、Uberall 和 CallRail，三家都卖与议题对应的工具。第一节讲哪些打法拿到了引用，AirOps 做的就是 AI 搜索内容；第三节讲怎么衡量 AI 流量和转化，CallRail 做的就是来电与归因。PRWeek 那场 GEO 直播的报名页架在资源下载平台上，页脚写着 Compliments of UNICEPTA，主讲之一就是 UNICEPTA 负责 go-to-market 的高管。Coalition 的电商 webinar 请来 Shopify 的合作伙伴解决方案工程师。议程是公共的，嘉宾席是付费渠道，两者叠在一起才是完整的活动。",
-      "evidence": [
-        {
-          "event_id": "sej-live-2026-12-ai-search-strategy",
-          "title": "SEJ Live: Headed into 2027",
-          "url": "https://www.searchenginejournal.com/sejlive-december9/",
-          "fact": "三节嘉宾含 AirOps Head of AI Search、Uberall VP、CallRail VP，报名即送录像"
-        },
-        {
-          "event_id": "prweek-unicepta-prs-seat-at-the-geo-table",
-          "title": "PR's Seat at the GEO Table",
-          "url": "https://pr-resources.prweek.com/free/w_defa11990/?p=w_defa11990",
-          "fact": "报名页署 Compliments of: UNICEPTA，主讲为 UNICEPTA SVP go-to-market"
+          "fact": "讲 AI 的推荐来自评测站、Reddit 和「最佳」榜单，演示怎么找出品类里 AI 信任的网站"
         },
         {
           "event_id": "coalition-agentic-commerce-playbook",
-          "title": "From AI Discovery to Checkout",
-          "url": "https://coalitiontechnologies.com/from-ai-discovery-to-checkout-the-agentic-commerce-playbook",
-          "fact": "与 Shopify Senior Partner Solutions Engineer 同台"
+          "title": "From AI Discovery to Checkout: The Agentic Commerce Playbook",
+          "url": "https://coalitiontechnologies.com/from-ai-discovery-to-checkout-the-agentic-commerce-playbook-webinar",
+          "fact": "讲引用份额、品牌舆情，以及新闻、Reddit 和评论形成的外部共识"
+        },
+        {
+          "event_id": "unitedads-geo-source-in-ai-answers",
+          "title": "How to make your company a source in AI answers",
+          "url": "https://unitedads.com/services/training/geo",
+          "fact": "课程内容含加强站外提及与评测"
+        },
+        {
+          "event_id": "tenacious-marketing-recommended-by-ai-2026-12",
+          "title": "How to Get Your Business Recommended by AI — December 2026",
+          "url": "https://honedperformance.uk/events/how-to-get-your-business-recommended-by-ai-2026-12",
+          "fact": "讲权威与信任信号，以及 LinkedIn、YouTube 和第三方提及的作用"
+        },
+        {
+          "event_id": "the-ai-visibility-playbook",
+          "title": "The AI Visibility Playbook: 4 Experts, 4 Strategies, One Goal",
+          "url": "https://luma.com/hofuddqs",
+          "fact": "把 AI 可见度、YouTube、播客嘉宾和公关放在一起讲"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果能查到这些嘉宾席位与赞助无关（例如媒体明确说明无赞助），这条就要降级为「行业同行交流」。",
-      "tags": ["赞助", "媒体", "合作渠道"]
+      "next": "看接下来的 GEO 课里，讲页面结构的比重是继续下降，还是又回来了。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "who-owns-the-ai-answer",
-      "kind": "反常识",
-      "title": "AI 答案没有主人，于是大家都来认领",
-      "hook": "GEO 真正的战场不在算法里，在公司内部的组织架构图上。",
-      "body": "同一件事，SEO 代理商说是搜索的延伸，PRWeek 那场直接把标题定成「公关在 GEO 桌上的座位」，说 AI 引用的来源本来就是公关多年经营的媒体报道。Fresh Egg 反过来提醒，GEO 更像品牌渠道，不像效果渠道，言下之意是别用 SEO 的 KPI 去考核它。Wellows 这样的工具则把外联和媒体投递功能塞进每个套餐。谁能把「AI 怎么描述我们」做成一个能向老板汇报的数字，谁就能拿走这块预算。反过来想，现在课程越热闹，说明这个岗位越没人真正负责。",
+      "id": "geo-owner-and-metric",
+      "theme_id": "ai-visibility",
+      "title": "GEO 归哪个部门还没定，谁先拿出能汇报的数字可能就归谁",
+      "summary": "公关、SEO 和品牌都在说这块归自己，几场课同时开始讲怎么衡量和汇报。",
+      "body": "PRWeek 那场标题就是公关在 GEO 桌上的位置，页面写着很多组织里没人负责 AI 答案，还要讲怎么把 AI 可见度做成给管理层看的指标。Fresh Egg 说 GEO 更像品牌渠道，不像效果渠道。SEJ Live 第三节专讲怎么衡量 AI 流量和转化，KiwiSaaS 那场讲怎么补归因缺口。归属和衡量是绑在一起的，我猜衡量方法定下来，预算也就有主了。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "prweek-unicepta-prs-seat-at-the-geo-table",
-          "title": "PR's Seat at the GEO Table",
+          "title": "PR's Seat at the GEO Table: How PR Can Take Ownership of AI Visibility",
           "url": "https://pr-resources.prweek.com/free/w_defa11990/?p=w_defa11990",
           "fact": "页面写明在很多组织里没人负责 AI 答案，并讨论如何与 SEO、内容团队避免地盘之争"
         },
         {
           "event_id": "fresh-egg-principles-of-good-geo",
-          "title": "The Principles of Good GEO",
+          "title": "From clarity to confidence: the principles of good GEO",
           "url": "https://www.freshegg.co.uk/events-and-webinars/free-session-from-clarity-to-confidence-the-principles-of-good-geo/",
-          "fact": "提出 GEO 更像品牌渠道而不是效果渠道"
-        },
-        {
-          "event_id": null,
-          "title": "Wellows Pricing",
-          "url": "https://wellows.com/pricing/",
-          "fact": "各档套餐都含 outreach 和 pitches 功能"
+          "fact": "提出 GEO 更像品牌渠道而不是效果渠道，并讲提示词追踪能说明什么不能说明什么"
         },
         {
           "event_id": "sej-live-2026-12-ai-search-strategy",
-          "title": "SEJ Live",
+          "title": "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
           "url": "https://www.searchenginejournal.com/sejlive-december9/",
           "fact": "第三节专讲如何衡量 AI 流量并汇报业务影响"
+        },
+        {
+          "event_id": "geo-for-b2b-saas-whats-working-now",
+          "title": "GEO for B2B SaaS: What's working now",
+          "url": "https://www.kiwisaas.com/events/geo-for-b2b-saas-whats-working-now",
+          "fact": "内容含如何补上 AI 搜索的归因缺口"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果半年后主流公司已普遍把 AI 可见度归到某一个固定部门，并有统一指标，这场认领就结束了。",
-      "tags": ["GEO", "组织", "预算"]
+      "next": "看招聘职位和课程标题里，AI 可见度是挂在 SEO、公关还是品牌下面。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "the-name-is-not-settled",
-      "kind": "词汇信号",
-      "title": "一个品类，五个名字",
-      "hook": "大家还在为它叫什么吵，说明谁也没拿到定义权。",
-      "body": "同一件事在这批活动里叫法各不相同。英国代理商偏爱 GEO，Tenacious Marketing 一节课里要先解释 SEO、AEO、GEO 的区别，SEJ 自己叫 AI search，FAQ 里又补一句「对，就是 GEO 和 AEO」，Wellows 干脆在官网把 AEO、GEO、AI SEO、AI search visibility、LLMO 全部列成同义词，谁搜哪个都能找到它。命名没定下来的品类，课程会特别多，因为每家都要先花十分钟讲「我们说的这个是什么」。可以留意哪家媒体或分析机构先出排名、先出年度报告，名字往往跟着它定下来。",
+      "id": "geo-name-not-settled",
+      "theme_id": "ai-visibility",
+      "title": "这个品类还没有统一的名字",
+      "summary": "GEO 和 AEO 等好几种叫法混着用，很多课要先花时间解释在讲什么。",
+      "body": "Tenacious Marketing 的课第一项就是讲 SEO、AEO 和 GEO 的区别。SEJ 主标题用 AI search，FAQ 里又补一句说就是 GEO 和 AEO。Wellows 官网干脆把五种叫法都列成同义词。英国和德国的代理商多用 GEO。名字没定说明这个市场还早，谁来定义它还没分出来。我想看哪家媒体或机构先出排名或年度报告，名字可能跟着它走。",
+      "confidence": "高",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "tenacious-marketing-recommended-by-ai-2026-12",
-          "title": "How to Get Your Business Recommended by AI",
+          "title": "How to Get Your Business Recommended by AI — December 2026",
           "url": "https://honedperformance.uk/events/how-to-get-your-business-recommended-by-ai-2026-12",
           "fact": "课程第一项是讲 SEO、AEO 与 GEO 的区别"
         },
         {
           "event_id": "sej-live-2026-12-ai-search-strategy",
-          "title": "SEJ Live",
+          "title": "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
           "url": "https://www.searchenginejournal.com/sejlive-december9/",
           "fact": "主标题用 AI Search，FAQ 单独回答 Is this about GEO and AEO"
         },
@@ -292,16 +181,24 @@
           "fact": "德国机构课程页使用 GEO"
         }
       ],
-      "confidence": "高",
-      "falsify": "如果接下来几个月新上的活动标题集中到同一个词上，说明命名已经收敛。",
-      "tags": ["GEO", "AEO", "词汇"]
+      "next": "如果几个月后新活动标题都用回同一个词，就把这张卡改成「名字定了」。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "tool-founders-open-agencies",
-      "kind": "反常识",
-      "title": "做工具的人，悄悄开起了代理公司",
-      "hook": "软件吃掉服务的故事，在 GEO 这里倒着走了一遍。",
-      "body": "KiwiSaaS 那场的嘉宾 Toby Cox 做的是 Geodde，一个给 Webflow 站点自动产出 AI 搜索内容的工具，他是独立创始人，强调整家公司由 AI 驱动。可他在 2026 年 8 月又开了一家叫 After Search 的代理公司，承诺 90 天让客户在 AI 搜索里被看见。这批 43 场里，代理商、咨询和培训机构是最大的主办群体，有 16 场。假设：GEO 现阶段很难靠工具单独交付结果，客户买的是「有人替我盯着」，于是工具方往服务走，服务方拿课程获客。如果明年这些代理商纷纷推出自有软件，就说明钟摆又摆回去了。",
+      "id": "geo-tools-go-service",
+      "theme_id": "ai-visibility",
+      "title": "GEO 工具方在往服务走",
+      "summary": "做 GEO 工具的创始人又开了代理公司，主办 GEO 课最多的也是代理商。",
+      "body": "KiwiSaaS 那场的嘉宾 Toby Cox 做 Geodde，一个主打 AI 驱动的 GEO 平台，2026 年 8 月又开了代理公司 After Search，承诺 90 天让客户在 AI 搜索里被看见。Wellows 的每档套餐都带外联和媒体投递功能。这批活动里代理商、咨询和培训机构是最大的主办群体，有 16 场。我猜 GEO 现在光靠软件很难交付结果，客户买的是有人帮忙盯着。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "geo-for-b2b-saas-whats-working-now",
@@ -322,34 +219,230 @@
           "fact": "2026 年 8 月起同时担任代理公司 After Search 创始人，主打 90 天在 AI 搜索中可见"
         },
         {
-          "event_id": "fresh-egg-principles-of-good-geo",
-          "title": "The Principles of Good GEO",
-          "url": "https://www.freshegg.co.uk/events-and-webinars/free-session-from-clarity-to-confidence-the-principles-of-good-geo/",
-          "fact": "代理商主办的 GEO 课之一"
+          "event_id": null,
+          "title": "Wellows Pricing",
+          "url": "https://wellows.com/pricing/",
+          "fact": "各档套餐都含 outreach 和 pitches 功能"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果更多 GEO 工具公司证明纯软件就能留住客户（续费高、无需服务），这条就只是个例。",
-      "tags": ["GEO", "代理商", "服务化"]
+      "next": "看有没有 GEO 工具靠纯软件留住客户，或者代理商反过来推出自有软件。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "marketing-moves-into-the-repo",
-      "kind": "观察",
-      "title": "营销人开始住进代码仓库",
-      "hook": "品牌手册、获客流程、写作风格，正在变成一个个可以被 AI 调用的文件。",
-      "body": "AI Builders Israel 的工作坊让学员把定位、话术、语气和视觉规范放进一个私有仓库，要求自备 Claude Code Pro 或 Max 和 GitHub 账号，只收 15 人。Deepline 把获客流程写成存在仓库里的 Play 文件，让 Claude Code 去跑，还专门做了从 Clay 迁过来的技能。和 Livestorm 合办分享的 Corey Haines 维护着一套开源营销技能，已有五十多个。Time Rich 让学员搭 LinkedIn 写作技能，Willa 教人在桌面端配置 Claude 社媒助手。营销知识的载体正在从幻灯片和 Notion 页变成能被反复执行的规则文件，谁写的技能被装得多，谁就成了新的方法论作者。",
+      "id": "after-distribution-judgment",
+      "theme_id": "gtm",
+      "title": "「人人都能做产品」成了通用开场，有人开始往判断力上讲",
+      "summary": "分发是护城河这个说法已经很普遍，几场活动在讲下一步，也就是工具该用在哪、谁来拍板。",
+      "body": "Founder Institute DC 讲人人都能快速做出产品时怎么靠 GTM 拉开差距，MNG Summit 直接说分发才是真正的优势。MESA 的 AMA 说过去几年建的分发优势现在几周就能拼出来，护城河变成判断工具用在哪。Gohvio 讲销售、市场和财务口径不一致时，AI 只会让大家吵得更快，要定谁拍板。我猜下一波课题会更多讲判断和决策权。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "go-to-market-in-the-ai-era",
+          "title": "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
+          "url": "https://fi.co/e/409002",
+          "fact": "主题为人人都能做产品时如何靠 GTM 拉开差距"
+        },
+        {
+          "event_id": "stand-out-on-linkedin-personal-branding-ai",
+          "title": "Stand out on LinkedIn: Personal branding in the age of AI",
+          "url": "https://luma.com/r0yrir43",
+          "fact": "开场句 Everyone can build. Not everyone gets seen."
+        },
+        {
+          "event_id": "new-playbook-ama-gtm-marketing-ai-era",
+          "title": "The New Playbook AMA: Go-to-Market & Marketing in the AI Era",
+          "url": "https://luma.com/p4dkaw1p",
+          "fact": "护城河变成判断把工具用在哪里"
+        },
+        {
+          "event_id": "gohvio-fireside-ai-helps-everyone-argue-faster",
+          "title": "AI Helps Everyone Argue Faster. Now What?（Fireside & Firefights: AI Edition）",
+          "url": "https://gohvio.io/fireside/2026-12",
+          "fact": "讨论给 AI 设护栏、谁拍板、哪些环节保留人的判断"
+        },
+        {
+          "event_id": null,
+          "title": "Willa Replays",
+          "url": "https://www.joinwilla.com/events/past",
+          "fact": "往期含 The Judgment Edge、Confident and Wrong 等判断力主题"
+        }
+      ],
+      "next": "每月数一次新活动标题里 judgment、taste 这类词有没有变多。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "agentic-gtm-consolidate",
+      "theme_id": "gtm",
+      "title": "讲智能体 GTM 的人，在讲收缩工具和留人",
+      "summary": "做过的人分享的多是把工具砍少，再搭编排层和定权限，很少在推更多工具。",
+      "body": "10XGTM 的两位创始人讲他们怎么把十多个 AI GTM 工具收到两个。Metadata 的工作坊除了讲各个渠道的智能体，重点是把渠道串起来的编排层，还专门讲失败案例。DataXGrowth 给出绿黄红三档 AI 权限规则和 30/60/90 天计划。Livestorm 那场讲人只在要判断的地方介入。看起来实际在用的团队，关心的是可控和省事。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "how-much-of-your-next-product-launch-can-ai-handle",
+          "title": "How Much of Your Next Product Launch Can AI Actually Handle?",
+          "url": "https://luma.com/a0sfrkgz",
+          "fact": "讲他们如何把十多个 AI GTM 工具收束到两个"
+        },
+        {
+          "event_id": "agentic-gtm-engine-round-2",
+          "title": "Building an Agentic GTM Engine Workshop - Round 2",
+          "url": "https://luma.com/agentic_gtm_round2",
+          "fact": "覆盖出站邮件、LinkedIn、付费广告智能体和串起渠道的编排层，也直接讲失败案例"
+        },
+        {
+          "event_id": "building-your-marketing-ai-operating-system",
+          "title": "Building Your Marketing AI Operating System",
+          "url": "https://dataxgrowth.com/webinars/marketing-ai-operating-system/",
+          "fact": "给出「绿/黄/红」的 AI 权限规则和 30/60/90 天落地计划"
+        },
+        {
+          "event_id": "stop-being-the-middleman",
+          "title": "Stop Being the Middleman: Become the Marketer-in-the-Loop.",
+          "url": "https://app.livestorm.co/livestorm-marketing/stop-being-the-middleman-become-the-marketer-in-the-loop",
+          "fact": "marketer-in-the-loop 框架，人只在需要判断的地方介入"
+        }
+      ],
+      "next": "看接下来的 GTM 课是继续讲收缩和治理，还是又回到工具清单。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "approval-workshop-as-pipeline",
+      "theme_id": "gtm",
+      "title": "B2B 公司用要审批的免费工作坊直接见买家",
+      "summary": "免费但要审批、只收特定职位，这种工作坊本身就是一条获客渠道。",
+      "body": "Metadata 自己卖 B2B 广告和获客，它的智能体 GTM 工作坊只面向 B2B 科技公司的 CMO 和营销 VP，免费但要审批，第三场满员，报名的有三百五十人左右。两小时讲它自己怎么搭引擎，台下正好是它想见的买家。Sphere 的 GEO 圆桌写成私人场，INTRO Marketing 那场也要审批。我猜审批主要在挑人，这份名单的价值可能不比一场展会少。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "agentic-gtm-engine-round-3",
+          "title": "Building an Agentic GTM Engine Workshop - Round 3",
+          "url": "https://luma.com/agentic_gtm_round3",
+          "fact": "面向 B2B 科技公司 CMO 与营销 VP，页面显示 Event Full，报名者约 350 人"
+        },
+        {
+          "event_id": "agentic-gtm-engine-round-2",
+          "title": "Building an Agentic GTM Engine Workshop - Round 2",
+          "url": "https://luma.com/agentic_gtm_round2",
+          "fact": "同一内容第二场，免费需审批"
+        },
+        {
+          "event_id": "why-geo-why-now",
+          "title": "Why Geo, Why Now?",
+          "url": "https://luma.com/ni4xk1ja",
+          "fact": "日历注明私人线上圆桌，需审批"
+        },
+        {
+          "event_id": "how-much-of-your-next-product-launch-can-ai-handle",
+          "title": "How Much of Your Next Product Launch Can AI Actually Handle?",
+          "url": "https://luma.com/a0sfrkgz",
+          "fact": "免费但需审批"
+        }
+      ],
+      "next": "如果审批几乎全过、会后也没有销售跟进，这张卡就降级。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "sound-like-you",
+      "theme_id": "brand-voice",
+      "title": "「像你自己」成了 AI 内容课的卖点",
+      "summary": "课程和产品文案开始卖「不像 AI 写的」，前几年卖的是效率。",
+      "body": "Learnmore 的课叫 AI Slop vs Brand Gold，Geodde 首页写着 Sounds like you, not like slop，Willa 有一场叫 Em Dash Rehab，教人让 AI 别满篇破折号。MNG Summit 的工作坊要搭保留个人语气的内容流程，Time Rich 让学员搭更像自己的写作技能。我猜一份能让模型学会你风格的样本，以后会是能单独做成产品的东西。",
+      "confidence": "高",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "learnmore-ai-slop-vs-brand-gold-2026-12",
+          "title": "AI Slop vs Brand Gold: Protecting What Makes Your Brand Unique",
+          "url": "https://learnmoreuk.com/events/ai-slop-vs-brand-gold-december-2026/",
+          "fact": "主题为避免千篇一律的 AI 内容、守住品牌声音"
+        },
+        {
+          "event_id": null,
+          "title": "Geodde",
+          "url": "https://geodde.com/",
+          "fact": "首页文案 Sounds like you, not like slop"
+        },
+        {
+          "event_id": null,
+          "title": "Willa Replays",
+          "url": "https://www.joinwilla.com/events/past",
+          "fact": "往期含 Em Dash Rehab: How to get AI to Actually Write like YOU"
+        },
+        {
+          "event_id": "stand-out-on-linkedin-personal-branding-ai",
+          "title": "Stand out on LinkedIn: Personal branding in the age of AI",
+          "url": "https://luma.com/r0yrir43",
+          "fact": "搭建保留个人语气的 AI 辅助内容工作流"
+        },
+        {
+          "event_id": "build-your-ai-content-machine",
+          "title": "Build your AI Content Machine + Q&A",
+          "url": "https://luma.com/vymtv0pb",
+          "fact": "现场搭建更像自己的 LinkedIn 写作技能"
+        }
+      ],
+      "next": "如果「保持语气」类课报名明显冷于纯效率课，就说明这只是文案。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "brand-as-files",
+      "theme_id": "brand-voice",
+      "title": "品牌规范开始写成 AI 能读的文件",
+      "summary": "定位和语气这些规范被整理成仓库里的文件和技能，AI 每次干活前先读。",
+      "body": "AI Builders Israel 的工作坊让学员把品牌定位和语气等规范整理成私有仓库，让 Claude Code 每次写作前先读，还要搭按品牌规则审稿的技能。Deepline 把获客流程写成文件交给 Claude Code 跑。Corey Haines 维护着一套开源营销技能。Time Rich 让学员把定位写进智能体。品牌手册以前是给人看的 PDF，现在开始有一份给 AI 用的版本。",
+      "confidence": "高",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "codify-your-brand-ai-builders-israel",
-          "title": "Codify your brand",
+          "title": "Codify your brand: how to market with AI in 2027",
           "url": "https://luma.com/codify-your-brand-ido-assaf-2026",
           "fact": "把品牌规范写进私有仓库供 Claude Code 读取，限 15 人，需自备 Claude Code Pro/Max 与 GitHub"
         },
         {
           "event_id": "deepline-deepdives-gtm-ai-office-hours",
-          "title": "Deepline Deepdives",
+          "title": "Deepline Deepdives: GTM + AI Office Hours",
           "url": "https://deepline.com/office-hours",
-          "fact": "现场主题含 Clay 迁到 agent 工作流，并提到 Clay 到 Claude Code 的迁移技能"
+          "fact": "现场主题含 Clay 迁到 agent 工作流"
         },
         {
           "event_id": null,
@@ -358,40 +451,118 @@
           "fact": "Corey Haines 的开源营销技能合集"
         },
         {
-          "event_id": "stop-being-the-middleman",
-          "title": "Stop Being the Middleman",
-          "url": "https://app.livestorm.co/livestorm-marketing/stop-being-the-middleman-become-the-marketer-in-the-loop",
-          "fact": "Corey Haines 与 Livestorm 增长负责人合讲 marketer-in-the-loop"
-        },
-        {
           "event_id": "build-your-ai-content-machine",
-          "title": "Build your AI Content Machine",
+          "title": "Build your AI Content Machine + Q&A",
           "url": "https://luma.com/vymtv0pb",
-          "fact": "现场搭建更像自己的 LinkedIn 写作技能"
+          "fact": "现场把定位写入 AI 智能体"
         }
       ],
-      "confidence": "高",
-      "falsify": "如果这类「仓库化」工作坊始终停留在 15 人小班、没有扩散到大众营销课程，它就只是开发者圈的小众玩法。",
-      "tags": ["技能", "Claude Code", "营销运营"]
+      "next": "看这类课会不会走出 15 人小班，出现在普通营销课里。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "model-companies-outsource-classrooms",
-      "kind": "脑洞",
-      "title": "模型公司不开课，让社区替它开",
-      "hook": "教室里挂的是第三方的牌子，发的却是厂商的额度。",
-      "body": "这批活动里 Claude 出现得很频繁，可没有一场是 Anthropic 自己办的。Build with AI Club 的讲师 Arjita Sethi 在介绍里写着 Official Claude Community Leader；Willa 的往期回放里有一整套 Claude 工作流系列；Codify 工作坊要求学员自己买 Claude Code 订阅。Manus 走得更远，社区成员以 Manus Fellow 身份在各地办活动，页面写明「独立组织，不代表公司」，参与者可能拿到 Manus 额度。假设：AI 应用公司把教育外包给认证过的本地达人，用额度当燃料，自己省掉了讲师和场地，还躲开了「官方宣传」的不信任。可以观察这些社区领袖名单的增长，以及厂商是否开始为他们提供统一课件。",
+      "id": "strategy-before-ai",
+      "theme_id": "brand-voice",
+      "title": "好几场课在强调先把品牌想清楚，再交给 AI",
+      "summary": "讲 AI 做内容的课，越来越多先讲定位和策略，工具放在后面。",
+      "body": "Learn with Shemia 的迷你课主题就是品牌和传播策略必须放在把内容交给 AI 之前。Founder Institute DC 那场讲先把目标客户定义具体，用 AI 加速调研和内容但别千篇一律。Learnmore 要讲哪些环节需要人工把关。Queens 的内容课讲用 AI 突破卡壳，同时保留自己的视角。看起来大家用了一阵 AI 写东西以后，发现缺的是前面那一步。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "a-mini-masterclass-for-brands-using-ai-for-content",
+          "title": "A Mini-Masterclass for Brands Using AI for Content",
+          "url": "https://luma.com/oy3qy8y1",
+          "fact": "讨论品牌和传播策略为什么必须放在把内容交给 AI 之前"
+        },
+        {
+          "event_id": "go-to-market-in-the-ai-era",
+          "title": "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
+          "url": "https://fi.co/e/409002",
+          "fact": "用 AI 加速调研和内容但不千篇一律"
+        },
+        {
+          "event_id": "learnmore-ai-slop-vs-brand-gold-2026-12",
+          "title": "AI Slop vs Brand Gold: Protecting What Makes Your Brand Unique",
+          "url": "https://learnmoreuk.com/events/ai-slop-vs-brand-gold-december-2026/",
+          "fact": "讨论哪些环节需要人工把关"
+        },
+        {
+          "event_id": "content-strategy-you-can-sustain-ai",
+          "title": "How to Develop A Content Strategy You Can Sustain (and Where AI Can Actually Help You)",
+          "url": "https://luma.com/1wg0w8zm",
+          "fact": "用 AI 突破写作卡壳，同时保留自己的视角"
+        }
+      ],
+      "next": "看「先策略后 AI」会不会变成课程的固定开头。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "small-audience-over-reach",
+      "theme_id": "brand-voice",
+      "title": "个人品牌课在讲小而准的受众",
+      "summary": "newsletter 和 LinkedIn 课强调精准受众和能坚持的节奏，粉丝总数讲得少。",
+      "body": "AI Founder Playbook 那场标题就叫 You Don't Need 50,000 Subscribers，讲小而精准的受众为什么比大量社媒粉丝更值钱。MNG Summit 的主讲在全职工作之外经营 LinkedIn 和每周 newsletter，15 个月从 3.3K 涨到 26K 关注，课上重点是能坚持的发布节奏。Queens 的内容课也叫一套你能坚持的内容策略。AI 让产出变容易以后，大家开始在意谁在看、能不能持续。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "afp-office-hours-you-dont-need-50000-subscribers",
+          "title": "You Don't Need 50,000 Subscribers",
+          "url": "https://luma.com/aifounder-y5cc",
+          "fact": "讲小而精准的受众为什么比大量社媒粉丝更有价值"
+        },
+        {
+          "event_id": "stand-out-on-linkedin-personal-branding-ai",
+          "title": "Stand out on LinkedIn: Personal branding in the age of AI",
+          "url": "https://luma.com/r0yrir43",
+          "fact": "主讲 15 个月从 3.3K 涨到 26K 关注，课上定能坚持的发布节奏"
+        },
+        {
+          "event_id": "content-strategy-you-can-sustain-ai",
+          "title": "How to Develop A Content Strategy You Can Sustain (and Where AI Can Actually Help You)",
+          "url": "https://luma.com/1wg0w8zm",
+          "fact": "主题是搭一套自己能长期坚持的内容策略"
+        }
+      ],
+      "next": "样本还少，再看几场个人品牌课是不是同一个方向。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "community-teaches-for-vendors",
+      "theme_id": "ai-app-education",
+      "title": "讲 Claude 和 Manus 的课，多是社区成员在办",
+      "summary": "厂商自己很少出面开方法课，教学交给带认证身份的社区成员，配额度支持。",
+      "body": "这批活动里 Claude 出现得很多，没有一场是 Anthropic 办的。Build with AI Club 的讲师介绍写着 Official Claude Community Leader，Willa 有一整套 Claude 工作流回放。Manus 是社区成员以 Manus Fellow 身份办活动，写明不代表公司，有 Manus 额度支持。我猜 AI 应用公司在用额度和身份换本地讲师，也少了官方宣传的味道。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "build-with-ai-club-website-visitors-into-leads",
-          "title": "AI for Growth Lab: Turn Website Visitors into Leads",
+          "title": "AI for Growth Lab: Turn Website Visitors into Leads with AI",
           "url": "https://luma.com/build-ykof",
           "fact": "讲师介绍为 Official Claude Community Leader in San Francisco"
-        },
-        {
-          "event_id": "codify-your-brand-ai-builders-israel",
-          "title": "Codify your brand",
-          "url": "https://luma.com/codify-your-brand-ido-assaf-2026",
-          "fact": "需自备 Claude Code Pro/Max 订阅"
         },
         {
           "event_id": null,
@@ -400,22 +571,36 @@
           "fact": "往期含 The Real Claude Build Workflow #1–#4、Claude for Beginners 等"
         },
         {
+          "event_id": "codify-your-brand-ai-builders-israel",
+          "title": "Codify your brand: how to market with AI in 2027",
+          "url": "https://luma.com/codify-your-brand-ido-assaf-2026",
+          "fact": "需自备 Claude Code Pro/Max 订阅"
+        },
+        {
           "event_id": null,
           "title": "Manus Fellow Event | Your First AI Workflow",
           "url": "https://luma.com/542b4npm",
           "fact": "主办者自称独立 Manus Fellow，以 Manus credits 支持办活动，不代表公司发言"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果厂商官方课程开始占据主流、社区场次减少，或社区领袖身份与厂商资源并无关联，这个判断就不成立。",
-      "tags": ["社区", "大使计划", "Manus", "Claude"]
+      "next": "看社区领袖名单是否在变长，厂商会不会给他们统一课件。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "ai-apps-teach-offline",
-      "kind": "缺席信号",
-      "title": "线上课堂里，几乎看不到 AI 应用公司自己",
-      "hook": "Manus 类产品的课，在都柏林、科钦和斯洛伐克红十字会里，不在 Zoom 上。",
-      "body": "按这个站的收录口径，43 场线上活动里，由 AI 应用产品官方主讲方法课的几乎没有，Midjourney 和 Figma Weave 的例会更像答疑。去 Manus 的社区日历看，十二月排着都柏林的黑客松、圣莫尼卡十美元的工作坊、迪拜见面会、日本给女性的 AI 工作坊、斯洛伐克红十字会的行政应用课、玻利维亚大学的智能体实操，几乎全是线下，还常配饮料和社交时段。Lovable、Base44、Codex 则作为课程主题出现在 Willa 这类社区里。看上去，应用类产品更相信面对面教会第一个任务，而方法论型的线上课留给了代理商和社区。",
+      "id": "apps-teach-in-person",
+      "theme_id": "ai-app-education",
+      "title": "AI 应用的教学多在线下，带人做完第一个任务",
+      "summary": "Manus 社区的活动几乎都在线下，形式是带一个任务现场做，配社交时间。",
+      "body": "按这个站的收录口径，43 场线上活动里由 AI 应用官方来讲方法课的几乎没有。去 Manus 社区日历看，十二月的场次从都柏林排到迪拜，基本是线下。我看了其中一场，十美元的工作坊要求带一个重复性任务来现场做，含饮料和社交。Lovable 和 Base44 则作为课题出现在 Willa 这类社区里。我的感觉是应用类产品更信当面带人上手。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": null,
@@ -442,148 +627,144 @@
           "fact": "产品方线上活动以每周 office hours 形式出现"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果接下来 Manus、Lovable 等开始密集推出官方线上系列课，这个缺席就只是收录时间窗口造成的。",
-      "tags": ["缺席", "AI 应用", "线下", "社区"]
+      "next": "如果 Manus、Lovable 开始推官方线上系列课，这张卡要改。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "voice-is-the-new-scarcity",
-      "kind": "观察",
-      "title": "「像你自己」正在成为卖点",
-      "hook": "AI 让内容变便宜之后，最贵的形容词变成了「有人味」。",
-      "body": "细看课程文案，一个词反复冒头。Learnmore 的课直接叫「AI 垃圾内容对品牌黄金」，Geodde 的首页写着「听起来像你，不像 slop」，Willa 有一场叫 Em Dash Rehab，教人让 AI 别再满篇破折号。MNG Summit 承诺工作流「保住你的语气」，Build with AI Club 每次产出都要「voice-checked」，Time Rich 让学员搭「更像自己」的写作技能。几年前课程卖的是效率，现在卖的是不被认出来是 AI 写的。这背后有一个可交易的东西，就是一份能让模型模仿你的风格样本，谁先把它产品化，谁就站在这条需求的源头。",
+      "id": "creative-tools-host-other-models",
+      "theme_id": "ai-app-education",
+      "title": "创作工具的课在教别家的模型",
+      "summary": "讲视觉和视频的只有 3 场，其中 Figma Weave 教的是 Seedance 的提示词。",
+      "body": "Figma Weave 的 office hours 教人用绿幕素材，在 Weave 里调 Seedance 2.5 的视频提示词，还有配音、配乐和口型同步，画布更像是第三方模型的工作台。Midjourney 每周由 David Holz 在 Discord 和 X 上答疑，结束的场次找不到录像。创作工具在这条营销课赛道上声音很小，可能也和我收录偏营销人群有关。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
-          "event_id": "learnmore-ai-slop-vs-brand-gold-2026-12",
-          "title": "AI Slop vs Brand Gold",
-          "url": "https://learnmoreuk.com/events/ai-slop-vs-brand-gold-december-2026/",
-          "fact": "主题为避免千篇一律的 AI 内容、守住品牌声音"
+          "event_id": "figma-weave-office-hours",
+          "title": "Figma Weave Office Hours",
+          "url": "https://luma.com/4vqekg35",
+          "fact": "上海时间 11/13 场教用绿幕素材并在 Seedance 2.5 里优化视频提示词"
         },
         {
-          "event_id": null,
-          "title": "Geodde",
-          "url": "https://geodde.com/",
-          "fact": "首页文案 Sounds like you, not like slop"
+          "event_id": "midjourney-office-hours",
+          "title": "Midjourney Office Hours（David Holz）",
+          "url": "https://luma.com/z08hwbnx",
+          "fact": "每周三由 David Holz 主持，Discord 与 X Space，已结束场次未见公开录屏"
         },
         {
-          "event_id": null,
-          "title": "Willa Replays",
-          "url": "https://www.joinwilla.com/events/past",
-          "fact": "往期含 Em Dash Rehab: How to get AI to Actually Write like YOU"
-        },
-        {
-          "event_id": "stand-out-on-linkedin-personal-branding-ai",
-          "title": "Stand out on LinkedIn",
-          "url": "https://luma.com/r0yrir43",
-          "fact": "搭建保留个人语气的 AI 辅助内容工作流"
-        },
-        {
-          "event_id": "build-with-ai-club-website-visitors-into-leads",
-          "title": "Turn Website Visitors into Leads",
-          "url": "https://luma.com/build-ykof",
-          "fact": "产出为 voice-checked 的产品页"
+          "event_id": "claude-social-media-manager",
+          "title": "Create Your Own Claude Social Media Manager",
+          "url": "https://luma.com/claude-social-media-manager",
+          "fact": "另一场涉及视觉产出的课，做 Instagram 轮播图"
         }
       ],
-      "confidence": "高",
-      "falsify": "如果「保持语气」类课程报名明显冷于纯效率类课程，说明这只是文案修辞，市场并不为它买单。",
-      "tags": ["品牌声音", "内容", "反 AI 味"]
-    },
-    {
-      "id": "after-distribution-comes-judgment",
-      "kind": "反常识",
-      "title": "人人都在讲分发，下一个稀缺品是判断力",
-      "hook": "当一句话被五场活动同时说出口，它就快过期了。",
-      "body": "「人人都能做产品，所以分发才是护城河」几乎成了这批活动的共同开场。Founder Institute DC、MNG Summit、TwoSetAI 的 12/5 场、MESA 的 AMA 都是这个句式。共识形成得这么快，分发本身就会变拥挤。已经有人在讲下一句了。MESA 说真正的护城河是判断把工具用在哪；Gohvio 说数字口径没对齐时，AI 只会让大家吵得更快；Metadata 把「哪些地方必须留人的判断」写进议程；Willa 排了好几场讲判断力的课。猜测下一波课程标题会从 distribution 转到 judgment、taste、decision rights，可以每月数一次这些词在新活动标题里出现的次数。",
-      "evidence": [
+      "next": "把创作者社区也收进来以后，看这类课会不会明显变多。",
+      "history": [
         {
-          "event_id": "go-to-market-in-the-ai-era",
-          "title": "Go-to-Market in the AI Era",
-          "url": "https://fi.co/e/409002",
-          "fact": "主题为人人都能做产品时如何靠 GTM 拉开差距"
-        },
-        {
-          "event_id": "stand-out-on-linkedin-personal-branding-ai",
-          "title": "Stand out on LinkedIn",
-          "url": "https://luma.com/r0yrir43",
-          "fact": "开场句 Everyone can build. Not everyone gets seen."
-        },
-        {
-          "event_id": "twosetai-workshops",
-          "title": "TwoSetAI 12/5: Anyone Can Build. Not Everyone Gets Heard.",
-          "url": "https://luma.com/ygnflj3y",
-          "fact": "系列中有一场同句式标题"
-        },
-        {
-          "event_id": "new-playbook-ama-gtm-marketing-ai-era",
-          "title": "The New Playbook AMA",
-          "url": "https://luma.com/p4dkaw1p",
-          "fact": "护城河变成判断把工具用在哪里"
-        },
-        {
-          "event_id": "gohvio-fireside-ai-helps-everyone-argue-faster",
-          "title": "AI Helps Everyone Argue Faster",
-          "url": "https://gohvio.io/fireside/2026-12",
-          "fact": "讨论给 AI 设护栏、谁拍板、哪些环节保留人的判断"
-        },
-        {
-          "event_id": null,
-          "title": "Willa Replays",
-          "url": "https://www.joinwilla.com/events/past",
-          "fact": "往期含 The Judgment Edge、Confident and Wrong 等判断力主题"
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
         }
-      ],
-      "confidence": "中",
-      "falsify": "如果未来三个月新活动标题里 distribution 类表述继续增长、judgment 类没有增加，这个转向判断就太早了。",
-      "tags": ["叙事", "共识", "判断力"]
+      ]
     },
     {
-      "id": "the-clock-tells-the-audience",
-      "kind": "观察",
-      "title": "时钟比简介更诚实",
-      "hook": "56 个场次里，有 40 个落在上海时间零点到五点，没有一个在周末。",
-      "body": "把所有场次换成美东时间看，几乎全部集中在周二到周四的中午前后，Deepline 定在周二中午，Wellows 定在周四上午 11 点，周末一场都没有。这批课默认的听众是坐在工位上、用公司时间学习的人，也就是能报销工具的 B2B 员工。英国几场放在当地早上八九点，正好在开工前。对亚洲来说，能在白天参加的只有 KiwiSaaS 一场和 MNG Summit 早上七点那场。反过来看，Manus 社区的线下活动多在晚上，配饮料和社交，面向的是下班后的个人。时间表其实已经说明了谁买单。",
+      "id": "transcripts-for-ai",
+      "theme_id": "events-as-growth",
+      "title": "教人被 AI 引用的公司，把自己的活动也整理成好被引用的样子",
+      "summary": "活动录像被拆成带时间戳的问答稿，官网还放了写给 AI 看的说明。",
+      "body": "Deepline 每场 office hours 都公开录像、章节和逐段文字稿，问题写得像搜索词。Wellows 官网有 llms.txt 和一页写给 AI 的公司说明，回放也公开。这两家本身就在教 GEO。我猜它们办活动也在顺带攒专家问答形式的内容，让 AI 回答相关问题时更容易引到自己。还没验证，可以拿文字稿里的问题去 Perplexity 搜。",
+      "confidence": "低",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "deepline-deepdives-gtm-ai-office-hours",
-          "title": "Deepline Deepdives",
+          "title": "Deepline Deepdives: GTM + AI Office Hours",
           "url": "https://deepline.com/office-hours",
-          "fact": "每两周周二 12:00 PM ET"
-        },
-        {
-          "event_id": "wellows-s3-why-ai-trusts-your-competitors",
-          "title": "Wellows Session 3",
-          "url": "https://luma.com/5gvy9c70",
-          "fact": "周四 11:00 AM ET"
-        },
-        {
-          "event_id": "geo-for-b2b-saas-whats-working-now",
-          "title": "GEO for B2B SaaS",
-          "url": "https://www.kiwisaas.com/events/geo-for-b2b-saas-whats-working-now",
-          "fact": "上海时间 09:00 开始，是少数亚洲白天可参加的场次"
-        },
-        {
-          "event_id": "tenacious-marketing-recommended-by-ai-2026-12",
-          "title": "How to Get Your Business Recommended by AI",
-          "url": "https://honedperformance.uk/events/how-to-get-your-business-recommended-by-ai-2026-12",
-          "fact": "英国时间 08:00–09:00"
+          "fact": "11/10 场公开 60 分钟录像、章节和逐段发言稿，含 Clay 迁移到 Claude Code 的问答"
         },
         {
           "event_id": null,
-          "title": "Manus Fellow Event | Your First AI Workflow",
-          "url": "https://luma.com/542b4npm",
-          "fact": "周五晚 6 点，含饮料与社交时段"
+          "title": "Wellows AI Info",
+          "url": "https://wellows.com/ai-info/",
+          "fact": "官网有一页专门写给 AI 的公司说明，列出 AEO、GEO、AI SEO、LLMO 等同义叫法"
+        },
+        {
+          "event_id": null,
+          "title": "Wellows llms.txt",
+          "url": "https://wellows.com/llms.txt",
+          "fact": "提供 llms.txt，并说明旧的产品定位已过时"
+        },
+        {
+          "event_id": "wellows-s3-why-ai-trusts-your-competitors",
+          "title": "Wellows Webinar, Session 3: Why AI Trusts Your Competitors",
+          "url": "https://luma.com/5gvy9c70",
+          "fact": "回放公开在官网"
         }
       ],
-      "confidence": "高",
-      "falsify": "样本扩大后若出现大量周末或亚洲时段的同类课程，结论只适用于当前收录口径。",
-      "tags": ["时区", "受众", "B2B"]
+      "next": "过几个月拿这些问题去问 ChatGPT 或 Perplexity，看引用里有没有这些页面。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "single-ticket-as-decoy",
-      "kind": "脑洞",
-      "title": "59 美元的单场票，可能本来就不想卖",
-      "hook": "单场票定价的真正用途，是让会员价显得便宜。",
-      "body": "Willa 的单场工作坊卖 59 美元，会员季度价是 99 美元，年费 299 美元，而且每周都有活动、全部有回放。算一下，买两场单票就超过一个季度会员。Build with AI Club 更明白地写出来，50 美元单场票七天内可以抵扣完整十二周课程，页面还显示线下只剩 4 席、线上只剩 5 席。假设：这类付费单场主要承担锚点和试吃两个角色，真正的收入来自会员和整期课程。要验证，可以看单场是否经常「售罄」却仍持续开放，以及会员是否占到参与者的大多数。",
+      "id": "series-before-promo",
+      "theme_id": "events-as-growth",
+      "title": "免费系列课排在促销前面收尾",
+      "summary": "Wellows 五周系列最后一场在感恩节，第二天黑五，定价页挂着折扣码。",
+      "body": "Wellows 的系列直播每周四一场，第五场是现场搭 30 天 AI 可见度计划，在美东 11 月 26 日，有 540 人参加。定价页挂着黑五优惠码 CITED30，前三个月打七折。照着计划做需要一个每天追踪引用的工具。我猜这五周是一段拉长的购买前教育。还差一环没确认，就是折扣哪天开始、参会的人有没有专属优惠。",
+      "confidence": "低",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
+      "evidence": [
+        {
+          "event_id": "wellows-s5-30-day-ai-visibility-plan",
+          "title": "Wellows Webinar, Session 5: Your 30-Day AI Visibility Plan, Built Live",
+          "url": "https://luma.com/ojdo9nr5",
+          "fact": "收官场排在上海时间 11/27 00:00（美东 11/26），Luma 显示 540 人参加"
+        },
+        {
+          "event_id": null,
+          "title": "Wellows Pricing",
+          "url": "https://wellows.com/pricing/",
+          "fact": "定价页挂出 Black Friday 前三个月 30% off，优惠码 CITED30"
+        },
+        {
+          "event_id": "wellows-s3-why-ai-trusts-your-competitors",
+          "title": "Wellows Webinar, Session 3: Why AI Trusts Your Competitors",
+          "url": "https://luma.com/5gvy9c70",
+          "fact": "系列固定在周四 11:00 AM ET"
+        }
+      ],
+      "next": "确认折扣的开始日期。如果系列开始前就有，这张卡删掉。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "single-ticket-to-membership",
+      "theme_id": "events-as-growth",
+      "title": "付费单场票更像会员和整期课的入口",
+      "summary": "单场票价格和会员价放一起看，买两场就超过季度会员。",
+      "body": "Willa 单场工作坊 59 美元，会员季度 99 美元，年费 299 美元，含全部活动和回放库。Build with AI Club 的 50 美元单场票七天内可以抵扣整期十二周课程，页面还显示线下剩 4 席、线上剩 5 席。我猜单场票主要是价格参照和试听，钱从会员和整期课里来。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
           "event_id": "build-your-personal-brand-with-ai",
@@ -599,108 +780,62 @@
         },
         {
           "event_id": "build-with-ai-club-website-visitors-into-leads",
-          "title": "Turn Website Visitors into Leads",
+          "title": "AI for Growth Lab: Turn Website Visitors into Leads with AI",
           "url": "https://luma.com/build-ykof",
           "fact": "$50 单场票 7 天内可抵扣完整项目，页面显示线下剩 4 席、线上剩 5 席"
         },
         {
           "event_id": "build-with-ai-club-articles-ai-will-quote",
-          "title": "Write Articles That ChatGPT and Google AI Will Quote",
+          "title": "AI for Growth Lab: Write Articles That ChatGPT and Google AI Will Quote",
           "url": "https://luma.com/build-n24z",
           "fact": "同一 12 周项目的第 6 场，单场 $50"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果单场票长期贡献大部分收入，或几乎没人从单场转为会员，这个锚点说法就不成立。",
-      "tags": ["定价", "会员", "漏斗", "假设"]
+      "next": "如果几乎没人从单场转成会员，这个判断就不成立。",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
     },
     {
-      "id": "identity-networks-are-the-channel",
-      "kind": "观察",
-      "title": "真正的分发渠道，是身份圈子",
-      "hook": "同一堂 GTM 课，换个社群的名字就能再开一次。",
-      "body": "把主办方按「谁在组织」重新分组，会发现很多活动长在身份或地域网络上。以色列科技圈有一条线，湾区的 INTRO、AI Builders Israel、10XGTM 的联合创始人都在其中。MNG Summit 从名字和报名者看像是蒙古裔职业人社群，Gaingels 是投资人联盟，Willa 只面向女性，Minnesota 的 MESA、Minnestar 和 MN Cup 三家联办，Queens 的挑战赛只服务本地创业者。同一位讲师会在不同圈子里重复出现，Emily Singer 在 Queens 系列讲两场，Arjita Sethi 一人撑起 Build with AI Club 的整套课。信任在圈内已经建好，课程只是借道。想进入海外市场的团队，找对一个圈子可能比投一轮广告更省力。",
+      "id": "sponsored-panel-seats",
+      "theme_id": "events-as-growth",
+      "title": "媒体直播的嘉宾席，很多给了卖相关工具的公司",
+      "summary": "SEJ Live 三位外部嘉宾都来自卖对应工具的公司，PRWeek 那场由 UNICEPTA 冠名。",
+      "body": "Search Engine Journal 的 SEJ Live 三节各有一位外部嘉宾，来自 AirOps、Uberall 和 CallRail，卖的都是和那一节议题对得上的工具。PRWeek 那场 GEO 直播页脚写着 Compliments of UNICEPTA，主讲之一是 UNICEPTA 负责 go-to-market 的高管。我猜对工具公司来说，买一个嘉宾席比自己办活动更容易见到人。",
+      "confidence": "中",
+      "status": "active",
+      "first_seen": "2026-11-29",
+      "updated": "2026-11-29",
       "evidence": [
         {
-          "event_id": "how-much-of-your-next-product-launch-can-ai-handle",
-          "title": "How Much of Your Next Product Launch Can AI Actually Handle?",
-          "url": "https://luma.com/a0sfrkgz",
-          "fact": "INTRO Marketing（湾区以色列科技社区）邀请 10XGTM 联合创始人"
+          "event_id": "sej-live-2026-12-ai-search-strategy",
+          "title": "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
+          "url": "https://www.searchenginejournal.com/sejlive-december9/",
+          "fact": "三节嘉宾含 AirOps Head of AI Search、Uberall VP、CallRail VP，报名即送录像"
         },
         {
-          "event_id": "codify-your-brand-ai-builders-israel",
-          "title": "Codify your brand",
-          "url": "https://luma.com/codify-your-brand-ido-assaf-2026",
-          "fact": "AI Builders Israel 主办"
+          "event_id": "prweek-unicepta-prs-seat-at-the-geo-table",
+          "title": "PR's Seat at the GEO Table: How PR Can Take Ownership of AI Visibility",
+          "url": "https://pr-resources.prweek.com/free/w_defa11990/?p=w_defa11990",
+          "fact": "报名页署 Compliments of: UNICEPTA，主讲为 UNICEPTA SVP go-to-market"
         },
         {
-          "event_id": "stand-out-on-linkedin-personal-branding-ai",
-          "title": "Stand out on LinkedIn",
-          "url": "https://luma.com/r0yrir43",
-          "fact": "MNG Summit 社群活动"
-        },
-        {
-          "event_id": "new-playbook-ama-gtm-marketing-ai-era",
-          "title": "The New Playbook AMA",
-          "url": "https://luma.com/p4dkaw1p",
-          "fact": "MESA、Minnestar、MN Cup 联办"
-        },
-        {
-          "event_id": "content-strategy-you-can-sustain-ai",
-          "title": "How to Develop A Content Strategy You Can Sustain",
-          "url": "https://luma.com/1wg0w8zm",
-          "fact": "Emily Singer 在 Queens 系列的第二场"
+          "event_id": "coalition-agentic-commerce-playbook",
+          "title": "From AI Discovery to Checkout: The Agentic Commerce Playbook",
+          "url": "https://coalitiontechnologies.com/from-ai-discovery-to-checkout-the-agentic-commerce-playbook-webinar",
+          "fact": "与 Shopify Senior Partner Solutions Engineer 同台"
         }
       ],
-      "confidence": "中",
-      "falsify": "如果这些圈子的活动报名者大多来自圈外，身份标签就只是品牌包装，谈不上分发机制。",
-      "tags": ["社区", "网络", "讲师复用"]
-    },
-    {
-      "id": "creative-tools-quiet-and-borrowed",
-      "kind": "缺席信号",
-      "title": "创作工具的声音很小，而且用的是别人的模型",
-      "hook": "Figma 的视频课在教 Seedance，Midjourney 的创始人只开不录的例会。",
-      "body": "43 场里讲视觉和视频制作的只有 3 场，创作工具在这条 AI 营销课的赛道上几乎缺席。仅有的几场也有意思。Figma Weave 的 office hours 教人在 Weave 里打磨 Seedance 2.5 的视频提示词，还做了黑五营销物料流程，画布成了第三方模型的工作台；它原来的 Luma 日历已经归档，报名搬到了 Figma 官方活动页。Midjourney 每周由 David Holz 亲自在 Discord 和 X Space 答疑，已结束的场次却找不到录像。脑洞一下，创始人的现场发言因为不留档，反而更容易被听众截取转述，在 X 上二次传播，稀缺本身就是传播机制。",
-      "evidence": [
+      "next": "如果媒体明确说明这些嘉宾和赞助无关，这张卡就删掉。",
+      "history": [
         {
-          "event_id": "figma-weave-office-hours",
-          "title": "Figma Weave Office Hours",
-          "url": "https://luma.com/4vqekg35",
-          "fact": "上海时间 11/13 场教用绿幕素材并在 Seedance 2.5 里优化视频提示词"
-        },
-        {
-          "event_id": "figma-weave-office-hours",
-          "title": "Build your Black Friday campaign in Figma Weave",
-          "url": "https://luma.com/4vqekg35",
-          "fact": "系列中 11/20 场为黑五营销物料流程；原 Luma 日历归档，改到 Figma Events 页面报名"
-        },
-        {
-          "event_id": "midjourney-office-hours",
-          "title": "Midjourney Office Hours",
-          "url": "https://luma.com/midjourney",
-          "fact": "每周三由 David Holz 主持，Discord 与 X Space，已结束场次未见公开录屏"
-        },
-        {
-          "event_id": "claude-social-media-manager",
-          "title": "Create Your Own Claude Social Media Manager",
-          "url": "https://luma.com/claude-social-media-manager",
-          "fact": "另一场涉及视觉产出的课，做 Instagram 轮播图"
+          "date": "2026-11-29",
+          "change": "首版。从 11/29 的观察笔记里提炼。"
         }
-      ],
-      "confidence": "中",
-      "falsify": "如果收录口径扩大到创作者社区后，创作工具类课程数量明显增加，这个缺席就只是样本偏向营销人群的结果。",
-      "tags": ["创作工具", "缺席", "模型", "Midjourney"]
+      ]
     }
-  ],
-  "questions": [
-    "GEO 的命名会在哪个时刻收敛，是某家媒体出年度报告，还是某个工具拿到大额融资之后？",
-    "「需审批」的免费工作坊，会后多久会出现销售跟进？审批通过率大概是多少？",
-    "Manus Fellow、Claude Community Leader 这类社区身份，接下来会不会配统一课件和考核？",
-    "公开发布的活动文字稿，会不会真的出现在 ChatGPT、Perplexity 的引用来源里？",
-    "当所有课都在讲「分发」，最先把 judgment、taste 做成课程标题的会是谁？",
-    "亚洲白天几乎没有同类线上课，这块空档是需求不足，还是没人来做？",
-    "GEO 预算最终归属 SEO、公关还是品牌部门？能否从招聘职位名称里提前看出来？",
-    "工具公司开代理业务，会不会变成这个品类的常态？"
   ]
 }

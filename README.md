@@ -18,7 +18,7 @@ npm run build
 npm run preview
 ```
 
-`npm run dev` 启动开发服务器。`npm run validate` 检查 `data/events.json`、`data/insights.json` 与 `data/inspiration.json`。
+`npm run dev` 启动开发服务器。`npm run validate` 检查 `data/events.json`、`data/insights.json`、`data/notes.json` 与 `data/inspiration.json`。
 
 技术栈是 [Astro](https://astro.build/)。页面在构建时从数据文件渲染成静态 HTML，筛选、搜索和「即将开始 / 已结束」的重新归类由一个小脚本在浏览器里完成。没有客户端框架。
 
@@ -26,7 +26,8 @@ npm run preview
 
 | 路径 | 数据文件 | 说明 |
 | --- | --- | --- |
-| `/` | `data/events.json` + `data/insights.json` | 活动列表与活动特征总结 |
+| `/` | `data/events.json` | 活动列表；首页另有 Notes 摘录 |
+| `/notes/` | `data/notes.json` | 主题化观察笔记（Notes v3） |
 | `/inspiration/` | `data/inspiration.json` | 产品社区 / 灵感 / 模板模块观察 |
 
 ## 页面行为
@@ -43,10 +44,16 @@ npm run preview
 - 上海时间 00:00（含）到 08:00（不含）开始的场次显示「熬夜场」。08:00 整点不算。模糊时间「凌晨、清晨、半夜、午夜、通宵」也算熬夜场。
 - 链接按类型分成活动页、报名、回放、举办方、其他。
 - 页头「数据更新于」读的是数据文件根上的 `last_updated`，不是页面构建时刻。
-- 「活动特征总结」在页头下方、筛选和活动列表上方，按 `data/insights.json` 在构建时渲染。标为「初步观察」，并显示样本规模、日期范围和观察更新时间。要点里的 `event_ids` 链到对应活动卡片锚点。
+- 首页 Notes 摘录展示最近更新的 3 张洞察卡，链到 `/notes/#<id>`。
 - 没有 JavaScript 时，列表仍在，分类和「x 天后 / 已结束」用的是构建时刻。打开 JavaScript 后会按访客当前时刻重算。
-- 部署产物里的 `/events.json`、`/insights.json` 和 `/inspiration.json` 是数据文件的副本，方便核对线上内容。可编辑的源头分别在仓库的 `data/` 目录。
-- 页头导航可在「活动列表」与「灵感观察」之间切换。
+- 部署产物里的 `/events.json`、`/notes.json`、`/insights.json` 和 `/inspiration.json` 是数据文件的副本，方便核对线上内容。可编辑的源头分别在仓库的 `data/` 目录。
+- 页头导航可在「活动列表」「Notes」「灵感观察」之间切换。
+
+### `/notes/` 页面行为
+
+- 按主题浏览洞察卡片；默认「全部」，主题 tab 可筛选，URL hash 可分享。
+- 卡片是时间线样式：meta（置信 / 依据数 / 更新日期）、标题、摘要；展开后看正文、依据、接下来看、更新记录。
+- 工作日查活动时只给卡片补依据；周一复盘时再决定改写、新增或撤下。细则见 [`data/notes.schema.md`](data/notes.schema.md)。
 
 ### `/inspiration/` 页面行为
 
@@ -59,7 +66,7 @@ npm run preview
 
 ## 数据约定
 
-每日更新的机器人**只提交 `data/events.json`**（活动列表）。「活动特征总结」由人工或另外的流程更新 `data/insights.json`。灵感观察页每周一、周四更新时**只提交 `data/inspiration.json`**。改完跑 `npm run validate`，通过后再提交。GitHub Actions（`.github/workflows/check.yml`）和 Cloudflare Pages 的构建都会再查一次；校验失败时构建失败，线上会继续保留上一份成功的部署。
+每日更新的机器人**只提交 `data/events.json`**（活动列表）。Notes（`data/notes.json`）按主题洞察卡更新：工作日补依据，周一复盘改写 / 新增 / 撤下，见 [`data/notes.schema.md`](data/notes.schema.md)「卡片怎么更新」。灵感观察页每周一、周四更新时**只提交 `data/inspiration.json`**。改完跑 `npm run validate`，通过后再提交。GitHub Actions（`.github/workflows/check.yml`）和 Cloudflare Pages 的构建都会再查一次；校验失败时构建失败，线上会继续保留上一份成功的部署。
 
 当前契约是 **schema v2**。不再使用 `urls`。
 
@@ -260,16 +267,16 @@ npm run preview
 
 数据必须可以公开。种子已经去掉个人报名信息，以后的提交也要保持这样。
 
-不要写入（`events.json`、`insights.json` 与 `inspiration.json` 均适用）：
+不要写入（`events.json`、`notes.json`、`insights.json` 与 `inspiration.json` 均适用）：
 
 - 邮箱地址、`mailto:`、密码、令牌、手机号
 - 谁报名了、谁决定不报名、会员库之类的私人去向
 - 具体报名步骤，或带有账号、密码、邮箱、token 的链接
-- 灵感数据中的禁用词表条目（blocked terms，大小写不敏感）
+- 禁用词表条目（blocked terms，大小写不敏感；含内部产品名等）
 
 可以写公开信息：活动页链接、价格、货币、以及「免费但需主办方审批」这种参与条件。回放如果只给报名者、没有公开地址，`channel` 写「仅向报名者提供」即可，不要写邮箱。
 
-`events.json` 校验会拒绝邮箱地址、敏感字段名（如 `email`、`password`、`token`）、英文 `password`、中文「密码」、HTML，以及带账号密码或敏感查询参数的 URL。`insights.json` 额外检查正文不含邮箱，且所有 `event_ids` 都能在 `events.json` 里找到。`inspiration.json` 额外拒绝命中禁用词表（blocked terms）的文本，以及邮箱地址。
+`events.json` 校验会拒绝邮箱地址、敏感字段名（如 `email`、`password`、`token`）、英文 `password`、中文「密码」、HTML，以及带账号密码或敏感查询参数的 URL。`notes.json` 额外检查禁用词表、邮箱、密码词，且 evidence 的 `event_id` 必须存在于 `events.json`（或为 null 并配 https 外链）。`insights.json` 额外检查正文不含邮箱，且所有 `event_ids` 都能在 `events.json` 里找到。`inspiration.json` 额外拒绝命中禁用词表（blocked terms）的文本，以及邮箱地址。构建后的 `dist/` 也会再扫一遍隐私词。
 
 ## 部署到 Cloudflare Pages
 
