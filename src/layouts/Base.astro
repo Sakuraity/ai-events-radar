@@ -25,11 +25,18 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
     <noscript>
       <style>
         .past-overflow,
-        .changelog-overflow {
+        .changelog-overflow,
+        .changelog-md-only {
           display: revert !important;
         }
         .show-more-wrap {
           display: none !important;
+        }
+        .patterns-fold > summary {
+          display: none !important;
+        }
+        .patterns-fold .pattern-list {
+          display: grid !important;
         }
       </style>
     </noscript>
@@ -98,7 +105,7 @@ const { title, description, current = "events", skipLinks = [] } = Astro.props;
         </nav>
 
         <div class="header-tools">
-          <button type="button" class="filter-trigger mobile-only" id="mobile-filter-open" hidden>
+          <button type="button" class="filter-trigger mobile-only" id="mobile-filter-open" aria-expanded="false" aria-controls="more-filters">
             筛选
             <span class="filter-badge" id="mobile-filter-badge" hidden></span>
           </button>

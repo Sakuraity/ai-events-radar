@@ -122,7 +122,6 @@ const changelogTotal = changelog.length;
         </div>
       </div>
 
-      <p id="summary" aria-live="polite">共 {data.products.length} 个产品</p>
       <noscript>
         <p class="noscript">筛选需要 JavaScript。下面仍按分组列出全部产品与字段。</p>
       </noscript>
@@ -135,9 +134,10 @@ const changelogTotal = changelog.length;
           {
             changelog.map((entry, index) => {
               const product = productsById.get(entry.product_id);
-              const overflow = index >= 6;
+              const overflowClass =
+                index >= 6 ? "changelog-overflow" : index >= 3 ? "changelog-md-only" : null;
               return (
-                <li class:list={["timeline-item", "changelog-item", overflow ? "changelog-overflow" : null]}>
+                <li class:list={["timeline-item", "changelog-item", overflowClass]}>
                   <p class="timeline-meta">
                     <time datetime={entry.date}>{formatDateZh(entry.date)}</time>
                     {product ? <a href={`#${entry.product_id}`}>{product.name}</a> : <span>{entry.product_id}</span>}
@@ -160,9 +160,14 @@ const changelogTotal = changelog.length;
           }
         </ol>
         {
-          changelogTotal > 6 && (
+          changelogTotal > 3 && (
             <div class="show-more-wrap">
-              <button type="button" class="show-more-btn" id="show-all-changelog" data-total={changelogTotal}>
+              <button
+                type="button"
+                class:list={["show-more-btn", changelogTotal <= 6 ? "mobile-only-btn" : null]}
+                id="show-all-changelog"
+                data-total={changelogTotal}
+              >
                 查看全部 {changelogTotal} 条 ↓
               </button>
             </div>
@@ -174,55 +179,59 @@ const changelogTotal = changelog.length;
         <h2 class="section-heading" id="patterns-title">
           跨产品模式 <span class="count">{data.patterns.length}</span>
         </h2>
-        <div class="pattern-list">
-          {
-            data.patterns.map((pattern) => (
-              <div class="pattern-card" id={`pattern-${pattern.id}`}>
-                <h3>{pattern.title}</h3>
-                <p class="blurb">{pattern.summary}</p>
-                <p class="pattern-products">
-                  例证产品：
-                  {pattern.product_ids.map((id, index) => {
-                    const product = productsById.get(id);
-                    return (
-                      <>
-                        {index > 0 && " · "}
-                        {product ? <a href={`#${id}`}>{product.name}</a> : <span>{id}</span>}
-                      </>
-                    );
-                  })}
-                </p>
-                {pattern.observations?.length > 0 && (
-                  <details class="notes">
-                    <summary>分产品观察 {pattern.observations.length} 条</summary>
-                    <ul class="observation-list">
-                      {pattern.observations.map((item) => {
-                        const product = productsById.get(item.product_id);
-                        return (
-                          <li>
-                            <p>
-                              {product ? (
-                                <a href={`#${item.product_id}`}>
-                                  <strong>{product.name}</strong>
-                                </a>
-                              ) : (
-                                <strong>{item.product_id}</strong>
-                              )}
-                              {" — "}
-                              {item.note}
-                            </p>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  </details>
-                )}
-              </div>
-            ))
-          }
-        </div>
+        <details class="patterns-fold" id="patterns-fold" open>
+          <summary>展开 {data.patterns.length} 条模式</summary>
+          <div class="pattern-list">
+            {
+              data.patterns.map((pattern) => (
+                <div class="pattern-card" id={`pattern-${pattern.id}`}>
+                  <h3>{pattern.title}</h3>
+                  <p class="blurb">{pattern.summary}</p>
+                  <p class="pattern-products">
+                    例证产品：
+                    {pattern.product_ids.map((id, index) => {
+                      const product = productsById.get(id);
+                      return (
+                        <>
+                          {index > 0 && " · "}
+                          {product ? <a href={`#${id}`}>{product.name}</a> : <span>{id}</span>}
+                        </>
+                      );
+                    })}
+                  </p>
+                  {pattern.observations?.length > 0 && (
+                    <details class="notes">
+                      <summary>分产品观察 {pattern.observations.length} 条</summary>
+                      <ul class="observation-list">
+                        {pattern.observations.map((item) => {
+                          const product = productsById.get(item.product_id);
+                          return (
+                            <li>
+                              <p>
+                                {product ? (
+                                  <a href={`#${item.product_id}`}>
+                                    <strong>{product.name}</strong>
+                                  </a>
+                                ) : (
+                                  <strong>{item.product_id}</strong>
+                                )}
+                                {" — "}
+                                {item.note}
+                              </p>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    </details>
+                  )}
+                </div>
+              ))
+            }
+          </div>
+        </details>
       </section>
 
+      <p id="summary" class="product-summary" aria-live="polite">共 {data.products.length} 个产品</p>
       <div id="product-groups">
         {
           grouped.map((group) => (

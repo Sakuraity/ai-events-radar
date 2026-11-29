@@ -24,11 +24,16 @@ function mountInspiration() {
   const morePanel = document.querySelector("#more-filters");
   const moreToggle = document.querySelector("#more-filters-toggle");
   const mobileOpen = document.querySelector("#mobile-filter-open");
-  const filterDone = document.querySelector("#filter-done");
   const showAllChangelog = document.querySelector("#show-all-changelog");
+  const patternsFold = document.querySelector("#patterns-fold");
 
   if (!isDefault(state) && morePanel) {
     setMoreOpen(true);
+  }
+
+  // Mobile: collapse patterns so products sit higher; desktop keeps [open]
+  if (patternsFold && window.matchMedia("(max-width: 767px)").matches) {
+    patternsFold.open = false;
   }
 
   document.querySelector(".toolbar")?.addEventListener("click", (event) => {
@@ -43,13 +48,18 @@ function mountInspiration() {
       apply();
       return;
     }
-    if (event.target.closest("#more-filters-toggle") || event.target.closest("#mobile-filter-open")) {
+    if (event.target.closest("#more-filters-toggle")) {
       setMoreOpen(!(moreToggle?.getAttribute("aria-expanded") === "true"));
       return;
     }
     if (event.target.closest("#filter-done")) {
       setMoreOpen(false);
     }
+  });
+
+  mobileOpen?.addEventListener("click", () => {
+    const open = !(mobileOpen.getAttribute("aria-expanded") === "true");
+    setMoreOpen(open, { scroll: open });
   });
 
   document.querySelector("#q")?.addEventListener("input", (event) => {
@@ -65,23 +75,23 @@ function mountInspiration() {
 
   showAllChangelog?.addEventListener("click", () => {
     changelogExpanded = true;
-    for (const item of document.querySelectorAll(".changelog-overflow")) {
-      item.hidden = false;
-      item.classList.remove("changelog-overflow");
+    for (const item of document.querySelectorAll(".changelog-overflow, .changelog-md-only")) {
+      item.classList.remove("changelog-overflow", "changelog-md-only");
     }
     showAllChangelog.hidden = true;
   });
 
-  if (mobileOpen) mobileOpen.hidden = false;
-
   apply();
 
-  function setMoreOpen(open) {
+  function setMoreOpen(open, options = {}) {
     if (!morePanel) return;
     morePanel.hidden = !open;
     morePanel.classList.toggle("is-open", open);
     if (moreToggle) moreToggle.setAttribute("aria-expanded", open ? "true" : "false");
     if (mobileOpen) mobileOpen.setAttribute("aria-expanded", open ? "true" : "false");
+    if (options.scroll && open) {
+      document.querySelector("#filters")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   function apply() {

@@ -65,13 +65,18 @@ function mountRadar() {
       apply();
       return;
     }
-    if (event.target.closest("#more-filters-toggle") || event.target.closest("#mobile-filter-open")) {
+    if (event.target.closest("#more-filters-toggle")) {
       setMoreOpen(!(moreToggle?.getAttribute("aria-expanded") === "true"));
       return;
     }
     if (event.target.closest("#filter-done")) {
       setMoreOpen(false);
     }
+  });
+
+  mobileOpen?.addEventListener("click", () => {
+    const open = !(mobileOpen.getAttribute("aria-expanded") === "true");
+    setMoreOpen(open, { scroll: open });
   });
 
   document.querySelector("#q")?.addEventListener("input", (event) => {
@@ -84,16 +89,17 @@ function mountRadar() {
     apply();
   });
 
-  if (mobileOpen) mobileOpen.hidden = false;
-
   apply();
 
-  function setMoreOpen(open) {
+  function setMoreOpen(open, options = {}) {
     if (!morePanel) return;
     morePanel.hidden = !open;
     morePanel.classList.toggle("is-open", open);
     if (moreToggle) moreToggle.setAttribute("aria-expanded", open ? "true" : "false");
     if (mobileOpen) mobileOpen.setAttribute("aria-expanded", open ? "true" : "false");
+    if (options.scroll && open) {
+      document.querySelector("#filters")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   function apply() {
