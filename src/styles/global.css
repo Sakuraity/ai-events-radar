@@ -683,10 +683,14 @@ html.dark .filter-badge {
   z-index: 40;
   margin: 0 -8px;
   padding: 10px 8px 12px;
-  background: color-mix(in srgb, var(--bg) 92%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--bg) 96%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line-soft);
+}
+
+html.dark .toolbar {
+  background: color-mix(in srgb, var(--bg) 94%, #000);
 }
 
 @media (min-width: 768px) {
@@ -2165,9 +2169,8 @@ iframe {
 }
 
 .note-ribbon {
-  position: absolute;
-  top: 14px;
-  right: 14px;
+  display: inline-block;
+  margin: 0 0 4px;
   padding: 2px 8px;
   border: 1px solid var(--paid-ink);
   color: var(--paid-ink);
@@ -2175,8 +2178,9 @@ iframe {
   font-size: 0.72rem;
   font-style: italic;
   letter-spacing: 0.12em;
-  transform: rotate(8deg);
+  transform: rotate(-3deg);
   background: var(--surface);
+  width: fit-content;
 }
 
 .note-card-head {
@@ -2423,11 +2427,6 @@ iframe {
     padding: 20px 12px;
   }
 
-  .note-ribbon {
-    top: 10px;
-    right: 10px;
-  }
-
   .note-copy-link {
     margin-left: 0;
   }
@@ -2435,5 +2434,9 @@ iframe {
   .segmented {
     max-width: 100%;
     overflow-x: auto;
+  }
+
+  #more-filters.is-open {
+    background: var(--bg);
   }
 }

@@ -12,17 +12,16 @@ const evidenceCount = note.evidence.length;
   data-tags={JSON.stringify(note.tags)}
   data-search={`${note.title} ${note.hook} ${note.body} ${note.tags.join(" ")} ${note.kind}`.toLowerCase()}
 >
-  {
-    isSpeculation && (
-      <span class="note-ribbon" aria-hidden="true">
-        推测
-      </span>
-    )
-  }
-
   <div class="note-card-head">
     <div class="note-meta-row">
       <span class="stamp stamp-sm">{note.kind}</span>
+      {
+        isSpeculation && (
+          <span class="note-ribbon" aria-hidden="true">
+            推测
+          </span>
+        )
+      }
       <span class:list={["note-confidence", `conf-${note.confidence}`]}>置信 {note.confidence}</span>
       <button type="button" class="note-copy-link" data-note-id={note.id} aria-label={`复制链接：${note.title}`}>
         复制链接
