@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-11-27T12:15:00+08:00",
+  "last_updated": "2026-11-30T12:45:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -1118,6 +1118,16 @@
           "type": "host",
           "label": "Wellows 官网",
           "url": "https://wellows.com/"
+        },
+        {
+          "type": "replay",
+          "label": "回放（官网）",
+          "url": "https://wellows.com/webinars/30-day-ai-visibility-plan/"
+        },
+        {
+          "type": "replay",
+          "label": "回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=EC4SPgDnHZo"
         }
       ],
       "price": {
@@ -1127,17 +1137,17 @@
         "note": null
       },
       "replay": {
-        "channel": "官网即将公开（报名者 24 小时内可见）",
-        "status": "awaiting_replay",
-        "url": null
+        "channel": "Wellows 官网（免费公开）",
+        "status": "replay_available",
+        "url": "https://wellows.com/webinars/30-day-ai-visibility-plan/"
       },
       "tags": [
         "growth",
         "visibility"
       ],
-      "notes": "开始时间与原表一致，已补结束时间（1 小时）。Luma 与系列报名表的标题是 Your 30-Day AI Visibility Plan, Built Live；系列页场次列表里另有一处把本场写作 Content that gets cited。系列页写 Replay coming soon，报名者 24 小时内可见。",
+      "notes": "开始时间与原表一致，1 小时。Luma 与系列报名表的标题是 Your 30-Day AI Visibility Plan, Built Live；系列页场次列表里另有一处把本场写作 Content that gets cited。回放已在官网公开，YouTube 标题为 How to Build an AI Visibility Action Plan: Live Brand Audit。",
       "missing": [],
-      "last_updated": "2026-11-27T12:15:00+08:00",
+      "last_updated": "2026-11-30T12:45:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -1498,9 +1508,9 @@
       "platform": null,
       "schedule": [
         {
-          "start": "2026-12-04T03:00:00+08:00",
-          "end": null,
-          "duration_minutes": null,
+          "start": "2026-12-04T02:00:00+08:00",
+          "end": "2026-12-04T03:00:00+08:00",
+          "duration_minutes": 60,
           "date": "2026-12-04",
           "label": null,
           "url": "https://luma.com/p4dkaw1p"
@@ -1533,12 +1543,11 @@
         "growth",
         "gtm"
       ],
-      "notes": "美国中部时间 12/3 1:00 PM 开始。观看链接在活动前一天发给报名者。页面未写结束时间和直播平台。",
+      "notes": "美国中部时间 12/3 12:00–1:00 PM（11/30 按 Luma 页更正，此前记为 1:00 PM 开始）。观看链接在活动前一天发给报名者，会后同一链接可看录像。页面未写直播平台。",
       "missing": [
-        "schedule.end",
         "platform"
       ],
-      "last_updated": "2026-11-16T11:45:00+08:00",
+      "last_updated": "2026-11-30T12:45:00+08:00",
       "topics": [
         "增长与 GTM"
       ]
@@ -1671,14 +1680,19 @@
       "title": "Deepline Deepdives: GTM + AI Office Hours",
       "summary": "Deepline 每两周一次的 GTM + AI 线上 office hours，不放幻灯片，现场拆解参会者带来的实际问题，比如外呼与冷邮件、数据补全、信号发现与 ICP 定义、创始人主导销售，以及从 Clay 迁到 agent 工作流。适合做 B2B 增长、销售运营的创始人和 GTM 团队。",
       "host": "Deepline",
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Jai Toor",
+          "title": "Co-founder, Deepline"
+        }
+      ],
       "format": "Office Hours",
-      "platform": null,
+      "platform": "Google Meet",
       "schedule": [
         {
           "start": "2026-12-09T01:00:00+08:00",
-          "end": null,
-          "duration_minutes": null,
+          "end": "2026-12-09T01:45:00+08:00",
+          "duration_minutes": 45,
           "date": "2026-12-09",
           "label": null,
           "url": "https://deepline.com/office-hours"
@@ -1694,6 +1708,11 @@
           "type": "host",
           "label": "Deepline",
           "url": "https://deepline.com/"
+        },
+        {
+          "type": "register",
+          "label": "12/8 场 Luma 页",
+          "url": "https://luma.com/3xnj65yo"
         }
       ],
       "price": {
@@ -1711,13 +1730,9 @@
         "growth",
         "gtm"
       ],
-      "notes": "美东 12/8 12:00 PM。之后每两周周二一场（1/5、1/19、2/2…）。结束时间与平台页面未写。",
-      "missing": [
-        "speakers",
-        "platform",
-        "end"
-      ],
-      "last_updated": "2026-11-18T11:45:00+08:00",
+      "notes": "美东 12/8 12:00–12:45 PM，Google Meet。之后每两周周二一场（1/5、1/19、2/2…）。",
+      "missing": [],
+      "last_updated": "2026-11-30T12:45:00+08:00",
       "topics": [
         "销售获客",
         "AI 工作流与智能体"
@@ -2952,6 +2967,1111 @@
       "last_updated": "2026-11-27T12:15:00+08:00",
       "topics": [
         "AI 搜索可见度",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "manus-run-your-business-workshop",
+      "title": "Run Your Business with Manus",
+      "summary": "Learn With Manus 系列的工作流深潜课，Manus 官方主办。现场从零搭一门生意：用 Wide Research 做市场和竞品调研，交给 Manus 起草跟进邮件和文档，零代码建网站，做社媒帖子和短促销视频，再把数据做成图表，并设置按时间或新邮件触发的自动化。参与者可获临时 Manus Pro 权限和额度跟着做，提示词和用例文档会放到 Learn With Manus 网站。",
+      "host": "Manus",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-11-25T22:00:00+08:00",
+          "end": "2026-11-25T23:30:00+08:00",
+          "duration_minutes": 90,
+          "date": "2026-11-25",
+          "label": "Workflow Deep-Dive Session",
+          "url": "https://luma.com/manus-9h53"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/manus-9h53"
+        },
+        {
+          "type": "other",
+          "label": "官方 X 预告",
+          "url": "https://x.com/manuscommunity/status/2125247587561402649"
+        },
+        {
+          "type": "host",
+          "label": "Learn With Manus",
+          "url": "https://webinar.manus.im/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "no_replay",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "活动页写明本场不发送录像，只能现场参加；资料文档放在 Learn With Manus 网站。官方称这是 Learn With Manus 第一场故事化工作坊。",
+      "missing": [
+        "speakers"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "meet-manus-2-french-online",
+      "title": "Meet Manus 2.0 | FRANÇAIS | Session en Ligne",
+      "summary": "Manus 官方活动页收录的社区线上场，法语进行，两小时。主持人以 Manus 2.0 进阶用户身份现场演示自己搭的东西，并讲他怎么把 Manus 2.0 当作咨询工作的副驾驶。后半段是交流，欢迎带上自己做的项目、问题和失败案例，建议用电脑参加以便跟做。",
+      "host": "Manus 社区",
+      "speakers": [
+        {
+          "name": "Cyrille C. Catel",
+          "title": null
+        }
+      ],
+      "format": "Meetup",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-18T01:00:00+08:00",
+          "end": "2026-12-18T03:00:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://luma.com/lhy5vtiw"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/lhy5vtiw"
+        },
+        {
+          "type": "host",
+          "label": "Manus 活动页",
+          "url": "https://manus.im/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc"
+      ],
+      "notes": "法语场。主持人会顺带介绍自己的咨询服务。页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "gamma-live-gamma-5-december",
+      "title": "Gamma Live: Gamma 5 livestreams (December)",
+      "summary": "Gamma 官方的固定产品直播，每场 45 分钟左右，带演示和问答。12 月这三场分别是：COO 现场为一家虚构工业制造商做整套新品发布物料（主演示稿、给承包商的单页、给经销商的简报），讲怎样让规格和法律说明保持准确、全线保持品牌一致；面向团队管理员的 Gamma 5 工作区设置课（成员与席位、分享权限、品牌主题与模板、登录方式、额度用法）；以及面向新用户的 Gamma 5 入门演示。",
+      "host": "Gamma",
+      "speakers": [
+        {
+          "name": "Diana",
+          "title": "COO, Gamma"
+        },
+        {
+          "name": "Christian Limon",
+          "title": "CSM, Gamma"
+        },
+        {
+          "name": "Jason Vu",
+          "title": "Customer Success Manager, Gamma"
+        }
+      ],
+      "format": "Livestream",
+      "platform": "Goldcast",
+      "schedule": [
+        {
+          "start": "2026-12-02T00:00:00+08:00",
+          "end": "2026-12-02T00:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-02",
+          "label": "Built to Spec: Gamma 5 for Industrial and Manufacturing Teams",
+          "url": "https://gamma.registration.goldcast.io/events/9e86051e-4811-4690-8cf4-01d8bf73511e"
+        },
+        {
+          "start": "2026-12-03T02:00:00+08:00",
+          "end": "2026-12-03T02:30:00+08:00",
+          "duration_minutes": 30,
+          "date": "2026-12-03",
+          "label": "Admin 101 in Gamma 5: Set Up Your Workspace for Your Team",
+          "url": "https://gamma.registration.goldcast.io/events/1056b9a9-b5fd-47f5-ab0d-7acc3c6876c7"
+        },
+        {
+          "start": "2026-12-04T00:30:00+08:00",
+          "end": "2026-12-04T01:15:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-04",
+          "label": "Getting started with Gamma 5",
+          "url": "https://gamma.registration.goldcast.io/events/76b137bb-4870-48eb-80bb-1af70d1bb7e6"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "12/2 Built to Spec",
+          "url": "https://gamma.registration.goldcast.io/events/9e86051e-4811-4690-8cf4-01d8bf73511e"
+        },
+        {
+          "type": "event",
+          "label": "12/3 Admin 101",
+          "url": "https://gamma.registration.goldcast.io/events/1056b9a9-b5fd-47f5-ab0d-7acc3c6876c7"
+        },
+        {
+          "type": "event",
+          "label": "12/4 Getting started",
+          "url": "https://gamma.registration.goldcast.io/events/76b137bb-4870-48eb-80bb-1af70d1bb7e6"
+        },
+        {
+          "type": "host",
+          "label": "Gamma Live 活动页",
+          "url": "https://lab.gamma.app/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到录像；往期场次在 Gamma Live 页可点播",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "brand",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "12/2 场页面主讲写 Coming Soon，简介写由 COO Diana 主讲。Admin 101 面向 Team、Business、Enterprise 套餐的工作区管理员。",
+      "missing": [],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "gamma-live-logline-to-greenlight",
+      "title": "From Logline to Greenlight: Pitching Creative Projects with Gamma",
+      "summary": "Gamma Live「Diving deeper with Gamma 5」系列的一场，面向电影、音乐、时尚、餐饮等创作者。Gamma 市场负责人 Jean Ellen Cowgill 拿一部真实独立电影，从一句话梗概做到能拿去提案的 pitch：梳理故事、建立视觉风格，用 Gamma 的智能体把粗糙想法变成完整提案，并讲怎样分享才会被打开和读完。45 分钟，含问答。",
+      "host": "Gamma",
+      "speakers": [
+        {
+          "name": "Jean Ellen Cowgill",
+          "title": "Head of Marketing, Gamma"
+        }
+      ],
+      "format": "Livestream",
+      "platform": "Goldcast",
+      "schedule": [
+        {
+          "start": "2026-12-09T01:30:00+08:00",
+          "end": "2026-12-09T02:15:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-09",
+          "label": null,
+          "url": "https://gamma.registration.goldcast.io/events/e75874e2-d4a3-4af8-a324-9db5e030022c"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://gamma.registration.goldcast.io/events/e75874e2-d4a3-4af8-a324-9db5e030022c"
+        },
+        {
+          "type": "host",
+          "label": "Gamma Live 活动页",
+          "url": "https://lab.gamma.app/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到录像",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "aigc",
+        "content"
+      ],
+      "notes": "精选。页面写明来不了也可以报名，会后发录像。",
+      "missing": [],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "品牌叙事",
+        "内容策略",
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "heygen-trust-at-scale-panel",
+      "title": "Trust at scale: How leading teams use AI without losing credibility",
+      "summary": "HeyGen 官方 60 分钟直播圆桌，HeyGen、Gamma 和 MiniMax 的嘉宾讨论用 AI 放大内容时怎样不丢信任：让 AI 起草和扩量、但观点和专业判断留在人这边；在演示、图片和视频里何时、怎样披露用了 AI；个人和企业团队各自该设哪些审核步骤和品牌规范。每位嘉宾会现场走一遍自己工作流里的 5 分钟真实案例。",
+      "host": "HeyGen",
+      "speakers": null,
+      "format": "Panel",
+      "platform": "Wistia Live",
+      "schedule": [
+        {
+          "start": "2026-12-16T02:00:00+08:00",
+          "end": "2026-12-16T03:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-16",
+          "label": null,
+          "url": "https://www.heygen.com/events/trust-at-scale-panel"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://www.heygen.com/events/trust-at-scale-panel"
+        },
+        {
+          "type": "host",
+          "label": "HeyGen 活动与回放",
+          "url": "https://www.heygen.com/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "HeyGen 活动页（往期网络研讨会都提供回放）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "aigc",
+        "content"
+      ],
+      "notes": "精选。太平洋时间 12/15 10:00 AM。页面未列嘉宾姓名，只写来自 HeyGen、Gamma 和 MiniMax。",
+      "missing": [
+        "speakers"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "品牌叙事",
+        "内容策略",
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "heygen-bootcamp-2026",
+      "title": "HeyGen Bootcamp 2026: Be your best self, every time",
+      "summary": "HeyGen 官方活动页「即将举行的网络研讨会」里列出的训练营场次。目前页面只有标题和日期，未写钟点、时长、主讲和内容。",
+      "host": "HeyGen",
+      "speakers": null,
+      "format": "Webinar",
+      "platform": null,
+      "schedule": [
+        {
+          "start": null,
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-09",
+          "label": "页面只写 Dec 9, 2026，未写钟点",
+          "url": "https://www.heygen.com/events/heygen-bootcamp-2026"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://www.heygen.com/events/heygen-bootcamp-2026"
+        },
+        {
+          "type": "host",
+          "label": "HeyGen 活动与回放",
+          "url": "https://www.heygen.com/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "HeyGen 活动页（往期网络研讨会都提供回放）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc"
+      ],
+      "notes": "页面未写票价，按 HeyGen 往期免费网络研讨会记为免费。日期按页面原文，未换算时区。",
+      "missing": [
+        "summary",
+        "speakers",
+        "platform",
+        "schedule.start"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "perplexity-enterprise-monthly-onboarding",
+      "title": "Perplexity Enterprise Monthly Onboarding",
+      "summary": "Perplexity 官方每月一次的企业版上手课，新老管理员和用户都可参加。内容包括邀请和管理成员、配置 SSO/SCIM 与权限、在 Search 和 Computer 里怎么提问更省额度、建 Projects、用 Skills，以及在公司里推广落地的建议。",
+      "host": "Perplexity",
+      "speakers": [
+        {
+          "name": "David Bell",
+          "title": "Customer Success, Perplexity"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom Events",
+      "schedule": [
+        {
+          "start": "2026-12-03T01:00:00+08:00",
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-03",
+          "label": null,
+          "url": "https://www.perplexity.ai/hub/workshops"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Workshops 页",
+          "url": "https://www.perplexity.ai/hub/workshops"
+        },
+        {
+          "type": "register",
+          "label": "Zoom Events 报名页",
+          "url": "https://events.zoom.us/ev/AgHXQP0FlqirtE_9NQ-ZkbIpcGq47XNXHEknyIzO85-EjmkIKXfK~Ak-egOqB82UMHPyt3zyzCM6G1cTz75UUGVHiNd9NhAKFfxERYLdMbH9yRw"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "美东 12/2 12:00 PM。Workshops 页另有多场点播回放（营销团队、商务拓展、咨询等主题）。",
+      "missing": [
+        "schedule.end",
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "make-community-live-agent-working-while-you-sleep",
+      "title": "Community Live Session: Your Agent, Working While You Sleep – Make × Supabase",
+      "summary": "Make 社区官方直播，接着 8 月那场「给智能体搭大脑」继续。Make 社区冠军 Marco Handke 从冷启动导入开始，用 Make 新的 Supabase 集成把智能体的记忆和任务表搬到 Supabase，接上 Telegram 随时对话，再加一个零闲置成本的定时「心跳」（早 7 点简报、提醒、跟进），并让出错时在聊天里报警。所有人都能免费拿到完整蓝图和配置脚本，最后有问答。",
+      "host": "Make",
+      "speakers": [
+        {
+          "name": "Marina Zukova",
+          "title": "Community Manager, Make"
+        },
+        {
+          "name": "Marco Handke",
+          "title": "Founder of Handke Process Solutions, Master of Make"
+        }
+      ],
+      "format": "Live Build",
+      "platform": "Wistia Live",
+      "schedule": [
+        {
+          "start": "2026-12-11T00:00:00+08:00",
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-11",
+          "label": null,
+          "url": "https://community.make.com/t/community-live-session-your-agent-working-while-you-sleep-make-x-supabase/120140"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "社区公告",
+          "url": "https://community.make.com/t/community-live-session-your-agent-working-while-you-sleep-make-x-supabase/120140"
+        },
+        {
+          "type": "register",
+          "label": "Wistia 报名页",
+          "url": "https://with-make.wistia.com/live/events/r671at2unf"
+        },
+        {
+          "type": "host",
+          "label": "Make 社区 Live Sessions",
+          "url": "https://community.make.com/c/live-sessions"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "Wistia 报名页写明报名后可点播全部场次",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "欧洲中部时间 12/10 17:00。需要 Make 账号、免费 Supabase 账号和 Telegram 才能跟做。",
+      "missing": [
+        "schedule.end"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "n8n-automatic-lunch-ep0-nod",
+      "title": "Automatic Lunch Webinar - Ep 0 - Let's Lunch with Nod (OSS Personal n8n AI Agent Assistant)",
+      "summary": "n8n 社区日历上的午餐时段直播，由几位意大利 n8n 大使主持。介绍 n8n Labs 新出的开源常驻 AI 智能体 Nod：它和传统 n8n AI Agent 节点有何不同，怎样跑自主任务和定时自动化，以及怎样通过 MCP 连到 n8n 去搭建、运行和管理工作流。含现场演示和社区问答。",
+      "host": "n8n 社区（意大利大使）",
+      "speakers": [
+        {
+          "name": "Salvatore Arena",
+          "title": "n8n Ambassador"
+        },
+        {
+          "name": "Luca Tomasino",
+          "title": "n8n Ambassador"
+        },
+        {
+          "name": "Marco Zampieri",
+          "title": "Founder of Data4Prime, n8n Ambassador"
+        },
+        {
+          "name": "Giovanni Andreose",
+          "title": "n8n Ambassador, VIA FALCHI co-founder"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-04T20:00:00+08:00",
+          "end": "2026-12-04T21:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-04",
+          "label": null,
+          "url": "https://luma.com/n8n-v1ho"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/n8n-v1ho"
+        },
+        {
+          "type": "host",
+          "label": "n8n 社区活动日历",
+          "url": "https://luma.com/n8n-events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc"
+      ],
+      "notes": "意大利时间 13:00。页面用英文介绍，未写授课语言；页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "ai-for-growth-n8n-before-you-build",
+      "title": "Before You Build: Portability and Exit in AI Workflows",
+      "summary": "英国 AI for Growth 与 n8n 合办的一小时会员课。前半段讲接入任何 AI 或工作流工具前该问的五个问题：数据在哪处理、会不会被拿去训练、能导出什么、离开时怎么办、规模化后怎么计价；后半段由 n8n 现场演示工作流怎么导出、背后的模型怎么替换、数据和凭证存在哪，并给一份与供应商无关的检查清单。",
+      "host": "AI for Growth × n8n",
+      "speakers": null,
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-04T01:00:00+08:00",
+          "end": "2026-12-04T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-04",
+          "label": null,
+          "url": "https://luma.com/vwl9a81u"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/vwl9a81u"
+        },
+        {
+          "type": "host",
+          "label": "n8n 社区活动日历",
+          "url": "https://luma.com/n8n-events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "仅限 AI for Growth 会员"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "aigc"
+      ],
+      "notes": "伦敦时间 12/3 17:00。页面写明面向 AI for Growth 会员。页面未提回放。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "n8n-kanpur-online-meetup-series",
+      "title": "n8n Community Meetup Kanpur (online): Phase 1 & 2",
+      "summary": "n8n 坎普尔社区的线上入门系列，共三期，目前公布前两期。第一期讲 n8n 是什么、怎么在本机安装、节点和 JSON 数据怎么流转，并带大家逛一遍界面和常用触发器；第二期现场搭实用工作流，演示把 n8n 暴露给外部 AI 编程助手，用自然语言和 IDE 提示来管理自动化。零代码基础可参加。",
+      "host": "n8n 社区（Kanpur）",
+      "speakers": [
+        {
+          "name": "Hitanshu Sahu",
+          "title": "Product design with 8+ years of experience"
+        }
+      ],
+      "format": "Meetup",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-05T16:30:00+08:00",
+          "end": "2026-12-05T17:30:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-05",
+          "label": "Phase 1: Explore Possibilities from n8n",
+          "url": "https://luma.com/n8n-45ho"
+        },
+        {
+          "start": "2026-12-19T17:30:00+08:00",
+          "end": "2026-12-19T18:30:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-19",
+          "label": "Phase 2: AI workflow automation",
+          "url": "https://luma.com/n8n-t48m"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Phase 1 活动页",
+          "url": "https://luma.com/n8n-45ho"
+        },
+        {
+          "type": "event",
+          "label": "Phase 2 活动页",
+          "url": "https://luma.com/n8n-t48m"
+        },
+        {
+          "type": "host",
+          "label": "n8n 社区活动日历",
+          "url": "https://luma.com/n8n-events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "n8n-porto-alegre-google-maps-prospecting",
+      "title": "Workshop n8n Porto Alegre: prospecção com Google Maps na prática",
+      "summary": "n8n 阿雷格里港社区的线上工作坊，葡萄牙语。n8n 巴西志愿大使 Paulo Ferreira 现场用 n8n 和 Google Maps 官方 API 搭一个按行业和地区搜索企业的获客流程：定义搜索条件、连接 API、保护凭证、整理返回数据、测试和处理报错，并讲 API 成本、限额和数据使用规则。最后是问答和经验交流。",
+      "host": "n8n 社区（Porto Alegre）",
+      "speakers": [
+        {
+          "name": "Paulo Ferreira",
+          "title": "n8n Ambassador (Brasil), co-founder of CEATH"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-11T07:00:00+08:00",
+          "end": "2026-12-11T09:00:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-11",
+          "label": null,
+          "url": "https://luma.com/n8n-6ihc"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/n8n-6ihc"
+        },
+        {
+          "type": "host",
+          "label": "n8n 社区活动日历",
+          "url": "https://luma.com/n8n-events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm",
+        "workshop"
+      ],
+      "notes": "葡萄牙语场。圣保罗时间 12/10 20:00。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "销售获客",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "n8n-mumbai-agents-edition-online",
+      "title": "n8n Mumbai Community Agents Edition: Agent Builder & Nod",
+      "summary": "n8n 孟买社区的线上动手场。讲 n8n 智能体怎么从 AI Agent 节点演进到新的 Agent Builder 再到 Nod，现场搭一个带工具、审批和 Telegram 的独立智能体并发布，演示 n8n Labs 的个人智能体 Nod，最后是作品展示。面向至少做过一个 n8n 工作流的人，需要准备 n8n 账号、模型 API key 和 Telegram。",
+      "host": "n8n 社区（Mumbai）",
+      "speakers": [
+        {
+          "name": "Hemant Kadam",
+          "title": "AI builder, Next.js developer & content creator"
+        },
+        {
+          "name": "Abhay Kulkarni",
+          "title": "n8n Ambassador"
+        },
+        {
+          "name": "Kailash Sharma",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-19T19:30:00+08:00",
+          "end": "2026-12-19T21:30:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-19",
+          "label": null,
+          "url": "https://luma.com/n8n-mumbai-agents-edition"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/n8n-mumbai-agents-edition"
+        },
+        {
+          "type": "host",
+          "label": "n8n 社区活动日历",
+          "url": "https://luma.com/n8n-events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "线上举行，入会链接在活动前 3 天发给报名者，平台未写。页面未提回放。",
+      "missing": [
+        "platform",
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "notion-labs-uae-online",
+      "title": "Notion Labs UAE: Build, Ask & Learn (online)",
+      "summary": "Notion UAE 社区的线上答疑场，由全职 Notion 顾问、官方 Notion Ambassador Jasmijn 主持。面向刚上手、正在搭工作区或想更好地组织工作和生活的 Notion 用户，形式轻松，可以现场提问、分享做法。",
+      "host": "Notion UAE",
+      "speakers": [
+        {
+          "name": "Jasmijn",
+          "title": "Notion consultant, official Notion Ambassador"
+        }
+      ],
+      "format": "Office Hours",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-09T20:00:00+08:00",
+          "end": "2026-12-09T21:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-09",
+          "label": null,
+          "url": "https://luma.com/notion-labs"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/notion-labs"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc"
+      ],
+      "notes": "迪拜时间 16:00。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "every-subscriber-workshops-2026-12",
+      "title": "Every Workshops & All-Access Office Hours (December 2026)",
+      "summary": "Every 的付费订阅者线上活动。12/4 是一场主题待公布的 AI 工作坊；12/11 由 Every 运营负责人 Arielle Shipper 根据她的文章讲怎样让 AI 评估你的作品、提改进、教你做、复盘进度和从错误里学，现场挑一个提示词用在自己的项目上；12/18 是每月一次的 All Access 会员 office hours，带来没跑通的智能体或工作流一起看。每场 1 小时，Zoom。",
+      "host": "Every",
+      "speakers": [
+        {
+          "name": "Arielle Shipper",
+          "title": "Head of operations, Every"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-05T01:00:00+08:00",
+          "end": "2026-12-05T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-05",
+          "label": "Workshop for Every subscribers（主题待公布）",
+          "url": "https://every.to/events/workshop-2026-12-04-38de4602"
+        },
+        {
+          "start": "2026-12-12T01:00:00+08:00",
+          "end": "2026-12-12T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-12",
+          "label": "How to Get Better at AI by Asking AI",
+          "url": "https://every.to/events/workshop-2026-12-11-64412136"
+        },
+        {
+          "start": "2026-12-19T01:00:00+08:00",
+          "end": "2026-12-19T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-19",
+          "label": "All-Access Office Hours",
+          "url": "https://every.to/events/all-access-office-hours-2026-12-18-bc2740d9"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "12/4 工作坊",
+          "url": "https://every.to/events/workshop-2026-12-04-38de4602"
+        },
+        {
+          "type": "event",
+          "label": "12/11 工作坊",
+          "url": "https://every.to/events/workshop-2026-12-11-64412136"
+        },
+        {
+          "type": "event",
+          "label": "12/18 Office Hours",
+          "url": "https://every.to/events/all-access-office-hours-2026-12-18-bc2740d9"
+        },
+        {
+          "type": "host",
+          "label": "Every 活动页",
+          "url": "https://every.to/events"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 30,
+        "currency": "USD",
+        "note": "需 Every 付费订阅（月付 30 美元或年付 288 美元）；12/18 场仅限 All Access 会员"
+      },
+      "replay": {
+        "channel": "订阅者可看往期录像",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "美东时间每场 12:00–13:00 PM。12/4 场主题美东 11/30 中午公布。",
+      "missing": [],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "narratist-explain-your-business-in-one-sentence",
+      "title": "Free live webinar: Can you explain your business in one sentence?",
+      "summary": "品牌策略工具 Narratist 的两位创始策略师主持的免费直播。讲成功品牌怎样从「卖什么」走到「代表什么」，为什么现在好看容易、知道该说什么才难，并现场用 Narratist 为一家真实企业从第一个问题做到完整定位报告。参会者可获 Narratist 服务九折码。",
+      "host": "Narratist",
+      "speakers": [
+        {
+          "name": "Dani Comar",
+          "title": "Co-founder & Creative Partner, Narratist"
+        },
+        {
+          "name": "Ee Rong Chong",
+          "title": "Storyteller, Narratist"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-02T16:00:00+08:00",
+          "end": "2026-12-02T17:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-02",
+          "label": null,
+          "url": "https://luma.com/i33qohyj"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/i33qohyj"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand"
+      ],
+      "notes": "偏产品演示，含现场用产品做定位报告。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "gtm-club-office-hours-3-manufacturing-logistics",
+      "title": "Office hours #3 - Selling to manufacturing & logistics",
+      "summary": "The GTM Club 的免费线上 office hours，45 分钟，英文。OSS Ventures 的 GTM 经理讲制造、物流类买家的好 ICP 长什么样、哪些渠道有效、怎样避免试点卡在 POC；Fountain 的 GTM 工程师讲用 AI 重新划 ICP 和 TAM，现场演示一个筛选正在招蓝领工人的账户的 AI 智能体，并给企业级外呼建议。最后 20 分钟问答，可带自己的案例。",
+      "host": "The GTM Club",
+      "speakers": [
+        {
+          "name": "Ksénya Borzov",
+          "title": "GTM Manager, OSS Ventures"
+        },
+        {
+          "name": "Thomas Hugnet",
+          "title": "GTM Engineer, Fountain"
+        },
+        {
+          "name": "Victor Delcambre",
+          "title": "Co-founder, The GTM Club"
+        }
+      ],
+      "format": "Office Hours",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-03T00:00:00+08:00",
+          "end": "2026-12-03T00:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-03",
+          "label": null,
+          "url": "https://luma.com/ilcy6y80"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/ilcy6y80"
+        },
+        {
+          "type": "host",
+          "label": "The GTM Club",
+          "url": "https://www.thegtmclub.com/join/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm"
+      ],
+      "notes": "旧金山时间 12/2 8:00 AM。平台未写，页面未提回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-11-30T12:45:00+08:00",
+      "topics": [
+        "销售获客",
         "增长与 GTM"
       ]
     }

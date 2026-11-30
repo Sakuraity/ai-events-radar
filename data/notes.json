@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-11-29T18:00:00+08:00",
+  "updated_at": "2026-11-30T12:45:00+08:00",
   "intro": "按主题记我从这些海外线上活动里看到的关键洞察。每张卡会随新活动更新，改动记在卡片的更新记录里。依据都链到具体活动或公开页面，标低置信的是我的猜测。",
   "sample": {
-    "event_count": 43,
-    "session_count": 56,
+    "event_count": 60,
+    "session_count": 78,
     "source": "data/events.json"
   },
   "themes": [
@@ -22,7 +22,8 @@
       "title": "AI 时代的增长与 GTM",
       "watch": "人人都能做产品以后，获客和 GTM 的重心怎么变，团队真正在用 AI 做什么。",
       "open_questions": [
-        "要审批的免费工作坊，会后多久会有销售联系？"
+        "要审批的免费工作坊，会后多久会有销售联系？",
+        "按行业开的产品直播，是在找新客群，还是在给销售攒线索？"
       ]
     },
     {
@@ -38,7 +39,8 @@
       "title": "AI 产品怎么教用户",
       "watch": "Manus 这类 AI 应用和模型、创作工具，怎么做课程、社区和教学。",
       "open_questions": [
-        "Manus Fellow、Claude Community Leader 这类身份，之后会不会配统一课件和考核？"
+        "Manus Fellow、Claude Community Leader 这类身份，之后会不会配统一课件和考核？",
+        "不发录像、只送额度的现场课，留下来的人会不会比看录像的多？"
       ]
     },
     {
@@ -380,7 +382,7 @@
       "confidence": "高",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "evidence": [
         {
           "event_id": "learnmore-ai-slop-vs-brand-gold-2026-12",
@@ -411,6 +413,12 @@
           "title": "Build your AI Content Machine + Q&A",
           "url": "https://luma.com/vymtv0pb",
           "fact": "现场搭建更像自己的 LinkedIn 写作技能"
+        },
+        {
+          "event_id": "heygen-trust-at-scale-panel",
+          "title": "Trust at scale（HeyGen）",
+          "url": "https://www.heygen.com/events/trust-at-scale-panel",
+          "fact": "HeyGen、Gamma、MiniMax 嘉宾讨论怎样用 AI 扩量但每条内容仍像你自己，以及何时披露用了 AI"
         }
       ],
       "next": "如果「保持语气」类课报名明显冷于纯效率课，就说明这只是文案。",
@@ -418,6 +426,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "补依据：HeyGen 的 AI 内容信任圆桌。做 AI 视频的公司也开始讲这件事。"
         }
       ]
     },
@@ -430,7 +442,7 @@
       "confidence": "高",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "evidence": [
         {
           "event_id": "codify-your-brand-ai-builders-israel",
@@ -455,6 +467,12 @@
           "title": "Build your AI Content Machine + Q&A",
           "url": "https://luma.com/vymtv0pb",
           "fact": "现场把定位写入 AI 智能体"
+        },
+        {
+          "event_id": "gamma-live-gamma-5-december",
+          "title": "Admin 101 in Gamma 5 / Built to Spec",
+          "url": "https://lab.gamma.app/events",
+          "fact": "工作区设置课里把品牌主题、指定模板和工作区指令放在一起讲；制造业场讲怎样让一线团队自己做的内容也守品牌规则"
         }
       ],
       "next": "看这类课会不会走出 15 人小班，出现在普通营销课里。",
@@ -462,6 +480,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "补依据：Gamma 把品牌规则做成工作区里的指令和模板。"
         }
       ]
     },
@@ -556,7 +578,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "evidence": [
         {
           "event_id": "build-with-ai-club-website-visitors-into-leads",
@@ -581,6 +603,18 @@
           "title": "Manus Fellow Event | Your First AI Workflow",
           "url": "https://luma.com/542b4npm",
           "fact": "主办者自称独立 Manus Fellow，以 Manus credits 支持办活动，不代表公司发言"
+        },
+        {
+          "event_id": "n8n-automatic-lunch-ep0-nod",
+          "title": "Automatic Lunch Webinar - Ep 0",
+          "url": "https://luma.com/n8n-v1ho",
+          "fact": "n8n 官方社区日历上的线上场，由四位意大利 n8n 大使主持，讲 n8n Labs 的新智能体 Nod"
+        },
+        {
+          "event_id": null,
+          "title": "Genspark Genius Program",
+          "url": "https://www.genspark.ai/genius/",
+          "fact": "招募本地社区负责人，提供免费 Plus 套餐、额度和办活动补贴，预计每月投入 10 到 20 小时"
         }
       ],
       "next": "看社区领袖名单是否在变长，厂商会不会给他们统一课件。",
@@ -588,19 +622,23 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "补依据：n8n 大使主持的线上场、Genspark Genius 计划。"
         }
       ]
     },
     {
       "id": "apps-teach-in-person",
       "theme_id": "ai-app-education",
-      "title": "AI 应用的教学多在线下，带人做完第一个任务",
-      "summary": "Manus 社区的活动几乎都在线下，形式是带一个任务现场做，配社交时间。",
-      "body": "按这个站的收录口径，43 场线上活动里由 AI 应用官方来讲方法课的几乎没有。去 Manus 社区日历看，十二月的场次从都柏林排到迪拜，基本是线下。我看了其中一场，十美元的工作坊要求带一个重复性任务来现场做，含饮料和社交。Lovable 和 Base44 则作为课题出现在 Willa 这类社区里。我的感觉是应用类产品更信当面带人上手。",
+      "title": "AI 应用的社区活动在线下，官方线上留给固定的产品课",
+      "summary": "社区和大使办的场次大多在线下；官方自己办的线上活动，基本是每周或每月固定的上手课和进阶课。",
+      "body": "Manus 社区日历上十二月十来场，只有一场法语场在线上。Claude 社区的未来场次和 Cursor 社区十二月上旬的场次也都在线下。官方线上这边，Gamma 每周都有 Gamma 5 入门和进阶直播，HeyGen 每月有入门和进阶工作坊，Perplexity 每月一次企业版上手课，Manus 有自己的 Learn With Manus 网站。我的感觉是分工挺清楚：线下靠社区带人认识产品，线上由官方的客户成功和市场团队教人用深。",
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "evidence": [
         {
           "event_id": null,
@@ -625,13 +663,41 @@
           "title": "Figma Weave Office Hours",
           "url": "https://luma.com/4vqekg35",
           "fact": "产品方线上活动以每周 office hours 形式出现"
+        },
+        {
+          "event_id": "gamma-live-gamma-5-december",
+          "title": "Gamma Live 十二月场次",
+          "url": "https://lab.gamma.app/events",
+          "fact": "Gamma 5 入门直播每周一场，另有按主题的进阶直播，主讲是客户成功经理和 COO"
+        },
+        {
+          "event_id": null,
+          "title": "HeyGen 活动与回放页",
+          "url": "https://www.heygen.com/events",
+          "fact": "入门和进阶工作坊大约每月各一场，往期都挂着回放"
+        },
+        {
+          "event_id": "perplexity-enterprise-monthly-onboarding",
+          "title": "Perplexity Enterprise Monthly Onboarding",
+          "url": "https://www.perplexity.ai/hub/workshops",
+          "fact": "每月一次的企业版上手课，由客户成功团队主讲"
+        },
+        {
+          "event_id": null,
+          "title": "Claude Community 活动日历",
+          "url": "https://luma.com/claudecommunity",
+          "fact": "11/30 查看时，未来场次里没有线上场"
         }
       ],
-      "next": "如果 Manus、Lovable 开始推官方线上系列课，这张卡要改。",
+      "next": "看官方线上课会不会也交给大使来讲，或者社区开始成批办线上场。出现任何一种，这张卡要改。",
       "history": [
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "判断改了：从「AI 应用的教学多在线下」改成「社区在线下、官方线上留给固定产品课」。11/30 开始追踪产品官方入口后，看到 Gamma、HeyGen、Perplexity、Manus 都有官方线上课。"
         }
       ]
     },
@@ -639,12 +705,12 @@
       "id": "creative-tools-host-other-models",
       "theme_id": "ai-app-education",
       "title": "创作工具的课在教别家的模型",
-      "summary": "讲视觉和视频的只有 3 场，其中 Figma Weave 教的是 Seedance 的提示词。",
+      "summary": "创作工具的课和宣传，很多在教怎么用别家的模型。",
       "body": "Figma Weave 的 office hours 教人用绿幕素材，在 Weave 里调 Seedance 2.5 的视频提示词，还有配音、配乐和口型同步，画布更像是第三方模型的工作台。Midjourney 每周由 David Holz 在 Discord 和 X 上答疑，结束的场次找不到录像。创作工具在这条营销课赛道上声音很小，可能也和我收录偏营销人群有关。",
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "evidence": [
         {
           "event_id": "figma-weave-office-hours",
@@ -663,6 +729,12 @@
           "title": "Create Your Own Claude Social Media Manager",
           "url": "https://luma.com/claude-social-media-manager",
           "fact": "另一场涉及视觉产出的课，做 Instagram 轮播图"
+        },
+        {
+          "event_id": null,
+          "title": "Higgsfield 官方 X：MAGI-2 上线",
+          "url": "https://x.com/higgsfield/status/2125679477459910964",
+          "fact": "宣传重点是第三方视频模型 MAGI-2 在 Higgsfield 独家上线，配一整套按场景拆的教程"
         }
       ],
       "next": "把创作者社区也收进来以后，看这类课会不会明显变多。",
@@ -670,6 +742,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "补依据：Higgsfield 围绕第三方模型 MAGI-2 做教程。摘要去掉了只有 3 场的计数。"
         }
       ]
     },
@@ -834,6 +910,88 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        }
+      ]
+    },
+    {
+      "id": "live-only-vs-recording",
+      "theme_id": "ai-app-education",
+      "title": "产品直播有两种做法，发录像攒内容，或者不发录像让人现场上手",
+      "summary": "Gamma、HeyGen 鼓励来不了也报名、会后发录像；Manus 写明不发录像，现场给临时额度。",
+      "body": "Gamma 每场都写着来不了也报名，会后发录像，往期页面还有完整文字稿。HeyGen 的往期网络研讨会全部挂着回放。Manus 那场经营工作坊反过来，页面写明不发录像，现场给临时 Pro 权限和额度让人跟着做。我猜前一种在攒线索和内容库，后一种在赌现场做出东西的人更容易留下来。",
+      "confidence": "低",
+      "status": "watching",
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "evidence": [
+        {
+          "event_id": "manus-run-your-business-workshop",
+          "title": "Run Your Business with Manus",
+          "url": "https://luma.com/manus-9h53",
+          "fact": "页面写明不发送录像，参与者可获临时 Manus Pro 权限和额度"
+        },
+        {
+          "event_id": "gamma-live-logline-to-greenlight",
+          "title": "From Logline to Greenlight（Gamma）",
+          "url": "https://gamma.registration.goldcast.io/events/e75874e2-d4a3-4af8-a324-9db5e030022c",
+          "fact": "页面写 Can't make it live? Register anyway and we'll send you the recording"
+        },
+        {
+          "event_id": null,
+          "title": "HeyGen 活动与回放页",
+          "url": "https://www.heygen.com/events",
+          "fact": "往期网络研讨会每场都有 Watch replay"
+        }
+      ],
+      "next": "看 Manus 之后的工作坊是否一直不发录像，以及别家有没有学这种只送额度、不给录像的做法。",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "新增。11/30 开始看产品官方活动时发现的对比。"
+        }
+      ]
+    },
+    {
+      "id": "product-education-by-vertical",
+      "theme_id": "gtm",
+      "title": "AI 产品的教学直播开始按行业和岗位切",
+      "summary": "Gamma、HeyGen、Perplexity 的直播标题里出现制造业、电影人、房地产、法务、投研这些具体人群。",
+      "body": "Gamma 十二月有一场专门给工业制造团队，一场给电影、音乐这类创作者做提案，还有一场给工作区管理员。HeyGen 往期有一整串房地产场次，西语和葡语都有。Perplexity 的点播库按法务、买方投研、咨询、营销团队分。通用的入门课还在，但新开的场次越来越像行业销售材料。我猜这些产品在用直播试探哪个行业愿意按团队付费。",
+      "confidence": "中",
+      "status": "watching",
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "evidence": [
+        {
+          "event_id": "gamma-live-gamma-5-december",
+          "title": "Built to Spec: Gamma 5 for Industrial and Manufacturing Teams",
+          "url": "https://gamma.registration.goldcast.io/events/9e86051e-4811-4690-8cf4-01d8bf73511e",
+          "fact": "COO 现场给虚构工业制造商做整套发布物料，面向制造业的市场、销售、产品和工程团队"
+        },
+        {
+          "event_id": "gamma-live-logline-to-greenlight",
+          "title": "From Logline to Greenlight（Gamma）",
+          "url": "https://gamma.registration.goldcast.io/events/e75874e2-d4a3-4af8-a324-9db5e030022c",
+          "fact": "面向电影人、音乐人、设计师、厨师等创作者的提案课"
+        },
+        {
+          "event_id": null,
+          "title": "HeyGen 活动与回放页",
+          "url": "https://www.heygen.com/events",
+          "fact": "往期有房地产专场、医疗从业者圆桌，以及西语、葡语的房地产课"
+        },
+        {
+          "event_id": null,
+          "title": "Perplexity Workshops",
+          "url": "https://www.perplexity.ai/hub/workshops",
+          "fact": "点播课按法务、买方投研、咨询、营销团队、商务拓展分"
+        }
+      ],
+      "next": "看接下来一个月新开的产品直播里，按行业命名的比例是继续上升，还是又回到通用功能课。",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "新增。11/30 周一复盘，从产品官方活动页里归纳。"
         }
       ]
     }

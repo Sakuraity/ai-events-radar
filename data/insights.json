@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-11-28T12:05:00+08:00",
+  "last_updated": "2026-11-30T12:45:00+08:00",
   "disclaimer": "初步观察。结论只依据当前站点已收录的场次，不代表整个行业，也不外推未收录的产品活动。",
   "sample": {
-    "event_count": 43,
-    "session_count": 56,
+    "event_count": 60,
+    "session_count": 78,
     "date_range": {
       "start": "2026-10-29",
       "end": "2027-01-16"
     },
-    "note": "日期范围为这 43 场在 events.json 里出现的最早和最晚一场开始时间（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。"
+    "note": "日期范围为这 60 场在 events.json 里出现的最早和最晚一场开始时间（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。11/30 起加入 Manus、Gamma、HeyGen、Perplexity、Make、n8n 等 AI 产品官方或社区的线上教学场次。"
   },
   "sections": [
     {
       "id": "topics",
       "title": "内容主题分布",
-      "summary": "这 43 场共使用站点固定的 9 个主题标签，每场 1 到 3 个。出现最多的是「AI 搜索可见度」（15 场），其次是「增长与 GTM」（14 场）和「内容策略」（13 场），「AI 工作流与智能体」（11 场）和「品牌叙事」（10 场）紧随其后。个人品牌、销售获客、社媒运营各 4 场，视觉与视频制作最少，只有 3 场。这是当前雷达样本的初步观察，说明眼下收录更偏 GEO、增长和内容，而不是创作工具课。",
+      "summary": "这 60 场共使用站点固定的 9 个主题标签，每场 1 到 3 个。11/30 加入一批 AI 产品官方和社区的教学场次后，出现最多的变成「AI 工作流与智能体」（23 场），其次是「增长与 GTM」（16 场），「AI 搜索可见度」和「内容策略」各 15 场，「品牌叙事」14 场。视觉与视频制作、销售获客各 6 场，个人品牌、社媒运营各 4 场。这是当前雷达样本的初步观察，主题分布会随收录口径变化。",
       "points": [
         {
-          "text": "「AI 搜索可见度」是本批最高频主题（15/43），内容多围绕 ChatGPT、Perplexity、Google AI Overviews 如何挑选来源，以及品牌怎样被引用或推荐。",
+          "text": "「AI 搜索可见度」有 15 场（15/60），内容多围绕 ChatGPT、Perplexity、Google AI Overviews 如何挑选来源，以及品牌怎样被引用或推荐。这次新增的产品教学场没有一场讲这个话题。",
           "event_ids": [
             "wellows-s5-30-day-ai-visibility-plan",
             "fresh-egg-principles-of-good-geo",
@@ -29,7 +29,7 @@
           ]
         },
         {
-          "text": "「增长与 GTM」有 14 场，常见课题是用 AI 做获客策略、搭建营销操作系统，或在现场走一遍工作流。",
+          "text": "「增长与 GTM」有 16 场，常见课题是用 AI 做获客策略、搭建营销操作系统，或在现场走一遍工作流。",
           "event_ids": [
             "building-an-ai-assisted-gtm-strategy",
             "agentic-gtm-engine-round-3",
@@ -38,7 +38,7 @@
           ]
         },
         {
-          "text": "「内容策略」13 场，从可持续内容规划、区分 AI 成稿和品牌差异，到让内容成为 AI 答案里的来源。",
+          "text": "「内容策略」15 场，从可持续内容规划、区分 AI 成稿和品牌差异，到让内容成为 AI 答案里的来源。",
           "event_ids": [
             "content-strategy-you-can-sustain-ai",
             "learnmore-ai-slop-vs-brand-gold-2026-12",
@@ -47,7 +47,7 @@
           ]
         },
         {
-          "text": "「品牌叙事」10 场，重点往往不是写一篇稿，而是把定位、故事和信任信号讲清楚，再接到可见度或融资沟通上。",
+          "text": "「品牌叙事」14 场，重点往往是把定位、故事和信任信号讲清楚，再接到可见度、提案或融资沟通上。",
           "event_ids": [
             "gaingels-your-story-is-your-brand",
             "alknz-praxis-ai-for-brand-trust",
@@ -56,11 +56,23 @@
           ]
         },
         {
-          "text": "「视觉与视频制作」仅 3 场，目前主要来自 Midjourney、Figma Weave 的例会，以及一场用 Claude 做社媒经理的工作坊；本批样本很少覆盖图像或视频产品课。",
+          "text": "「视觉与视频制作」6 场，除了 Midjourney、Figma Weave 的例会，新增了 HeyGen 的 AI 内容信任圆桌和 Gamma 的创意提案直播，仍是样本里较少的一类。",
           "event_ids": [
             "midjourney-office-hours",
             "figma-weave-office-hours",
-            "claude-social-media-manager"
+            "claude-social-media-manager",
+            "heygen-trust-at-scale-panel",
+            "gamma-live-logline-to-greenlight"
+          ]
+        },
+        {
+          "text": "「AI 工作流与智能体」23 场，是这次增长最多的标签，主要来自 Manus、Make、n8n、Perplexity、Gamma 等产品方教用户把日常任务交给智能体或自动化。",
+          "event_ids": [
+            "manus-run-your-business-workshop",
+            "make-community-live-agent-working-while-you-sleep",
+            "n8n-automatic-lunch-ep0-nod",
+            "perplexity-enterprise-monthly-onboarding",
+            "gamma-live-gamma-5-december"
           ]
         }
       ]
@@ -68,10 +80,10 @@
     {
       "id": "formats",
       "title": "活动形式",
-      "summary": "按 events.json 的 format 字段计：Webinar 18 场、Workshop 17 场，两者合计超过七成。其余是 Office Hours 4 场，以及 Roundtable、Masterclass、AMA、Fireside chat 各 1 场。初步观察：讲解型 webinar 和带着做的 workshop 是这个样本里的主流形式，定期答疑或办公时间是产品团队更常用的补充节奏。",
+      "summary": "按 events.json 的 format 字段计：Webinar 和 Workshop 各 22 场，合计超过七成。其余是 Office Hours 6 场，Meetup 和 Livestream 各 2 场，Roundtable、Masterclass、AMA、Fireside chat、Panel、Live Build 各 1 场。初步观察：讲解型 webinar 和带着做的 workshop 仍是主流，产品方更常用固定节奏的直播和答疑。",
       "points": [
         {
-          "text": "Webinar 是最多的形式（18 场），多为 45 到 90 分钟的主题讲解加问答，主办方以机构和媒体居多。",
+          "text": "Webinar 有 22 场，多为 45 到 90 分钟的主题讲解加问答，主办方以机构、媒体和产品公司为主。",
           "event_ids": [
             "fresh-egg-principles-of-good-geo",
             "sej-live-2026-12-ai-search-strategy",
@@ -80,7 +92,7 @@
           ]
         },
         {
-          "text": "Workshop 有 17 场，页面更常写明要现场做出人设、策略、工作流或一套可带走的文件。",
+          "text": "Workshop 有 22 场，页面更常写明要现场做出人设、策略、工作流或一套可带走的文件。",
           "event_ids": [
             "building-an-ai-assisted-gtm-strategy",
             "content-strategy-you-can-sustain-ai",
@@ -90,12 +102,13 @@
           ]
         },
         {
-          "text": "Office Hours 只有 4 场，但节奏更固定：Midjourney、Figma Weave 为每周，Deepline 为每两周，AFP 则以单场办公时间出现。",
+          "text": "Office Hours 6 场，节奏更固定：Midjourney、Figma Weave 为每周，Deepline 为每两周，Every 为每月；GTM Club 和 Notion UAE 社区也用这种形式。",
           "event_ids": [
             "midjourney-office-hours",
             "figma-weave-office-hours",
             "deepline-deepdives-gtm-ai-office-hours",
-            "afp-office-hours-you-dont-need-50000-subscribers"
+            "gtm-club-office-hours-3-manufacturing-logistics",
+            "notion-labs-uae-online"
           ]
         },
         {
@@ -106,13 +119,22 @@
             "new-playbook-ama-gtm-marketing-ai-era",
             "gohvio-fireside-ai-helps-everyone-argue-faster"
           ]
+        },
+        {
+          "text": "产品方的固定直播开始成形：Gamma 每周有 Gamma 5 入门和进阶直播，HeyGen 每月有入门和进阶工作坊，Perplexity 每月有企业版上手课。",
+          "event_ids": [
+            "gamma-live-gamma-5-december",
+            "gamma-live-logline-to-greenlight",
+            "heygen-trust-at-scale-panel",
+            "perplexity-enterprise-monthly-onboarding"
+          ]
         }
       ]
     },
     {
       "id": "scenarios",
       "title": "常见具体场景",
-      "summary": "把各场摘要里实际写出的任务放在一起看，本批最常见的不是「介绍某个功能」，而是几类可执行的业务场景。出现最多的是：让品牌进入 AI 答案、用 AI 做出一套 GTM 或内容系统、以及在直播里搭一条可复用的工作流。这是对这 43 场文案的初步归纳，不是对主办方真实课堂的逐场核验。",
+      "summary": "把各场摘要里实际写出的任务放在一起看，最常见的是几类可执行的业务场景：让品牌进入 AI 答案、用 AI 做出一套 GTM 或内容系统、在直播里搭一条可复用的工作流。新增的产品教学场则多是「把一门小生意的日常交给智能体」。这是对这 60 场文案的初步归纳，不是对主办方真实课堂的逐场核验。",
       "points": [
         {
           "text": "被 AI 推荐或引用：讲 ChatGPT、Perplexity、Google AI 如何选来源，以及怎样用自身经验、页面结构和站外提及成为被引用的出处。",
@@ -155,16 +177,25 @@
             "dataxgrowth-building-an-ai-workflow-live",
             "building-your-marketing-ai-operating-system"
           ]
+        },
+        {
+          "text": "把小生意的日常交给智能体：竞品调研、跟进邮件、零代码建站、社媒素材、定时简报，或按行业和地区抓潜在客户名单。",
+          "event_ids": [
+            "manus-run-your-business-workshop",
+            "make-community-live-agent-working-while-you-sleep",
+            "n8n-porto-alegre-google-maps-prospecting",
+            "gtm-club-office-hours-3-manufacturing-logistics"
+          ]
         }
       ]
     },
     {
       "id": "hosts",
       "title": "举办方类型",
-      "summary": "按公开身份把 43 场主办方归为五类，这是初步归类，个别主办可能同时带有社区和咨询色彩。代理商、咨询或培训机构主办 16 场，社区、俱乐部、加速器或挑战赛 14 场，SaaS 或产品公司 10 场，媒体 2 场，政府或公共机构 1 场。当前样本里，机构课和社区课明显多于产品官方活动。",
+      "summary": "按公开身份把 60 场主办方归为五类，这是初步归类，个别主办可能同时带有社区和咨询色彩。社区、俱乐部、加速器或挑战赛 22 场，SaaS 或产品公司 18 场，代理商、咨询或培训机构 16 场，媒体 3 场，政府或公共机构 1 场。11/30 起专门追踪 AI 产品的官方和社区活动，产品方和社区场次因此明显增加。",
       "points": [
         {
-          "text": "代理商、咨询和培训机构（16 场）是本批最大的主办类型，课题高度集中在 GEO、品牌和增长方法课。",
+          "text": "代理商、咨询和培训机构（16 场）课题高度集中在 GEO、品牌和增长方法课。",
           "event_ids": [
             "unitedads-geo-source-in-ai-answers",
             "fresh-egg-principles-of-good-geo",
@@ -174,30 +205,32 @@
           ]
         },
         {
-          "text": "社区、俱乐部、加速器和挑战赛（14 场）常见于创业或建设者网络，形式从工作坊、AMA 到限人数动手课都有。",
+          "text": "社区、俱乐部、加速器和挑战赛（22 场）常见于创业或建设者网络，也包括 n8n、Notion、Manus 由大使或社区成员办的线上场。",
           "event_ids": [
             "building-an-ai-assisted-gtm-strategy",
             "new-playbook-ama-gtm-marketing-ai-era",
-            "gaingels-your-story-is-your-brand",
             "codify-your-brand-ai-builders-israel",
-            "twosetai-workshops"
+            "n8n-automatic-lunch-ep0-nod",
+            "notion-labs-uae-online"
           ]
         },
         {
-          "text": "SaaS 或产品公司（10 场）更常把活动做成系列例会或办公时间，例如 Midjourney、Figma Weave、Deepline、Wellows 和 Metadata。",
+          "text": "SaaS 或产品公司（18 场）更常把活动做成系列例会、固定直播或办公时间，例如 Gamma、HeyGen、Perplexity、Make、Figma Weave、Deepline 和 Wellows。",
           "event_ids": [
-            "midjourney-office-hours",
+            "gamma-live-gamma-5-december",
+            "heygen-trust-at-scale-panel",
+            "perplexity-enterprise-monthly-onboarding",
+            "make-community-live-agent-working-while-you-sleep",
             "figma-weave-office-hours",
-            "deepline-deepdives-gtm-ai-office-hours",
-            "wellows-s5-30-day-ai-visibility-plan",
-            "agentic-gtm-engine-round-3"
+            "deepline-deepdives-gtm-ai-office-hours"
           ]
         },
         {
-          "text": "媒体场次在本批只有 2 场（PRWeek、Search Engine Journal），政府或公共机构 1 场（英国 Business Academy）。媒体场更偏行业议程和部门协作，政府场则挂在公共技能课系列下。",
+          "text": "媒体场次 3 场（PRWeek、Search Engine Journal、Every），政府或公共机构 1 场（英国 Business Academy）。Every 的工作坊和 office hours 只对付费订阅者开放。",
           "event_ids": [
             "prweek-unicepta-prs-seat-at-the-geo-table",
             "sej-live-2026-12-ai-search-strategy",
+            "every-subscriber-workshops-2026-12",
             "uk-business-academy-distinctiveness-in-ai-search"
           ]
         }
@@ -206,25 +239,26 @@
     {
       "id": "replay-and-access",
       "title": "回放与参与门槛",
-      "summary": "回放状态按 events.json 的 replay.status 计：即将开始 29 场，等待回放 7 场，确认无回放 4 场，已有回放 3 场。费用上，大多数为免费（含需审批、需登录或限人动手的免费场），付费场是少数。初步观察：公开回放更多出现在产品例会和社区系列；付费课和会员库通常不把回放公开；不少机构 webinar 的页面并未承诺回放。",
+      "summary": "回放状态按 events.json 的 replay.status 计：即将开始 45 场，等待回放 6 场，确认无回放 5 场，已有回放 4 场。费用上 53 场免费（含需审批、需登录、限会员或限人动手的免费场），7 场付费。初步观察：公开回放更多出现在产品例会和社区系列；付费课和会员库通常不把回放公开；也有产品方明确不发录像、只鼓励现场参加。",
       "points": [
         {
-          "text": "明确走公开回放渠道的，目前多见 YouTube 或主办官网，例如 TwoSetAI、Figma Weave、部分 Wellows 场次、Deepline 和 Gohvio。",
+          "text": "明确走公开回放渠道的，多见 YouTube 或主办官网，例如 TwoSetAI、Figma Weave、Wellows 系列、Deepline 和 Gohvio；HeyGen 往期网络研讨会也都挂着回放。",
           "event_ids": [
             "twosetai-workshops",
             "figma-weave-office-hours",
-            "wellows-s4-make-ai-quote-you",
+            "wellows-s5-30-day-ai-visibility-plan",
             "deepline-deepdives-gtm-ai-office-hours",
-            "gohvio-fireside-ai-helps-everyone-argue-faster"
+            "heygen-trust-at-scale-panel"
           ]
         },
         {
-          "text": "已标记为无法获取回放的，包括 Midjourney 多场已结束例会未见公开录屏，以及回放只留在付费报名者或会员库的场次。",
+          "text": "确认拿不到回放的，包括 Midjourney 多场已结束例会未见公开录屏、回放只留在付费报名者或会员库的场次，以及 Manus 写明不发录像的现场工作坊。",
           "event_ids": [
             "midjourney-office-hours",
             "claude-social-media-manager",
             "create-your-ai-growth-brief",
-            "build-your-ai-content-machine"
+            "build-your-ai-content-machine",
+            "manus-run-your-business-workshop"
           ]
         },
         {
@@ -237,14 +271,12 @@
           ]
         },
         {
-          "text": "付费场在本批是少数，目前可见的是 Willa 的 59 美元工作坊，以及 Build with AI Club Growth Lab 的 50 美元单场；这些场次的回放也多不对外公开。",
+          "text": "付费场是少数，目前有 Willa 的 59 美元工作坊、Build with AI Club Growth Lab 的 50 美元单场，以及需要 Every 付费订阅的工作坊；这些场次的回放也多不对外公开。",
           "event_ids": [
             "build-your-personal-brand-with-ai",
             "claude-social-media-manager",
-            "create-your-ai-growth-brief",
             "build-with-ai-club-website-visitors-into-leads",
-            "build-with-ai-club-articles-ai-will-quote",
-            "build-with-ai-club-voice-note-into-six-posts"
+            "every-subscriber-workshops-2026-12"
           ]
         }
       ]
@@ -252,7 +284,7 @@
     {
       "id": "growth-and-community",
       "title": "和增长或社区的连接",
-      "summary": "从这 43 场的公开页面看，活动很少只是单向讲课。机构 webinar 往往承担获客和专业形象的功能；社区和挑战赛用系列课为后续资助、会员或付费班做铺垫；产品公司则用固定例会维持使用习惯，并在现场处理真实问题。以下为初步观察，不推断各场的实际转化结果。",
+      "summary": "从这 60 场的公开页面看，活动很少只是单向讲课。机构 webinar 往往承担获客和专业形象的功能；社区和挑战赛用系列课为后续资助、会员或付费班做铺垫；产品公司用固定直播和例会帮用户上手，有的送临时额度让人现场跟做。以下为初步观察，不推断各场的实际转化结果。",
       "points": [
         {
           "text": "机构把同一套 GEO 或增长方法做成系列或每月入门场，用免费讲解建立专业形象，并保持持续出现。",
@@ -274,12 +306,13 @@
           ]
         },
         {
-          "text": "产品公司更依赖固定节奏的办公时间和现场拆问题，把活动做成持续使用产品的场合，而不是一次性发布会。",
+          "text": "产品公司更依赖固定节奏的直播、办公时间和现场拆问题，把活动做成持续使用产品的场合，而不是一次性发布会。Manus 给现场参加者临时 Pro 权限和额度，Make 免费发完整蓝图。",
           "event_ids": [
-            "midjourney-office-hours",
             "figma-weave-office-hours",
             "deepline-deepdives-gtm-ai-office-hours",
-            "gohvio-fireside-ai-helps-everyone-argue-faster"
+            "manus-run-your-business-workshop",
+            "make-community-live-agent-working-while-you-sleep",
+            "gamma-live-gamma-5-december"
           ]
         },
         {
