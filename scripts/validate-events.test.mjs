@@ -50,12 +50,16 @@ const SEED_TITLES = [
   "Free live webinar: Can you explain your business in one sentence?",
   "From AI Discovery to Checkout: The Agentic Commerce Playbook",
   "From Logline to Greenlight: Pitching Creative Projects with Gamma",
+  "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
   "From clarity to confidence: the principles of good GEO",
   "GEO for B2B SaaS: What's working now",
   "Gamma Live: Gamma 5 livestreams (December)",
   "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
+  "Gumloop Learning Cohort (December 2026)",
   "HeyGen Bootcamp 2026: Be your best self, every time",
+  "How Gumloop Uses Gumloop: Sales Edition",
   "How Much of Your Next Product Launch Can AI Actually Handle?",
+  "How to Build an In-House Tool That Turns Your Catalog Into Campaigns",
   "How to Develop A Content Strategy You Can Sustain (and Where AI Can Actually Help You)",
   "How to Get Your Business Recommended by AI — December 2026",
   "How to make your company a source in AI answers",
@@ -63,8 +67,10 @@ const SEED_TITLES = [
   "Midjourney Office Hours（David Holz）",
   "Notion Labs UAE: Build, Ask & Learn (online)",
   "Office hours #3 - Selling to manufacturing & logistics",
+  "OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線",
   "PR's Seat at the GEO Table: How PR Can Take Ownership of AI Visibility",
   "Perplexity Enterprise Monthly Onboarding",
+  "Practical AI at Work: Stay on brand with AI Images",
   "Run Your Business with Manus",
   "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
   "Stand out on LinkedIn: Personal branding in the age of AI",
@@ -148,10 +154,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 60 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 66 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 60);
+  assert.equal(data.events.length, 66);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),

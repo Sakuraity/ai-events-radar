@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-11-30T12:45:00+08:00",
+  "last_updated": "2026-12-01T11:50:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -393,6 +393,11 @@
           "url": "https://fig-events.figma.com/oh-find-your-sound/"
         },
         {
+          "type": "replay",
+          "label": "11/27 回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=a5JsalK06jk"
+        },
+        {
           "type": "other",
           "label": "YouTube 频道",
           "url": "https://www.youtube.com/figmaweave"
@@ -412,11 +417,11 @@
       "tags": [
         "aigc"
       ],
-      "notes": "开始时间与原表一致（美东 11:00，对应上海次日 00:00），已补结束时间（每场 1 小时）。11/13 与 11/20 回放已在 YouTube 公开。Luma 日历已归档。11/27「Find your sound」活动页仍在 Figma Events，页面主持写 Kim Köhler（Creative Workflow Advocate, Figma Weave），结束当天未见回放。12/4「What's new」暂未找到新报名页。",
+      "notes": "开始时间与原表一致（美东 11:00，对应上海次日 00:00），每场 1 小时。11/13、11/20、11/27 三场回放都已在 YouTube 公开。Luma 日历已归档。11/27 场页面主持写 Kim Köhler（Creative Workflow Advocate, Figma Weave）。12/4「What's new」暂未找到新报名页。",
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-11-27T12:15:00+08:00",
+      "last_updated": "2026-12-01T11:50:00+08:00",
       "topics": [
         "视觉与视频制作",
         "AI 工作流与智能体"
@@ -3868,9 +3873,13 @@
     {
       "id": "every-subscriber-workshops-2026-12",
       "title": "Every Workshops & All-Access Office Hours (December 2026)",
-      "summary": "Every 的付费订阅者线上活动。12/4 是一场主题待公布的 AI 工作坊；12/11 由 Every 运营负责人 Arielle Shipper 根据她的文章讲怎样让 AI 评估你的作品、提改进、教你做、复盘进度和从错误里学，现场挑一个提示词用在自己的项目上；12/18 是每月一次的 All Access 会员 office hours，带来没跑通的智能体或工作流一起看。每场 1 小时，Zoom。",
+      "summary": "Every 的付费订阅者线上活动。12/4 是一小时 camp「Evals From First Principles」，Every 的评测负责人 Mike Taylor 以「让 AI 学会像他一样写邮件」为例，一步步讲怎样给写作这类主观工作设测试，可带一项需要主观判断的任务和 10 个自己做过的样例来跟做；12/11 由运营负责人 Arielle Shipper 讲怎样让 AI 评估你的作品、提改进、复盘进度；12/18 是每月一次的 All Access 会员 office hours。每场 1 小时，Zoom。",
       "host": "Every",
       "speakers": [
+        {
+          "name": "Mike Taylor",
+          "title": "Head of evals, Every"
+        },
         {
           "name": "Arielle Shipper",
           "title": "Head of operations, Every"
@@ -3884,7 +3893,7 @@
           "end": "2026-12-05T02:00:00+08:00",
           "duration_minutes": 60,
           "date": "2026-12-05",
-          "label": "Workshop for Every subscribers（主题待公布）",
+          "label": "Evals From First Principles（Camp）",
           "url": "https://every.to/events/workshop-2026-12-04-38de4602"
         },
         {
@@ -3942,9 +3951,9 @@
         "aigc",
         "workshop"
       ],
-      "notes": "美东时间每场 12:00–13:00 PM。12/4 场主题美东 11/30 中午公布。",
+      "notes": "美东时间每场 12:00–13:00 PM。12/4 场主题已公布为 Evals From First Principles。",
       "missing": [],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-01T11:50:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4073,6 +4082,403 @@
       "topics": [
         "销售获客",
         "增长与 GTM"
+      ]
+    },
+    {
+      "id": "gumloop-how-gumloop-uses-gumloop-sales",
+      "title": "How Gumloop Uses Gumloop: Sales Edition",
+      "summary": "Gumloop 官方「How Gumloop uses Gumloop」系列的销售篇。Gumloop 客户经理 Kreg Moccia 演示他自己在用的几个智能体：自动更新 Salesforce、找线索、研究客户账户，让他把大部分时间留给和客户沟通。议程包括入站线索智能体、SDR 智能体、演示前准备智能体，以及可以拿回团队改用的模板。",
+      "host": "Gumloop",
+      "speakers": [
+        {
+          "name": "Kreg Moccia",
+          "title": "Account Executive, Gumloop"
+        },
+        {
+          "name": "Aron Korenblit",
+          "title": "Head of Education, Gumloop"
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-04T02:00:00+08:00",
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-04",
+          "label": null,
+          "url": "https://www.gumloop.com/workshops/how-gumloop-uses-gumloop-sales-edition"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://www.gumloop.com/workshops/how-gumloop-uses-gumloop-sales-edition"
+        },
+        {
+          "type": "host",
+          "label": "Gumloop Workshops",
+          "url": "https://www.gumloop.com/workshops"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者邮件（录像、演示稿和模板）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm",
+        "workshop"
+      ],
+      "notes": "美东 12/3 1:00 PM。页面未写结束时间和平台；同系列往期每场约 60 分钟。页面写明会把完整录像、演示稿和会上用到的智能体模板发到报名邮箱。",
+      "missing": [
+        "schedule.end",
+        "platform"
+      ],
+      "last_updated": "2026-12-01T11:50:00+08:00",
+      "topics": [
+        "销售获客",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "gumloop-learning-cohort-2026-12",
+      "title": "Gumloop Learning Cohort (December 2026)",
+      "summary": "Gumloop 官方的一周学习营，由客户教育负责人 Aubrey Mortazavi 带。周一、周三、周五各一节直播课，周二、周四是动手作业：第一节讲连接工具、写技能、设触发器、选模型，把智能体部署到 Slack 和邮件；第二节讲动态与静态产物、权限护栏和给智能体用浏览器；最后一节是成果展示。完成两次作业可拿 Agent Builder 证书。",
+      "host": "Gumloop",
+      "speakers": [
+        {
+          "name": "Aubrey Mortazavi",
+          "title": "Customer Education Lead, Gumloop"
+        }
+      ],
+      "format": "Course",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-15T03:00:00+08:00",
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-15",
+          "label": "周一 Live Session: Getting started with Gumloop",
+          "url": "https://www.gumloop.com/cohorts"
+        },
+        {
+          "start": null,
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-17",
+          "label": "周三 Live Session: Beyond the basics（钟点未写）",
+          "url": null
+        },
+        {
+          "start": null,
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-19",
+          "label": "周五 Live Session: Show & tell（页面写本期在上海 12/19 03:30 收尾）",
+          "url": null
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "学习营页面",
+          "url": "https://www.gumloop.com/cohorts"
+        },
+        {
+          "type": "host",
+          "label": "Gumloop University",
+          "url": "https://university.gumloop.com/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需 Gumloop 账号（任意套餐）"
+      },
+      "replay": {
+        "channel": "学员（每节直播后分享录像）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "workshop"
+      ],
+      "notes": "美东 12/14–12/18 这一周。页面未写票价，报名表只要姓名和邮箱；FAQ 写明直播会录像并在每节后分享，前提是有 Gumloop 账号。周三、周五两节的具体钟点页面未写。",
+      "missing": [
+        "platform",
+        "schedule.end"
+      ],
+      "last_updated": "2026-12-01T11:50:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "runway-catalog-to-campaigns-webinar",
+      "title": "How to Build an In-House Tool That Turns Your Catalog Into Campaigns",
+      "summary": "Runway 官方 webinar。Runway 应用 AI 架构师 Matt Goodman 现场用 Runway Dev（一套 API 汇集多家实验室的视频、图片和配音模型）搭一个内部工具：放进一张商品图，产出一整套带视频、静帧和多语言版本的营销素材。会讲 Model Router 怎么为每个镜头挑模型、Recipes 怎么把提示词和流程打包成一次调用，以及工具怎样接进商品目录、审核、店铺和广告平台，最后有问答。",
+      "host": "Runway",
+      "speakers": [
+        {
+          "name": "Matt Goodman",
+          "title": "Applied AI Architect, Runway"
+        }
+      ],
+      "format": "Webinar",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-18T01:00:00+08:00",
+          "end": "2026-12-18T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://go.runwayml.com/practical-use-case-api"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://go.runwayml.com/practical-use-case-api"
+        },
+        {
+          "type": "other",
+          "label": "官方 X 预告",
+          "url": "https://x.com/runwayml/status/2127446067298152802"
+        },
+        {
+          "type": "host",
+          "label": "Runway",
+          "url": "https://runwayml.com/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者邮件（会后发录像）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "content"
+      ],
+      "notes": "精选。美东 12/17 12:00–1:00 PM。页面写明来不了也可以报名，会后发录像；另附搭建前检查清单（单品成本、安全和法务审核）。平台页面未写，入会链接报名后邮件发送。",
+      "missing": [
+        "platform"
+      ],
+      "last_updated": "2026-12-01T11:50:00+08:00",
+      "topics": [
+        "视觉与视频制作",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "practical-ai-at-work-stay-on-brand-ai-images",
+      "title": "Practical AI at Work: Stay on brand with AI Images",
+      "summary": "Practical AI at Work 系列的一场线上演示，和 The AI Collective 合办。三位主讲用 ChatGPT 现场做一块品牌板（配色、字体方向、图像和情绪），再把同一套视觉方向延展到产品命名与包装、活动宣传图和空间效果图，边做边讲怎样选参考图、提具体修改、判断图片是否贴合品牌。会后提供品牌板简报、可复用的提示词序列、一致性检查表和工作表。",
+      "host": "The AI Collective",
+      "speakers": [
+        {
+          "name": "Bill Raymond",
+          "title": null
+        },
+        {
+          "name": "Gabriele Scotto di Vettimo",
+          "title": "AI @ Notion"
+        },
+        {
+          "name": "Salim Parak",
+          "title": "Learning & Enablement"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-03T10:00:00+08:00",
+          "end": "2026-12-03T11:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-03",
+          "label": null,
+          "url": "https://luma.com/l7lm0xx0"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/l7lm0xx0"
+        },
+        {
+          "type": "host",
+          "label": "The AI Collective",
+          "url": "https://www.aicollective.com/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "精选。上海白天时段（美西 12/2 6:00 PM）。由 Cambermast.com training 和 Bill Talks AI 通讯赞助。页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-01T11:50:00+08:00",
+      "topics": [
+        "品牌叙事",
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "openai-forum-fde-japan-ai-deployment",
+      "title": "OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線",
+      "summary": "OpenAI Forum 的线上直播，OpenAI 日本团队的三位 Forward Deployed Engineer 和一位 Deployment Lead 登台，聊客户现场的 AI 导入与落地：遇到的问题、需要的技能、团队怎样工作，以及怎样把客户部署中学到的东西反馈给产品和研究团队。日语进行，含观众问答。",
+      "host": "OpenAI Forum",
+      "speakers": [
+        {
+          "name": "Shogo Nakano",
+          "title": "Forward Deployed Engineer @ OpenAI"
+        },
+        {
+          "name": "Naruhiro Chikuma",
+          "title": "Deployment Lead (FDE) @ OpenAI"
+        },
+        {
+          "name": "Sean Saito",
+          "title": "Forward Deployed Engineer @ OpenAI"
+        },
+        {
+          "name": "Simon Takenaka",
+          "title": "Forward Deployed Engineer @ OpenAI"
+        }
+      ],
+      "format": "Panel",
+      "platform": "OpenAI Forum 直播",
+      "schedule": [
+        {
+          "start": "2026-12-10T11:15:00+08:00",
+          "end": "2026-12-10T12:00:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-10",
+          "label": null,
+          "url": "https://forum.openai.com/public/events/openainoforward-deployed-engineergaru-denoaino-4u0ogl5sn8"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://forum.openai.com/public/events/openainoforward-deployed-engineergaru-denoaino-4u0ogl5sn8"
+        },
+        {
+          "type": "host",
+          "label": "OpenAI Forum 活动",
+          "url": "https://forum.openai.com/public/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "仅限 OpenAI Forum 会员"
+      },
+      "replay": {
+        "channel": "OpenAI Forum（往期直播多有回放页）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm"
+      ],
+      "notes": "上海白天时段（日本 12:15–13:00）。日语场，偏企业 AI 落地经验和 FDE 职业分享。",
+      "missing": [],
+      "last_updated": "2026-12-01T11:50:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "lovable-virtual-office-hours-taipei-2026-12",
+      "title": "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
+      "summary": "Lovable 台北大使主持的线上一对一答疑，每人 15 分钟，共 12 个时段。带着做到一半卡住的 Lovable 项目或一个点子来，共享屏幕一起改：把点子缩到做得完的范围、排查版面和逻辑问题、Plan mode 与 Build mode 怎么选、接数据库、会员登录和外部 API、发布上线和自定义域名。中文或英文均可。",
+      "host": "The AI Collective Taipei",
+      "speakers": [
+        {
+          "name": "Grace Pan 潘劭儒",
+          "title": "Lovable Ambassador 台北 City Lead；The AI Collective Taipei 共同主持人"
+        }
+      ],
+      "format": "Office Hours",
+      "platform": "Microsoft Teams",
+      "schedule": [
+        {
+          "start": "2026-12-07T19:00:00+08:00",
+          "end": "2026-12-07T22:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2026-12-07",
+          "label": null,
+          "url": "https://luma.com/aic-ta-12-7_main"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/aic-ta-12-7_main"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批；限 12 个一对一时段；为 AI郵報 OPEN LAB 2026 周边活动，需已报名 OPEN LAB"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "上海晚上时段。一对一答疑，页面未提录像。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-01T11:50:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
       ]
     }
   ]
