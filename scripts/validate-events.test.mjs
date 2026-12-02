@@ -50,6 +50,7 @@ const SEED_TITLES = [
   "Free live webinar: Can you explain your business in one sentence?",
   "From AI Discovery to Checkout: The Agentic Commerce Playbook",
   "From Logline to Greenlight: Pitching Creative Projects with Gamma",
+  "From One Idea to Multi-Platform Content with Manus",
   "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
   "From clarity to confidence: the principles of good GEO",
   "GEO for B2B SaaS: What's working now",
@@ -78,6 +79,7 @@ const SEED_TITLES = [
   "The AI Visibility Playbook: 4 Experts, 4 Strategies, One Goal",
   "The New Playbook AMA: Go-to-Market & Marketing in the AI Era",
   "Trust at scale: How leading teams use AI without losing credibility",
+  "Turn LinkedIn Posts Into Pipeline: A Founder's Playbook with Hat Tip x Manus",
   "TwoSetAI Workshop Series",
   "Wellows Webinar, Session 3: Why AI Trusts Your Competitors",
   "Wellows Webinar, Session 4: Make AI Quote You",
@@ -154,10 +156,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 66 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 68 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 66);
+  assert.equal(data.events.length, 68);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),

@@ -8,13 +8,13 @@ test("pickTeaserInsights returns one card from each of three themes", () => {
   const picked = pickTeaserInsights(notes, 3);
   assert.equal(picked.length, 3);
   assert.equal(new Set(picked.map((item) => item.theme_id)).size, 3);
-  // Newest theme reps first (2026-11-30 cards), then theme order for ties.
+  // Newest theme reps first (2026-12-02 live-only card), then theme order for ties.
   assert.deepEqual(
     picked.map((item) => item.theme_id),
     [
+      "ai-app-education",
       "gtm",
       "brand-voice",
-      "ai-app-education",
     ],
   );
 });

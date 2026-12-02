@@ -92,6 +92,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "agentic-gtm-engine-round-2",
       "the-ai-visibility-playbook",
       "claude-social-media-manager",
+      "manus-hat-tip-linkedin-posts-into-pipeline",
       "midjourney-office-hours",
       "wellows-s4-make-ai-quote-you",
       "building-your-marketing-ai-operating-system",
@@ -122,12 +123,12 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "heygen-bootcamp-2026",
       "deepline-deepdives-gtm-ai-office-hours",
       "gamma-live-logline-to-greenlight",
-      "agentic-gtm-engine-round-3",
       "build-with-ai-club-articles-ai-will-quote",
       "notion-labs-uae-online",
       "ecomone-geo-for-growing-ecommerce-brands",
       "sej-live-2026-12-ai-search-strategy",
       "content-strategy-you-can-sustain-ai",
+      "manus-one-idea-multi-platform-content",
       "geo-for-b2b-saas-whats-working-now",
       "openai-forum-fde-japan-ai-deployment",
       "make-community-live-agent-working-while-you-sleep",
@@ -140,6 +141,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "fresh-egg-principles-of-good-geo",
       "uk-business-academy-distinctiveness-in-ai-search",
       "coalition-agentic-commerce-playbook",
+      "agentic-gtm-engine-round-3",
       "runway-catalog-to-campaigns-webinar",
       "meet-manus-2-french-online",
       "dataxgrowth-building-an-ai-workflow-live",
@@ -180,15 +182,15 @@ test("topic selection keeps vocabulary order and drops unknown values", () => {
 
 test("topic counts use the fixed vocabulary", () => {
   assert.deepEqual(countByTopic(data.events), {
-    "内容策略": 15,
-    "社媒运营": 4,
-    "个人品牌": 4,
+    "内容策略": 16,
+    "社媒运营": 6,
+    "个人品牌": 5,
     "品牌叙事": 15,
     "增长与 GTM": 16,
     "AI 搜索可见度": 15,
     "AI 工作流与智能体": 28,
-    "销售获客": 7,
-    "视觉与视频制作": 8
+    "销售获客": 8,
+    "视觉与视频制作": 9
   });
 });
 
@@ -209,7 +211,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 66);
+  assert.equal(ids(base).length, 68);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -223,6 +225,8 @@ test("content topic filter is any-match and combines with the other filters", ()
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
+    "manus-hat-tip-linkedin-posts-into-pipeline",
+    "manus-one-idea-multi-platform-content",
     "sej-live-2026-12-ai-search-strategy",
     "stand-out-on-linkedin-personal-branding-ai",
     "unitedads-geo-source-in-ai-answers",
@@ -236,6 +240,8 @@ test("content topic filter is any-match and combines with the other filters", ()
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
+    "manus-hat-tip-linkedin-posts-into-pipeline",
+    "manus-one-idea-multi-platform-content",
     "sej-live-2026-12-ai-search-strategy",
     "stand-out-on-linkedin-personal-branding-ai",
     "unitedads-geo-source-in-ai-answers",

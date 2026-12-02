@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-01T11:50:00+08:00",
+  "updated_at": "2026-12-02T12:00:00+08:00",
   "intro": "按主题记我从这些海外线上活动里看到的关键洞察。每张卡会随新活动更新，改动记在卡片的更新记录里。依据都链到具体活动或公开页面，标低置信的是我的猜测。",
   "sample": {
-    "event_count": 66,
-    "session_count": 86,
+    "event_count": 68,
+    "session_count": 89,
     "source": "data/events.json"
   },
   "themes": [
@@ -922,7 +922,7 @@
       "confidence": "低",
       "status": "watching",
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-02",
       "evidence": [
         {
           "event_id": "manus-run-your-business-workshop",
@@ -941,6 +941,12 @@
           "title": "HeyGen 活动与回放页",
           "url": "https://www.heygen.com/events",
           "fact": "往期网络研讨会每场都有 Watch replay"
+        },
+        {
+          "event_id": "manus-hat-tip-linkedin-posts-into-pipeline",
+          "title": "Turn LinkedIn Posts Into Pipeline（Hat Tip x Manus）",
+          "url": "https://www.youtube.com/watch?v=Zv1lfRKGcVk",
+          "fact": "Manus 请外部内容代理创始人讲 LinkedIn 获客的那场，会后约 12 天把 57 分钟完整录像发到了官方 YouTube。"
         }
       ],
       "next": "看 Manus 之后的工作坊是否一直不发录像，以及别家有没有学这种只送额度、不给录像的做法。",
@@ -948,6 +954,10 @@
         {
           "date": "2026-11-30",
           "change": "新增。11/30 开始看产品官方活动时发现的对比。"
+        },
+        {
+          "date": "2026-12-02",
+          "change": "补依据：Manus 自己也两种都做，自家的上手工作坊不发录像，请外部创作者讲方法的那场发了完整录像。"
         }
       ]
     },

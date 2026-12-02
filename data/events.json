@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-01T11:50:00+08:00",
+  "last_updated": "2026-12-02T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
       "title": "TwoSetAI Workshop Series",
-      "summary": "TwoSetAI 的线上 Workshop 系列，面向已经把智能体做上线、却在可靠性、成本和治理上碰到问题的工程师、产品经理和创始人。每一场由正在搭建智能体基础设施的工程师或创始人主讲，把可落地的生产级做法和现场问答放在一起。接下来三场分别是：11/14 Brad Cypert（Speakeasy）讲如何盘点和监控公司里的 AI 智能体；12/5 Deirdre Mahon 讲早期创始人如何让对的买家看见并理解自己的产品；12/12 Daniel Davis（TrustGraph）讲如何在智能体真正采取行动前，做出可重复的允许、暂停或拒绝判断。每场 60 分钟，在 YouTube 直播，往期回放已在 TwoSetAI 的 YouTube 频道公开。",
+      "summary": "TwoSetAI 的线上 Workshop 系列，面向已经把智能体做上线、却在可靠性、成本和治理上碰到问题的工程师、产品经理和创始人。每一场由正在搭建智能体基础设施的工程师或创始人主讲，把可落地的生产级做法和现场问答放在一起。接下来三场分别是：11/14 Brad Cypert（Speakeasy）讲如何盘点和监控公司里的 AI 智能体；12/5 Deirdre Mahon 讲早期创始人如何让对的买家看见并理解自己的产品；12/12 Daniel Davis（TrustGraph）讲如何在智能体真正采取行动前，做出可重复的允许、暂停或拒绝判断。2027 年 1 月新增一场：Shawkat Kabbara（Papr）讲怎样衡量编码智能体的检索质量、在 grep 之上加代码图谱和向量检索，最后现场用开源工具搭一个找相似客户、补全联系人、起草外联的 GTM 小应用。每场 60 分钟，在 YouTube 直播，往期回放已在 TwoSetAI 的 YouTube 频道公开。",
       "host": "TwoSetAI",
       "speakers": [
         {
@@ -24,6 +24,10 @@
         {
           "name": "Daniel Davis",
           "title": "Co-founder, TrustGraph"
+        },
+        {
+          "name": "Shawkat Kabbara",
+          "title": "Founder & CEO, Papr"
         }
       ],
       "format": "Workshop",
@@ -52,6 +56,14 @@
           "date": "2026-12-12",
           "label": "Your AI Agent Is Probabilistic. Its Decisions Don't Have to Be.（TrustGraph × Daniel Davis）",
           "url": "https://luma.com/ddk6krfb"
+        },
+        {
+          "start": "2027-01-20T10:00:00+08:00",
+          "end": "2027-01-20T11:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-20",
+          "label": "How We Built a Code Search Harness That Catches What Grep Misses（Papr × Shawkat Kabbara）",
+          "url": "https://luma.com/l4q2i4kp"
         }
       ],
       "links": [
@@ -91,6 +103,16 @@
           "url": "https://www.youtube.com/live/PRzOLP6sOBs"
         },
         {
+          "type": "event",
+          "label": "1/20 活动页",
+          "url": "https://luma.com/l4q2i4kp"
+        },
+        {
+          "type": "other",
+          "label": "1/20 YouTube 直播",
+          "url": "https://www.youtube.com/live/es4AatIMjoU"
+        },
+        {
           "type": "host",
           "label": "TwoSetAI 官网",
           "url": "https://www.twosetai.com/"
@@ -116,9 +138,9 @@
         "aigc",
         "workshop"
       ],
-      "notes": "官网与 Luma 均写明每场 60 分钟、在 YouTube 直播；往期场次已有公开回放。开始时间与原表一致（周五 10am PT，对应上海次日 02:00）。 11/14 场回放已在 YouTube 公开。",
+      "notes": "官网与 Luma 均写明每场 60 分钟、在 YouTube 直播；往期场次已有公开回放。开始时间与原表一致（周五 10am PT，对应上海次日 02:00）。 11/14 场回放已在 YouTube 公开。 1/20 场按 Luma 页（美西 1/19 6:00 PM）记；YouTube 直播预约页显示的是上海 1/13 10:00，两处不一致，以 Luma 为准。",
       "missing": [],
-      "last_updated": "2026-11-16T11:45:00+08:00",
+      "last_updated": "2026-12-02T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "增长与 GTM"
@@ -467,6 +489,11 @@
           "type": "event",
           "label": "活动页",
           "url": "https://luma.com/hofuddqs"
+        },
+        {
+          "type": "replay",
+          "label": "回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=IGZ20_3zxnk"
         }
       ],
       "price": {
@@ -476,19 +503,19 @@
         "note": null
       },
       "replay": {
-        "channel": "Luma 活动页",
-        "status": "awaiting_replay",
-        "url": null
+        "channel": "YouTube（Straight4Ward Consulting & Marketing 频道）",
+        "status": "replay_available",
+        "url": "https://www.youtube.com/watch?v=IGZ20_3zxnk"
       },
       "tags": [
         "growth",
         "visibility"
       ],
-      "notes": "开始时间与原表一致。活动页未写明四位主讲人的职务，也没有单独的主办机构站点；Luma 日历登记在 Cassie Egli 名下。页面未承诺公开回放。 活动结束后 Luma 地点一栏显示为 YouTube，但目前未找到公开录像。",
+      "notes": "开始时间与原表一致。活动页未写明四位主讲人的职务，也没有单独的主办机构站点；Luma 日历登记在 Cassie Egli 名下。完整直播录像（约 61 分钟）已在 YouTube 公开，视频简介另引导到 Luma 页领取资料。",
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-11-19T12:00:00+08:00",
+      "last_updated": "2026-12-02T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -706,10 +733,10 @@
       "platform": "Zoom",
       "schedule": [
         {
-          "start": "2026-12-09T02:00:00+08:00",
-          "end": "2026-12-09T04:00:00+08:00",
+          "start": "2026-12-17T02:00:00+08:00",
+          "end": "2026-12-17T04:00:00+08:00",
           "duration_minutes": 120,
-          "date": "2026-12-09",
+          "date": "2026-12-17",
           "label": null,
           "url": "https://luma.com/agentic_gtm_round3"
         }
@@ -745,11 +772,11 @@
       "tags": [
         "gtm"
       ],
-      "notes": "开始时间与原表一致，已补结束时间（2 小时）。主办方与 Round 2 相同，活动页现已写明。Gil Allouche 的正式职务页面未写。",
+      "notes": "主办方已把本场推迟一周，改到美东 12/16 1:00–3:00 PM（上海 12/17 02:00–04:00），原定 12/9。主办方与 Round 2 相同。Gil Allouche 的正式职务页面未写。",
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-11-12T21:30:00+08:00",
+      "last_updated": "2026-12-02T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "销售获客"
@@ -1461,6 +1488,11 @@
           "type": "host",
           "label": "Founder Institute 官网",
           "url": "https://fi.co"
+        },
+        {
+          "type": "replay",
+          "label": "回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=clkatytO5JI"
         }
       ],
       "price": {
@@ -1470,20 +1502,19 @@
         "note": null
       },
       "replay": {
-        "channel": null,
-        "status": "awaiting_replay",
-        "url": null
+        "channel": "YouTube（Founder Institute 频道）",
+        "status": "replay_available",
+        "url": "https://www.youtube.com/watch?v=clkatytO5JI"
       },
       "tags": [
         "brand",
         "gtm"
       ],
-      "notes": "已于上海时间 11/25 01:00 结束（美东 11/24 12:00 PM）。Founder Institute 与 Meetup 页面均未写直播平台，也未提回放。",
+      "notes": "已于上海时间 11/25 01:00 结束（美东 11/24 12:00 PM）。Founder Institute 与 Meetup 页面均未写直播平台。完整录像（约 62 分钟）已在 Founder Institute 的 YouTube 频道公开；活动页另有留资领取录像的表单。",
       "missing": [
-        "platform",
-        "replay.channel"
+        "platform"
       ],
-      "last_updated": "2026-11-25T12:00:00+08:00",
+      "last_updated": "2026-12-02T12:00:00+08:00",
       "topics": [
         "增长与 GTM",
         "品牌叙事",
@@ -1942,7 +1973,7 @@
           "end": "2026-12-02T09:00:00+08:00",
           "duration_minutes": 90,
           "date": "2026-12-02",
-          "label": null,
+          "label": "原定场次；主办方称已改到 2027 年 1 月，新时间未公布",
           "url": "https://luma.com/aifounder-y5cc"
         }
       ],
@@ -1965,19 +1996,20 @@
         "note": null
       },
       "replay": {
-        "channel": "页面未提回放",
-        "status": "upcoming",
+        "channel": null,
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "brand",
         "content"
       ],
-      "notes": "美东 12/1 18:30–19:30，可选问答延长到 20:00（上海 12/2 07:30–09:00）。Luma 地点写 Online，未写明平台。主办方另有 12/8 的付费 newsletter 实操工作坊，这里不收录。",
+      "notes": "原定美东 12/1 18:30–20:00（上海 12/2 07:30–09:00），Luma 页仍显示原时间。主办方称这一场只是预告，已改到 2027 年 1 月，新时间未公布，所以原定场次没有录像。主办方另有 12/8 的付费 newsletter 实操工作坊，这里不收录。",
       "missing": [
-        "platform"
+        "platform",
+        "replay.channel"
       ],
-      "last_updated": "2026-11-23T12:00:00+08:00",
+      "last_updated": "2026-12-02T12:00:00+08:00",
       "topics": [
         "内容策略",
         "个人品牌"
@@ -2507,18 +2539,16 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "growth",
         "workshop"
       ],
-      "notes": "美西时间 12/1 4:00–5:30 PM。Luma 单场票 50 美元；课程页另写 drop-in 为 100 美元且含该场录像，活动页未写公开回放。",
-      "missing": [
-        "replay.channel"
-      ],
-      "last_updated": "2026-11-25T12:00:00+08:00",
+      "notes": "美西时间 12/1 4:00–5:30 PM，已结束。Luma 单场票 50 美元；课程页写 drop-in 为 100 美元且含该场录像，没有公开回放。",
+      "missing": [],
+      "last_updated": "2026-12-02T12:00:00+08:00",
       "topics": [
         "销售获客",
         "增长与 GTM"
@@ -4479,6 +4509,133 @@
       "last_updated": "2026-12-01T11:50:00+08:00",
       "topics": [
         "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "manus-hat-tip-linkedin-posts-into-pipeline",
+      "title": "Turn LinkedIn Posts Into Pipeline: A Founder's Playbook with Hat Tip x Manus",
+      "summary": "Manus 社区官方日历上的线上分享，请来高管内容代理公司 Hat Tip 的创始人 Christian Di Bratto。前半段讲他怎样替创始人写能和买家开启对话的 LinkedIn 帖子：怎样找到值得讲的故事，怎样按想卖给的人去打磨；后半段打开 Manus，演示他从第一次访谈到最后审稿的整套内容流程怎么用 Manus 跑。适合想靠 LinkedIn 获客的创始人，以及替他们写内容的营销人和代笔。",
+      "host": "Manus",
+      "speakers": [
+        {
+          "name": "Christian Di Bratto",
+          "title": "Founder, Hat Tip"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-11-19T03:00:00+08:00",
+          "end": "2026-11-19T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-11-19",
+          "label": null,
+          "url": "https://luma.com/manus-y9sq"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/manus-y9sq"
+        },
+        {
+          "type": "replay",
+          "label": "完整回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Zv1lfRKGcVk"
+        },
+        {
+          "type": "host",
+          "label": "Manus 社区活动日历",
+          "url": "https://luma.com/manuscommunity"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "报名需填写 LinkedIn 主页"
+      },
+      "replay": {
+        "channel": "YouTube（Manus AI 频道）",
+        "status": "replay_available",
+        "url": "https://www.youtube.com/watch?v=Zv1lfRKGcVk"
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "美西 11/18 11:00 AM–12:00 PM。完整录像（约 57 分钟）在会后约 12 天发到 Manus 官方 YouTube 频道。",
+      "missing": [],
+      "last_updated": "2026-12-02T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "社媒运营",
+        "销售获客"
+      ]
+    },
+    {
+      "id": "manus-one-idea-multi-platform-content",
+      "title": "From One Idea to Multi-Platform Content with Manus",
+      "summary": "Manus 官方的直播工作坊，由 TheVibeFounder 背后的创作者 Ajay Yadav 和 Manus 团队一起带。用一个真实内容案例，演示怎样用 Manus 从已有内容里找最有力的角度、钩子和关键信息，再按 Instagram Reels、TikTok、YouTube Shorts、LinkedIn 和 Stories 分别调整开头、格式、节奏和说法，并把同一个点子延展成轮播图和文字帖，同时保持自己的语气和品牌。最后是现场问答，可以带自己的内容点子来。适合内容创作者、营销人和想做线上影响力的创始人。",
+      "host": "Manus",
+      "speakers": [
+        {
+          "name": "Ajay Yadav",
+          "title": "Creator, TheVibeFounder"
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-10T03:00:00+08:00",
+          "end": "2026-12-10T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-10",
+          "label": null,
+          "url": "https://luma.com/manus-flsl"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/manus-flsl"
+        },
+        {
+          "type": "host",
+          "label": "Manus 社区活动日历",
+          "url": "https://luma.com/manuscommunity"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "content",
+        "workshop"
+      ],
+      "notes": "精选。美西 12/9 11:00 AM–12:00 PM。Luma 页暂未写地点和平台，也未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-02T12:00:00+08:00",
+      "topics": [
+        "内容策略",
+        "社媒运营",
+        "视觉与视频制作"
       ]
     }
   ]

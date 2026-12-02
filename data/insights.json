@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-01T11:50:00+08:00",
+  "last_updated": "2026-12-02T12:00:00+08:00",
   "disclaimer": "初步观察。结论只依据当前站点已收录的场次，不代表整个行业，也不外推未收录的产品活动。",
   "sample": {
-    "event_count": 66,
-    "session_count": 86,
+    "event_count": 68,
+    "session_count": 89,
     "date_range": {
       "start": "2026-10-29",
-      "end": "2027-01-16"
+      "end": "2027-01-20"
     },
-    "note": "日期范围为这 66 场在 events.json 里出现的最早和最晚一场（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。11/30 起加入 Manus、Gamma、HeyGen、Perplexity、Make、n8n 等 AI 产品官方或社区的线上教学场次；12/1 又新增 Gumloop、Runway、OpenAI Forum、Lovable 大使等 6 场。下面各节里的分项数字仍按 11/30 的 60 场统计，下次复盘时再整体重算。"
+    "note": "日期范围为这 68 场在 events.json 里出现的最早和最晚一场（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。11/30 起加入 Manus、Gamma、HeyGen、Perplexity、Make、n8n 等 AI 产品官方或社区的线上教学场次；12/1 又新增 Gumloop、Runway、OpenAI Forum、Lovable 大使等 6 场；12/2 新增 Manus 的两场创作者合办课，TwoSetAI 系列多了 2027 年 1 月一场。下面各节里的分项数字仍按 11/30 的 60 场统计，下次复盘时再整体重算。"
   },
   "sections": [
     {
