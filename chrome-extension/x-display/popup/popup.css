@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 14px 16px 16px;
+  width: 280px;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  color: #0f1419;
+  background: #fff;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  color: #536471;
+  line-height: 1.35;
+  font-size: 12px;
+}
+
+fieldset {
+  border: 1px solid #eff3f4;
+  border-radius: 12px;
+  margin: 0 0 10px;
+  padding: 10px 12px 8px;
+}
+
+legend {
+  padding: 0 4px;
+  font-size: 12px;
+  color: #536471;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.row.master {
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: #1d9bf0;
+}
+
+.warning {
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #fff3cd;
+  color: #856404;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.warning.hidden {
+  display: none;
+}
+
+.hint {
+  margin: 0;
+  color: #536471;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+fieldset.disabled {
+  opacity: 0.55;
+  pointer-events: none;
+}
