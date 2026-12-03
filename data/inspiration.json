@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-11-28T13:07:28+08:00",
+  "last_updated": "2026-12-03T10:15:00+08:00",
   "baseline_date": "2026-11-28",
   "update_cadence": "每周一、周四",
   "disclaimer": "公开页面观察，均为初步判断。依据本轮打开或检索到的公开页面整理，未注册、未登录、未付费。查不到的字段留空，不代表功能不存在。结论只覆盖当前样本，不外推未收录的产品。",
@@ -90,7 +90,8 @@
           "name": "Talent Contest",
           "kind": "contests",
           "url": "https://higgsfield.ai/contests/talent-contest",
-          "status": "active"
+          "status": "active",
+          "status_note": "2026-11-30 起 Submissions 页有 Shortlist 视图；2026-12-03 Contests 页显示 Judging complete、Winners will be announced soon，获奖名单尚未公布。"
         },
         {
           "name": "Creators",
@@ -103,6 +104,12 @@
           "kind": "showcase",
           "url": "https://higgsfield.ai/community/originals",
           "status": "active"
+        },
+        {
+          "name": "Weekly Challenges",
+          "kind": "contests",
+          "url": "https://higgsfield.ai/community/contests",
+          "status": "active"
         }
       ],
       "profile": "Higgsfield 把 Community 做成「生成之后的去处」：用户在工作室里生成的内容默认私有，只有主动发布才会进入公开空间。发布物分为 Open Project（成果加 brief、素材文件夹、所用模型，prompt 可选公开）、Shot（单条生成加 prompt、模型与设置）、Blog 和 Feed 动态。围绕它有一套公开的评分、积分里程碑、Grants 和比赛体系，Academy 入门课也计入评分，形成从学习到发布再到奖励的链路。官网页面浏览无需账号，点赞、关注、发布需要账号。",
@@ -111,11 +118,11 @@
       "content_source": "用户 UGC 为主；Higgsfield Selected 与 Originals 为官方精选与出品；Creator Partnership Program 成员（官方页面写明提供每月续订的完整套餐、积分支持、增长建议与直连渠道）提供稳定供给；顶部徽章标记 Creative Partners、官方账号和大赛前列创作者。",
       "organization": "Discovery 首页：Higgsfield Selected 项目、Featured Creators（带评分与一句话身份）、Grants 横幅、当前比赛，以及 Open Projects 与 Shots 精选。Open Projects 分栏：Popular / Talent Contest / Global Film Festival / Higgsfield Originals。Projects 页支持搜索、排序，并可筛选比赛项目、非比赛项目与收藏；Shots 页可按图 / 视频、模型和收藏筛选。Creators 页每张卡显示评分、头衔和作品，可搜索、排序，并筛选已关注的创作者。Contests 页按进行中、即将开始和已结束（含获奖作品）分组。",
       "interaction": "点赞（心形）；评论、分享项目；关注创作者（Feed 中有 Following 视图，Likes 保存点赞内容）；Shot 与开放 prompt 的项目可 recreate；Global Film Festival 等部分比赛作品用点赞 / 点踩评分；Rooms 内关注、投稿与聊天（建房需付费套餐，每人最多 3 个，建房后可加管理员）；比赛可组队（Talent Contest 最多 4 人）；Discord 有 community-events、prompt-discussion、collaborations、community-streams 等频道，并有 Community Stage 直播。",
-      "rewards": "社区评分（公开显示在头像下方）：完善资料 +3、连接 Discord +5、完成 Academy 入门课 +15、首发 Open Project +4、首次 remix 他人项目 +2、项目被验证 +30、已验证项目被他人复刻 +1/次（有月度上限）、获批博客且至少 20 赞 +20、作品被官方宣传使用 +50、Weekly Challenge 获奖 +10 至 +65。积分奖励：评分达 100 / 500 / 1,000 分分别送 5,000 / 75,000 / 200,000 积分；获批博客最多 5,000 积分；被官方宣传最多 200,000 积分；积分需在 Rating 页手动 Claim，未领取不过期。浏览量、收到的点赞、粉丝不加分。Grants 最高 200,000 生成积分，无需申请，官方团队每周审阅已发布的 Open Project；评审口径写作 Idea / Taste / Craft，页面明确写「No lottery, no likes count」。Talent Contest 奖金池 100 万美元：第 1 名 20 万、第 2 名 15 万、第 3 名 10 万、2 个观众选择奖各 5 万、15 个提名奖各 3 万。",
+      "rewards": "社区评分（公开显示在头像下方）：完善资料 +3、连接 Discord +5、完成 Academy 入门课 +15、首发 Open Project +4、首次 remix 他人项目 +2、项目被验证 +30、已验证项目被他人复刻 +1/次（有月度上限）、获批博客且至少 20 赞 +20、作品被官方宣传使用 +50、Weekly Challenge 获奖 +10 至 +65。积分奖励：评分达 100 / 500 / 1,000 分分别送 5,000 / 75,000 / 200,000 积分；获批博客最多 5,000 积分；被官方宣传最多 200,000 积分；积分需在 Rating 页手动 Claim，未领取不过期。浏览量、收到的点赞、粉丝不加分。Grants 最高 200,000 生成积分，无需申请，官方团队每周审阅已发布的 Open Project；评审口径写作 Idea / Taste / Craft，页面明确写「No lottery, no likes count」。Talent Contest 奖金池 100 万美元：第 1 名 20 万、第 2 名 15 万、第 3 名 10 万、2 个观众选择奖各 5 万、15 个提名奖各 3 万。Weekly Challenge（WCC）奖池：Contests 页显示 WCC#1、#2 为 60,000 积分，WCC#3 至 #7 为 100,000 积分。比赛页数据：WCC#1 第 1–3 名 30,000 / 20,000 / 10,000 积分，另有 5 个 Honorable Mention（0 积分）；WCC#6、#7 第 1–3 名 50,000 / 30,000 / 15,000 积分，Style Champion 5,000 积分，5 个 Honorable Mention（0 积分）。",
       "conversion": "浏览不需要 Higgsfield 账号；点赞、关注、发布需要账号。作品从私有的 Assets 库发布（Publish → 四步：Details / Assets / Cover / Access）；项目页「View full project」可只读打开同一个工作室空间，看到 brief、元素与文件夹。发布前会经社区准则审核，审核期间项目保持私有并显示 In review。比赛项目必须在 Cinema Studio 的专属项目里制作，系统据此核验生成发生在比赛窗口内。积分回到同一个账号余额，可用于任何生成。Academy 入门课免费，页面写明「Nothing to buy」。",
-      "scale": "Community 首页 Featured Creators 展示 12 位，另标 +655 View all；Academy 页显示 100,000+ 创作者在学；项目卡显示浏览或点赞类数字（如 LAST SIGNAL 项目旁 635，含义页面未标注，待确认）。",
-      "update_cadence": "Weekly Challenge 为常设周期：每周一个新 brief，由 Higgsfield 团队评审，除前三名与 Honorable Mentions 外每轮选出一个 Style Champion。Grants 每周审阅。大型比赛另有时间线：Talent Contest 11-12 开放投稿、11-26 截止、11-26 至 12-02 评审、12-03 公布结果。",
-      "recent_updates": "2026-10-17 官方博客发布 Community，同日 Academy 上线。帮助中心文章首次发布于 2026-10-08，页面标注 2026-11-12 更新（美国日期，换算后约为 2026-11-13 凌晨）。2026-11-28 重新打开：Community 页顶部 tab 现为 Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；Grants 页写明无需申请；Talent Contest 页显示 Submissions closed，Judging in progress，12-03 公布结果。",
+      "scale": "Community 首页 Featured Creators 展示 12 位，另标 +655 View all（2026-12-03 为 +654）；Academy 页显示 100,000+ 创作者在学；项目卡显示浏览或点赞类数字（如 LAST SIGNAL 项目旁 635，含义页面未标注，待确认）。Contests 页 Weekly challenges 列表的 Entries（2026-12-03 所见）：WCC#1 321、#2 193、#3 252、#4 276、#5 446、#6 824、#7 89（开放首日）。比赛页数据中另有提交计数（如 WCC#6 为 284），与列表数字不同，含义待确认。",
+      "update_cadence": "Weekly Challenge 为常设周期：每周一个新 brief，由 Higgsfield 团队评审，除前三名与 Honorable Mentions 外每轮选出一个 Style Champion。Grants 每周审阅。大型比赛另有时间线：Talent Contest 11-12 开放投稿、11-26 截止、11-26 至 12-02 评审、12-03 公布结果（官方规则写作 Potential winners announced，之后 14 天内核验、核验后 45 天内付奖）。WCC 每轮一周，WCC#7 为 12-03 至 12-10（Asia/Shanghai，01:00 起止）。",
+      "recent_updates": "2026-10-17 官方博客发布 Community，同日 Academy 上线。帮助中心文章首次发布于 2026-10-08，页面标注 2026-11-12 更新（美国日期，换算后约为 2026-11-13 凌晨）。2026-11-28 重新打开：Community 页顶部 tab 现为 Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；Grants 页写明无需申请；Talent Contest 页显示 Submissions closed，Judging in progress，12-03 公布结果。2026-11-30 起 Talent Contest 的 Submissions 页出现 Shortlist 视图（The Talent Shortlist），官方规则写明 11-30 至 12-02（UTC）为 Audience Choice 投票与评审期。2026-12-03 约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、The jury has cast its votes、Winners will be announced soon，并有 View shortlist 入口；获奖名单尚未公布。同页 Weekly challenges 列表（One theme, one week. Credits for the winners.）列出 WCC#1 到 WCC#7，WCC#7: Before They Meet 于 2026-12-03 01:00（Asia/Shanghai）开放，12-10 01:00 截止。",
       "examples": [
         {
           "title": "LET ME GROW（postmodern_hedgehog_200）",
@@ -136,17 +143,24 @@
           "title": "Higgsfield Talent Contest",
           "url": "https://higgsfield.ai/contests/talent-contest",
           "note": "100 万美元奖金池的 3–7 分钟 AI 短片比赛页，含 General / Rules / Submissions 三个 tab"
+        },
+        {
+          "title": "WCC#7: Before They Meet",
+          "url": "https://higgsfield.ai/contests/wcc-before-they-meet",
+          "note": "本周 Weekly Challenge：120 秒动画短片，在两地两个角色之间切换直到同框；奖池 100,000 积分"
         }
       ],
       "unconfirmed": [
         "Rooms 页内当前有哪些房间及其人数，本轮未读到（页面前端渲染）。",
         "项目卡上数字（如 635、44）的确切含义，页面未标注。",
-        "Weekly Challenge 当前一轮的 brief 与奖品，本轮未打开该比赛页。"
+        "Talent Contest 获奖名单：官方规则写 2026-12-03 公布，本轮打开时页面仍写 Winners will be announced soon。",
+        "Weekly challenges 列表的 Entries 数与比赛页数据中的提交计数不一致，含义待确认。",
+        "Shortlist 入围作品数量，页面前端渲染，本轮未读到。"
       ],
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -189,6 +203,18 @@
         {
           "label": "官方 X @higgsfield",
           "url": "https://x.com/higgsfield"
+        },
+        {
+          "label": "Contests 页",
+          "url": "https://higgsfield.ai/community/contests"
+        },
+        {
+          "label": "Talent Contest Shortlist",
+          "url": "https://higgsfield.ai/contests/talent-contest?tab=submissions&view=shortlist"
+        },
+        {
+          "label": "WCC#7: Before They Meet",
+          "url": "https://higgsfield.ai/contests/wcc-before-they-meet"
         }
       ],
       "notes": "本轮用 X 公开读取查过 @higgsfield 在 10 月中旬与 Community、Grants 相关的帖子，没有找到一条专门宣布 Community 上线的帖子；公开读取可能漏帖。",
@@ -387,9 +413,9 @@
         "Krea 2 之外的社区活动或奖励，本轮未发现。"
       ],
       "evidence": "部分打开",
-      "evidence_note": "首页已打开；Gallery 直链 /featured 返回 404，入口未确认。",
+      "evidence_note": "首页已打开；Gallery 直链 /featured 返回 404，入口未确认。2026-12-03 复查 krea.ai/gallery 返回 404。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "Gallery 的真实入口尚未确认，不能据此判断模块已下线。",
       "sources": [
@@ -476,7 +502,7 @@
       "evidence": "已打开",
       "evidence_note": "Watch、Gen:48 与 Meetups 三个页面本轮均已打开。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -509,15 +535,15 @@
       ],
       "profile": "Suno 的 Explore 是一个以歌曲为单位的发现页：首屏是编辑精选 Staff Picks，每首歌标注所用模型版本（V6、V6-MINI、V6-WILD、CUSTOM），并带三个互动计数。页面顶部固定有 Log in 与 Open App，播放不需要登录。2026-11 的 release notes 显示 Suno 正在把「灵感」放进创作流：11-06 上线 Daily Song Challenge（每日一个新 prompt，作品存进 Library 日历），11-17 推出 Visuals（把歌曲做成视频），10-28 推出 Suno MCP（beta）。",
       "placement": "官网「Explore」页；页面顶部栏有 Log in 与 Open App，并滚动展示促销横幅。Daily Song Challenge 位于 App 首页的「Make a song every day」。",
-      "content_types": "歌曲（带模型版本标签）；Staff Picks 分区之外还有其他分区，本轮只读到 Staff Picks。release notes 还记录了 Visuals（歌曲转视频与歌词视频）。",
+      "content_types": "歌曲（带模型版本标签）；Staff Picks 分区之外还有其他分区，本轮只读到 Staff Picks。release notes 还记录了 Visuals（歌曲转视频与歌词视频）。2026-12-02 起有官方 Remix: Holiday Classics 歌单：40 多首公版节日歌的 Suno 翻唱，供用户 remix。",
       "content_source": "用户 UGC 加官方编辑精选 Staff Picks。",
       "organization": "Staff Picks 分区带「See all」；其余分区名称与排序方式本轮页面文本未展开，待确认。第三方指南提到搜索、流派与个性化，本轮未复核。",
-      "interaction": "播放、点赞、评论（每首歌有播放、评论按钮和三个计数）；官方 release notes 提到 Daily Song Challenge 的作品保存在个人 Library 的 Calendar；Visuals 支持分享到社交平台。remix 与 Hooks 来自第三方指南，未核实。",
+      "interaction": "播放、点赞、评论（每首歌有播放、评论按钮和三个计数）；官方 release notes 提到 Daily Song Challenge 的作品保存在个人 Library 的 Calendar；Visuals 支持分享到社交平台。Remix 已由官方 release notes 确认（2026-12-02：打开歌曲点 Remix，可换风格、改词、加 Voice 或与另一首歌 mashup），Explore 页歌曲也有 Remix 操作；Hooks 来自第三方指南，未核实。",
       "rewards": "未发现积分、评分或奖金类社区机制（待确认）。",
-      "conversion": "顶部 Open App 引导进入创作；Daily Song Challenge 的做法是换上自己的文字后点 Create；Suno MCP 可在 Claude、ChatGPT、Claude Code 等客户端里创作。",
+      "conversion": "顶部 Open App 引导进入创作；Daily Song Challenge 的做法是换上自己的文字后点 Create；Suno MCP 可在 Claude、ChatGPT、Claude Code 等客户端里创作。Home 上的 Remix: Holiday Classics 歌单把官方翻唱当作起点，打开歌曲点 Remix 即生成自己的版本（全部套餐可用）。",
       "scale": "Staff Picks 卡片显示三个计数，例如 58K / 881 / 101、155K / 1.6K / 191（页面未标注含义，应为播放、点赞、评论，待确认）。",
-      "update_cadence": "release notes 每周到每月有更新（本轮可见 10-28、10-29、11-06、11-17）；Daily Song Challenge 为每日更新的 prompt。",
-      "recent_updates": "2026-11-17 上线 Visuals；2026-11-06 上线 Daily Song Challenge（iOS 与 Android 最新版，全部套餐可用）；2026-10-29 Suno Studio 更新；2026-10-28 Suno MCP（beta）。本轮 Explore 页顶部显示 Black Friday 促销。",
+      "update_cadence": "release notes 每周到每月有更新（可见 10-28、10-29、11-06、11-17、12-02）；Daily Song Challenge 为每日更新的 prompt。",
+      "recent_updates": "2026-12-02 上线 Remix the holiday classics（Create、Library、Explore，Web / iOS / Android）。2026-11-17 上线 Visuals；2026-11-06 上线 Daily Song Challenge（iOS 与 Android 最新版，全部套餐可用）；2026-10-29 Suno Studio 更新；2026-10-28 Suno MCP（beta）。本轮 Explore 页顶部显示 Black Friday 促销。",
       "examples": [
         {
           "title": "when i call（agent_k，CUSTOM）",
@@ -535,6 +561,11 @@
         {
           "title": "Nothing Is Impossible（V6-MINI）",
           "url": "https://suno.com/song/fd8a1961-cbca-4048-b6d9-15662e5b778f"
+        },
+        {
+          "title": "Holiday Songs（@suno）",
+          "url": "https://suno.com/playlist/b5adcaec-2cb5-4c26-93f3-adb91037bc95",
+          "note": "release notes 链接的官方歌单，页面描述：公版节日歌的 Suno 翻唱，Remix and put your own spin on them"
         }
       ],
       "unconfirmed": [
@@ -545,7 +576,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -556,6 +587,10 @@
         {
           "label": "Release notes",
           "url": "https://suno.com/release-notes"
+        },
+        {
+          "label": "官方歌单：Holiday Songs",
+          "url": "https://suno.com/playlist/b5adcaec-2cb5-4c26-93f3-adb91037bc95"
         }
       ]
     },
@@ -598,7 +633,7 @@
       "evidence": "仅搜到",
       "evidence_note": "本轮请求站点返回 403，changelog 入口也未找到。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "未直接打开 Community Feed，细节来自搜索摘要。",
       "sources": [
@@ -683,7 +718,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -775,7 +810,7 @@
       "evidence": "部分打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -911,7 +946,7 @@
       "evidence": "仅搜到",
       "evidence_note": "本轮打开页面只返回标题。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -976,7 +1011,7 @@
       "evidence": "部分打开",
       "evidence_note": "官方公告与帮助中心文章已打开；产品内目录需登录，本轮未查看。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1047,7 +1082,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1120,9 +1155,9 @@
       "evidence": "已打开",
       "evidence_note": "已打开 Community 页；Launched 子模块打不开。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
-      "status_note": "Community 仍可打开。被跟踪的作品榜 Launched 在 2026-11-28 无法访问，见该模块状态与更新日志。",
+      "status_note": "Community 仍可打开。被跟踪的作品榜 Launched 在 2026-11-28 无法访问，见该模块状态与更新日志。2026-12-03 复查 launched.lovable.app 仍为 Project not found。",
       "sources": [
         {
           "label": "Community",
@@ -1191,7 +1226,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1263,9 +1298,9 @@
       "evidence": "部分打开",
       "evidence_note": "打开了 bolt.new 首页；/gallery 返回 404。未找到 changelog 入口。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "unreachable",
-      "status_note": "被跟踪的 Gallery 模块在 2026-11-28 无法打开，未确认是否已下线。404 页提到 use cases 与 templates，本轮未逐页核对。",
+      "status_note": "被跟踪的 Gallery 模块在 2026-11-28 无法打开，未确认是否已下线。404 页提到 use cases 与 templates，本轮未逐页核对。2026-12-03 复查 /gallery 仍返回 404。",
       "sources": [
         {
           "label": "官网",
@@ -1335,7 +1370,7 @@
       "evidence": "部分打开",
       "evidence_note": "模板页本轮返回 403；官方研究博客已打开。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1445,7 +1480,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1515,7 +1550,7 @@
       "evidence": "部分打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1583,7 +1618,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1650,7 +1685,7 @@
       "evidence": "部分打开",
       "evidence_note": "官方 Sharing FAQ 与 changelog 已打开；Bundle 示例页与站内入口本轮未查看。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1715,7 +1750,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1782,7 +1817,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1817,8 +1852,8 @@
       "rewards": "未在已读页面中发现；Community 创作者收益政策本轮未核对。",
       "conversion": "Remix 直接进入自己的工作区（Make 应用进入自己的 Make 工作区）。",
       "scale": "官方描述称 thousands（数千）。",
-      "update_cadence": "待确认。",
-      "recent_updates": "2026-07 起，旧 Make 文件在 remix 时会提示升级（帮助中心）。",
+      "update_cadence": "release notes 持续更新，本轮可见 11-23、11-30、12-02 条目；Community 本身的更新节奏待确认。",
+      "recent_updates": "2026-11-30（发布说明页面日期）：Enterprise 方案可把模板（FigJam、Slides、Make）和 skills 发布到 workspace，与原有的组织级、团队级发布并列，用于组织内部分发，不是公开 Community。2026-07 起，旧 Make 文件在 remix 时会提示升级（帮助中心）。",
       "examples": [
         {
           "title": "Publish a functional prototype or web app to the Figma Community（帮助中心）",
@@ -1839,7 +1874,7 @@
       "evidence": "部分打开",
       "evidence_note": "页面为前端渲染，本轮未能完整读取分类细节。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1850,6 +1885,10 @@
         {
           "label": "发布到 Community 的帮助文档",
           "url": "https://help.figma.com/hc/en-us/articles/33652209702423-Publish-a-functional-prototype-or-web-app-to-the-Figma-Community"
+        },
+        {
+          "label": "Figma 发布说明",
+          "url": "https://www.figma.com/release-notes/"
         }
       ]
     },
@@ -1905,7 +1944,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1982,7 +2021,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2012,13 +2051,13 @@
       "placement": "官网顶部 Store；也可在 Raycast 应用内搜索扩展。顶栏还有 Pro、AI、iOS、Windows、Teams、Enterprise。",
       "content_types": "社区扩展（macOS 与 Windows）：Kill Process、Color Picker、Google Chrome、Linear、Kaomoji Search、Can I Use、Mole 等；部分扩展带 AI tools。",
       "content_source": "社区开发者与公司官方账号（如 Linear）。",
-      "organization": "Featured / All Extensions / Recent / Popular；列表带作者署名、命令数与平台标注（macOS only）；顶部有搜索（⌘K）。",
-      "interaction": "Install Extension、Share；扩展作者署名可点；Store 也提供 Raycast 应用内同款浏览。",
+      "organization": "Featured / All Extensions / Recent / Popular；列表带作者署名、命令数与平台标注（macOS only）；顶部有搜索（⌘K）。另有组织私有 Store：2026-12-02 起可用 AI 在所属组织的私有 Store 里找扩展，组织可设置默认扩展。",
+      "interaction": "Install Extension、Share；扩展作者署名可点；Store 也提供 Raycast 应用内同款浏览。组织可把默认扩展设为成员自动安装，或作为推荐显示在 Store 中（2026-12-02）。",
       "rewards": "未发现面向扩展作者的奖励（待确认）。",
       "conversion": "Install Extension 一键安装进 Raycast（没有应用会引导 Download）。",
       "scale": "页面没有显示总数；卡片大数字（如 838,035）页面未标注含义，应为安装量，待确认。Recent 页在 2026-10 月底至 11 月初新增 21 个扩展（前期核对）。",
-      "update_cadence": "2026-11 内 macOS changelog 已有 v2.11 到 v2.14（前期核对，节奏约每周一版）；Recent 榜持续更新。",
-      "recent_updates": "2026-11-27 v2.14：Raycast AI 可以使用浏览器、Suggested Hotkeys、Snippets 导入（macOS Text Replacements、Alfred）、AI Commands 与 Changelog 的 AI Extensions。更早的 v2.11–v2.13 含 Dictate to AI、Raycast MCP 等（前期核对）。",
+      "update_cadence": "2026-11 内 macOS changelog 已有 v2.11 到 v2.14，2026-12-02 为 v2.15（约每周一版）；Recent 榜持续更新。",
+      "recent_updates": "2026-12-02 v2.15：Store 可用 AI 搜索组织私有 Store 中的扩展；组织可设置默认扩展，为成员自动安装或在 Store 中显示为推荐。2026-11-27 v2.14：Raycast AI 可以使用浏览器、Suggested Hotkeys、Snippets 导入（macOS Text Replacements、Alfred）、AI Commands 与 Changelog 的 AI Extensions。更早的 v2.11–v2.13 含 Dictate to AI、Raycast MCP 等（前期核对）。",
       "examples": [
         {
           "title": "Kaomoji Search（Alexander Ignatov）",
@@ -2049,7 +2088,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2106,7 +2145,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2163,7 +2202,7 @@
       "evidence": "部分打开",
       "evidence_note": "页面为前端渲染，分类等细节未逐项核对。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "模块页面与官方帮助仍在。关于是否还收录新提交，只有社区反馈，本轮未当作已确认的变更。",
       "sources": [
@@ -2234,9 +2273,9 @@
         "Clone 帮助文档本轮 403，克隆限制待确认。"
       ],
       "evidence": "已打开",
-      "evidence_note": "",
+      "evidence_note": "2026-12-03 官方 /updates 可打开（2026-11-30 返回 500），最近一条为 2026-12-02 MCP 支持 shared libraries 与 app cards，与 Made in Webflow 无直接关系。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-03",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2247,6 +2286,10 @@
         {
           "label": "Clone a site 帮助文档",
           "url": "https://help.webflow.com/hc/en-us/articles/33961311242515-Clone-a-site-in-Webflow"
+        },
+        {
+          "label": "Webflow Updates",
+          "url": "https://webflow.com/updates"
         }
       ]
     }
@@ -2413,6 +2456,42 @@
       "product_id": "notebooklm",
       "summary": "产品页本轮显示的名称为 Gemini Notebook，博客导航也列出 Gemini Notebook；Featured 标签页是否保留未能确认。",
       "source_url": "https://notebook.google.com/"
+    },
+    {
+      "date": "2026-11-30",
+      "product_id": "figma",
+      "summary": "发布说明（页面日期，未标时刻）：Enterprise 方案可把 FigJam、Slides、Make 模板和 skills 发布到 workspace 一级，与原有的组织级、团队级发布并列。",
+      "source_url": "https://www.figma.com/release-notes/"
+    },
+    {
+      "date": "2026-11-30",
+      "product_id": "higgsfield",
+      "summary": "Talent Contest 的 Submissions 页出现 Shortlist 视图（The Talent Shortlist）。官方规则时间线：11-27 至 11-29 筛选与 Engagement Shortlist，11-30 至 12-02（UTC）Audience Choice 投票与评审。本轮检索到入围者最早在 X 上自报入围的时间为 2026-11-30 15:03（Asia/Shanghai）。",
+      "source_url": "https://higgsfield.ai/contests/talent-contest?tab=submissions&view=shortlist"
+    },
+    {
+      "date": "2026-12-02",
+      "product_id": "raycast",
+      "summary": "v2.15：Store 可用 AI 搜索组织私有 Store 里的扩展；组织可设置默认扩展，为成员自动安装或在 Store 中显示为推荐。",
+      "source_url": "https://www.raycast.com/changelog"
+    },
+    {
+      "date": "2026-12-02",
+      "product_id": "suno",
+      "summary": "上线 Remix the holiday classics：Home 上的 Remix: Holiday Classics 歌单收录 40 多首公版节日歌，打开歌曲点 Remix 可换风格、改词、加 Voice 或 mashup，全部套餐可用。",
+      "source_url": "https://suno.com/release-notes"
+    },
+    {
+      "date": "2026-12-03",
+      "product_id": "higgsfield",
+      "summary": "Weekly Challenge 第 7 轮 WCC#7: Before They Meet 于 01:00（Asia/Shanghai）开放，12-10 01:00 截止，奖池 100,000 积分。Contests 页列表显示 WCC#1、#2 奖池为 60,000 积分，WCC#3 起为 100,000 积分。",
+      "source_url": "https://higgsfield.ai/contests/wcc-before-they-meet"
+    },
+    {
+      "date": "2026-12-03",
+      "product_id": "higgsfield",
+      "summary": "约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、Winners will be announced soon，获奖名单尚未公布（官方规则写 12-03 公布）。",
+      "source_url": "https://higgsfield.ai/community/contests"
     }
   ],
   "patterns": [
@@ -2432,7 +2511,8 @@
         "airtable",
         "tana",
         "readwise",
-        "raycast"
+        "raycast",
+        "suno"
       ],
       "observations": [
         {
@@ -2482,6 +2562,10 @@
         {
           "product_id": "zapier",
           "note": "Use this template：登录后连接应用、改字段、发布。"
+        },
+        {
+          "product_id": "suno",
+          "note": "2026-12-02 起官方节日歌单可直接 Remix，换风格、改词或加 Voice。"
         }
       ]
     },
@@ -3013,7 +3097,7 @@
       "observations": [
         {
           "product_id": "higgsfield",
-          "note": "Weekly Challenge 每周一个新 brief，团队评审；Grants 每周审阅。"
+          "note": "Weekly Challenge 每周一个新 brief，团队评审，2026-12-03 已到第 7 轮，奖池从前两轮的 60,000 积分提到 100,000 积分；Grants 每周审阅。"
         },
         {
           "product_id": "suno",
@@ -3113,6 +3197,35 @@
         {
           "product_id": "perplexity",
           "note": "Discover 本轮对 curl 返回 403。"
+        }
+      ]
+    },
+    {
+      "id": "org-scoped-directories",
+      "title": "组织内的私有目录与默认分发",
+      "summary": "初步观察：除了公开目录，几家产品在给组织加一层私有分发：Raycast 2026-12-02 让组织设置默认扩展（自动安装或作为推荐），并可用 AI 搜索组织私有 Store；Figma 2026-11-30 起 Enterprise 可把模板和 skills 发布到 workspace；Claude 有组织级 skill 管理；ChatGPT 受管理工作区里受限插件显示 Disabled by admin。公开目录负责发现，组织目录负责「默认装什么、谁能用」。",
+      "product_ids": [
+        "raycast",
+        "figma",
+        "claude",
+        "chatgpt"
+      ],
+      "observations": [
+        {
+          "product_id": "raycast",
+          "note": "组织可设默认扩展，自动安装或在 Store 中显示为推荐（v2.15）。"
+        },
+        {
+          "product_id": "figma",
+          "note": "Enterprise 可把 FigJam、Slides、Make 模板和 skills 发布到 workspace。"
+        },
+        {
+          "product_id": "claude",
+          "note": "2025-12-18 官方宣布组织级 skill 管理。"
+        },
+        {
+          "product_id": "chatgpt",
+          "note": "受管理工作区里受限插件显示 Disabled by admin。"
         }
       ]
     }

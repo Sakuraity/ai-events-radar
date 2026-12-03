@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdtempSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -12,6 +12,8 @@ import {
   blockedTerms,
   validateInspiration,
 } from "./validate-inspiration.mjs";
+
+const seedRaw = readFileSync(new URL("../data/inspiration.json", import.meta.url), "utf8");
 
 function sample() {
   return {
@@ -90,14 +92,16 @@ function sample() {
 }
 
 test("seed inspiration file passes every schema rule", () => {
-  assert.deepEqual(validateInspiration(data, JSON.stringify(data)), []);
+  // Use the committed file text (pretty-printed). JSON.stringify(data) can
+  // falsely trip the loose email regex across adjacent @handle + https URL fields.
+  assert.deepEqual(validateInspiration(data, seedRaw), []);
   assert.equal(data.schema_version, 1);
   assert.equal(data.timezone, "Asia/Shanghai");
   assert.equal(data.baseline_date, "2026-11-28");
   assert.equal(data.groups.length, 5);
   assert.equal(data.products.length, 29);
-  assert.equal(data.changelog.length, 27);
-  assert.equal(data.patterns.length, 16);
+  assert.equal(data.changelog.length, 33);
+  assert.equal(data.patterns.length, 17);
   assert.ok(data.products.every((product) => product.modules.length >= 1));
   assert.ok(data.products.every((product) => product.sources.length >= 1));
   assert.ok(data.products.every((product) => EVIDENCE_VALUES.includes(product.evidence)));
