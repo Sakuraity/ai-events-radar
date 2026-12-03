@@ -62,6 +62,7 @@ const SEED_TITLES = [
   "How Much of Your Next Product Launch Can AI Actually Handle?",
   "How to Build an In-House Tool That Turns Your Catalog Into Campaigns",
   "How to Develop A Content Strategy You Can Sustain (and Where AI Can Actually Help You)",
+  "How to Get Better AI Results by Teaching HubSpot About Your Business",
   "How to Get Your Business Recommended by AI — December 2026",
   "How to make your company a source in AI answers",
   "Meet Manus 2.0 | FRANÇAIS | Session en Ligne",
@@ -84,6 +85,7 @@ const SEED_TITLES = [
   "Wellows Webinar, Session 3: Why AI Trusts Your Competitors",
   "Wellows Webinar, Session 4: Make AI Quote You",
   "Wellows Webinar, Session 5: Your 30-Day AI Visibility Plan, Built Live",
+  "What 100+ Brands Taught Us About AI Search",
   "Why Geo, Why Now?",
   "Workshop n8n Porto Alegre: prospecção com Google Maps na prática",
   "You Don't Need 50,000 Subscribers",
@@ -156,10 +158,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 68 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 70 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 68);
+  assert.equal(data.events.length, 70);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),

@@ -112,9 +112,10 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "alknz-praxis-ai-for-brand-trust",
       "practical-ai-at-work-stay-on-brand-ai-images",
       "unitedads-geo-source-in-ai-answers",
-      "ai-for-growth-n8n-before-you-build",
       "gumloop-how-gumloop-uses-gumloop-sales",
+      "ai-for-growth-n8n-before-you-build",
       "new-playbook-ama-gtm-marketing-ai-era",
+      "perrill-what-100-brands-taught-us-about-ai-search",
       "prweek-unicepta-prs-seat-at-the-geo-table",
       "n8n-automatic-lunch-ep0-nod",
       "every-subscriber-workshops-2026-12",
@@ -129,6 +130,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "sej-live-2026-12-ai-search-strategy",
       "content-strategy-you-can-sustain-ai",
       "manus-one-idea-multi-platform-content",
+      "hug-phoenix-teach-hubspot-about-your-business",
       "geo-for-b2b-saas-whats-working-now",
       "openai-forum-fde-japan-ai-deployment",
       "make-community-live-agent-working-while-you-sleep",
@@ -185,10 +187,10 @@ test("topic counts use the fixed vocabulary", () => {
     "内容策略": 16,
     "社媒运营": 6,
     "个人品牌": 5,
-    "品牌叙事": 15,
+    "品牌叙事": 16,
     "增长与 GTM": 16,
-    "AI 搜索可见度": 15,
-    "AI 工作流与智能体": 28,
+    "AI 搜索可见度": 16,
+    "AI 工作流与智能体": 29,
     "销售获客": 8,
     "视觉与视频制作": 9
   });
@@ -211,7 +213,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 68);
+  assert.equal(ids(base).length, 70);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -267,6 +269,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "ecomone-geo-for-growing-ecommerce-brands",
     "fresh-egg-principles-of-good-geo",
     "geo-for-b2b-saas-whats-working-now",
+    "gumloop-how-gumloop-uses-gumloop-sales",
     "heygen-bootcamp-2026",
     "how-much-of-your-next-product-launch-can-ai-handle",
     "learnmore-ai-slop-vs-brand-gold-2026-12",

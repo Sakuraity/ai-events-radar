@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-02T12:00:00+08:00",
+  "last_updated": "2026-12-03T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -3903,7 +3903,7 @@
     {
       "id": "every-subscriber-workshops-2026-12",
       "title": "Every Workshops & All-Access Office Hours (December 2026)",
-      "summary": "Every 的付费订阅者线上活动。12/4 是一小时 camp「Evals From First Principles」，Every 的评测负责人 Mike Taylor 以「让 AI 学会像他一样写邮件」为例，一步步讲怎样给写作这类主观工作设测试，可带一项需要主观判断的任务和 10 个自己做过的样例来跟做；12/11 由运营负责人 Arielle Shipper 讲怎样让 AI 评估你的作品、提改进、复盘进度；12/18 是每月一次的 All Access 会员 office hours。每场 1 小时，Zoom。",
+      "summary": "Every 的付费订阅者线上活动。12/4 是一小时 camp「Evals From First Principles」，Every 的评测负责人 Mike Taylor 以「让 AI 学会像他一样写邮件」为例，一步步讲怎样给写作这类主观工作设测试，可带一项需要主观判断的任务和 10 个自己做过的样例来跟做；12/8 是 camp「Find Your First Workflow」，负责帮企业落地 AI 的 Natalia Quintero 演示怎样梳理团队里谁在做什么、挑出第一个交给 AI 的团队工作流，现场给参会者的例子打分，并写出她会给 AI 的那份工作流指令；12/11 由运营负责人 Arielle Shipper 讲怎样让 AI 评估你的作品、提改进、复盘进度；12/18 是每月一次的 All Access 会员 office hours。每场 1 小时，Zoom。",
       "host": "Every",
       "speakers": [
         {
@@ -3913,6 +3913,10 @@
         {
           "name": "Arielle Shipper",
           "title": "Head of operations, Every"
+        },
+        {
+          "name": "Natalia Quintero",
+          "title": "Leads AI adoption work with companies, Every"
         }
       ],
       "format": "Workshop",
@@ -3925,6 +3929,14 @@
           "date": "2026-12-05",
           "label": "Evals From First Principles（Camp）",
           "url": "https://every.to/events/workshop-2026-12-04-38de4602"
+        },
+        {
+          "start": "2026-12-09T01:00:00+08:00",
+          "end": "2026-12-09T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-09",
+          "label": "Find Your First Workflow（Change Agents Camp）",
+          "url": "https://every.to/events/change-agents-camp-find-your-first-workflow"
         },
         {
           "start": "2026-12-12T01:00:00+08:00",
@@ -3948,6 +3960,11 @@
           "type": "event",
           "label": "12/4 工作坊",
           "url": "https://every.to/events/workshop-2026-12-04-38de4602"
+        },
+        {
+          "type": "event",
+          "label": "12/8 Camp",
+          "url": "https://every.to/events/change-agents-camp-find-your-first-workflow"
         },
         {
           "type": "event",
@@ -3983,7 +4000,7 @@
       ],
       "notes": "美东时间每场 12:00–13:00 PM。12/4 场主题已公布为 Evals From First Principles。",
       "missing": [],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-03T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4133,11 +4150,11 @@
       "platform": null,
       "schedule": [
         {
-          "start": "2026-12-04T02:00:00+08:00",
+          "start": null,
           "end": null,
           "duration_minutes": null,
           "date": "2026-12-04",
-          "label": null,
+          "label": "原定 12/4 02:00，已取消；主办方称改到 2027 年 1 月，新时间未公布",
           "url": "https://www.gumloop.com/workshops/how-gumloop-uses-gumloop-sales-edition"
         }
       ],
@@ -4168,12 +4185,13 @@
         "gtm",
         "workshop"
       ],
-      "notes": "美东 12/3 1:00 PM。页面未写结束时间和平台；同系列往期每场约 60 分钟。页面写明会把完整录像、演示稿和会上用到的智能体模板发到报名邮箱。",
+      "notes": "原定美东 12/3 1:00 PM（上海 12/4 02:00）。主办方在开场前一天通知因突发情况取消，称 2027 年 1 月改期，新时间公布后再更新。页面写明会把完整录像、演示稿和会上用到的智能体模板发到报名邮箱。",
       "missing": [
+        "schedule.start",
         "schedule.end",
         "platform"
       ],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-03T12:00:00+08:00",
       "topics": [
         "销售获客",
         "AI 工作流与智能体"
@@ -4636,6 +4654,127 @@
         "内容策略",
         "社媒运营",
         "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "perrill-what-100-brands-taught-us-about-ai-search",
+      "title": "What 100+ Brands Taught Us About AI Search",
+      "summary": "数字营销公司 Perrill 的线上 webinar，由总裁 Nate Tower 主讲。用他们自家 AI 搜索监测平台 PAVE 对 100 多个品牌、多个行业的 AI 可见度数据，讲过去半年 AI 搜索的变化、品牌在 ChatGPT、Gemini、Perplexity、Claude、Copilot 上的差异，哪些因素（网站内容、第三方来源、引用）决定品牌会不会被推荐，2027 年该怎样衡量和排优先级；还会讲一个 AI 引荐流量占比很小、却带来大单的真实案例。适合在做或准备做 GEO 的营销负责人。",
+      "host": "Perrill",
+      "speakers": [
+        {
+          "name": "Nate Tower",
+          "title": "President, Perrill"
+        }
+      ],
+      "format": "Webinar",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-04T02:00:00+08:00",
+          "end": null,
+          "duration_minutes": null,
+          "date": "2026-12-04",
+          "label": null,
+          "url": "https://www.perrill.com/webinar-ai-search-in-2027/"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://www.perrill.com/webinar-ai-search-in-2027/"
+        },
+        {
+          "type": "host",
+          "label": "Perrill",
+          "url": "https://www.perrill.com/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "visibility"
+      ],
+      "notes": "美中 12/3 12:00 PM。页面未写结束时间、平台和回放。",
+      "missing": [
+        "schedule.end",
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-03T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度"
+      ]
+    },
+    {
+      "id": "hug-phoenix-teach-hubspot-about-your-business",
+      "title": "How to Get Better AI Results by Teaching HubSpot About Your Business",
+      "summary": "HubSpot 用户组（Phoenix HUG）的线上分享，Pipeline Ops CEO Josh Paul 主讲。出发点是 AI 初稿平淡、用错词、说不出你的不同，问题在输入：他逐个过 HubSpot 里可以告诉 AI 公司信息的地方，讲每处要什么、写多深、单薄和扎实的答案各是什么样、哪些工具会读它；覆盖品牌语气和禁用词、产品与适合谁、买家为什么买和为什么走、市场与竞品怎么描述。适合用 HubSpot 写内容、打分或回复的营销、销售和 CRM 管理员。",
+      "host": "Phoenix HubSpot User Group",
+      "speakers": [
+        {
+          "name": "Josh Paul",
+          "title": "CEO, Pipeline Ops"
+        }
+      ],
+      "format": "Webinar",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-10T03:00:00+08:00",
+          "end": "2026-12-10T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-10",
+          "label": null,
+          "url": "https://events.hubspot.com/events/312880"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://events.hubspot.com/events/312880"
+        },
+        {
+          "type": "host",
+          "label": "HubSpot 用户组活动",
+          "url": "https://events.hubspot.com/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "精选。美山地 12/9 12:00–1:00 PM。页面只写线上活动，未写平台和回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-03T12:00:00+08:00",
+      "topics": [
+        "品牌叙事",
+        "AI 工作流与智能体"
       ]
     }
   ]
