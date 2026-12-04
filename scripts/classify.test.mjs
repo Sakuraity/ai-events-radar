@@ -121,6 +121,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "every-subscriber-workshops-2026-12",
       "n8n-kanpur-online-meetup-series",
       "lovable-virtual-office-hours-taipei-2026-12",
+      "meet-manus-2-dubai-online",
       "heygen-bootcamp-2026",
       "deepline-deepdives-gtm-ai-office-hours",
       "gamma-live-logline-to-greenlight",
@@ -157,6 +158,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     grouped.past.map((event) => event.id),
     [
       "a-mini-masterclass-for-brands-using-ai-for-content",
+      "gamma-from-connector-to-system-chatgpt",
       "how-much-of-your-next-product-launch-can-ai-handle",
       "create-your-ai-growth-brief",
     ],
@@ -185,12 +187,12 @@ test("topic selection keeps vocabulary order and drops unknown values", () => {
 test("topic counts use the fixed vocabulary", () => {
   assert.deepEqual(countByTopic(data.events), {
     "内容策略": 16,
-    "社媒运营": 6,
+    "社媒运营": 7,
     "个人品牌": 5,
     "品牌叙事": 16,
     "增长与 GTM": 16,
     "AI 搜索可见度": 16,
-    "AI 工作流与智能体": 29,
+    "AI 工作流与智能体": 31,
     "销售获客": 8,
     "视觉与视频制作": 9
   });
@@ -213,7 +215,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 70);
+  assert.equal(ids(base).length, 72);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -223,6 +225,7 @@ test("content topic filter is any-match and combines with the other filters", ()
     "build-your-personal-brand-with-ai",
     "claude-social-media-manager",
     "content-strategy-you-can-sustain-ai",
+    "gamma-from-connector-to-system-chatgpt",
     "gamma-live-logline-to-greenlight",
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
@@ -275,6 +278,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "lovable-virtual-office-hours-taipei-2026-12",
     "manus-run-your-business-workshop",
+    "meet-manus-2-dubai-online",
     "n8n-automatic-lunch-ep0-nod",
     "n8n-kanpur-online-meetup-series",
     "n8n-mumbai-agents-edition-online",

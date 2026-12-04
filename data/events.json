@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-03T12:00:00+08:00",
+  "last_updated": "2026-12-04T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -308,6 +308,11 @@
           "type": "other",
           "label": "11/25 场 X 帖",
           "url": "https://x.com/i/status/2125682482649739511"
+        },
+        {
+          "type": "other",
+          "label": "12/2 场 X 开场帖",
+          "url": "https://x.com/i/status/2128220368372691199"
         }
       ],
       "price": {
@@ -324,9 +329,9 @@
       "tags": [
         "aigc"
       ],
-      "notes": "原表只写到「凌晨」、日期用的是上海日期。已按官方 Luma 日历校正：每周三芝加哥时间 14:00 开始、时长 1 小时；夏令时（11/1 前）对应上海次日 03:00，冬令时对应 04:00。原表中的 10/29、11/5、11/12 分别对应 10/28、11/4、11/11 的官方场次。后续场次已从官方日历补到 12/23。平台以 Luma 标注的 Discord 为准，部分场次同时有 X Space。 10/28、11/4、11/11 场已过约两周仍未见公开录屏，记为无法获取回放。",
+      "notes": "原表只写到「凌晨」、日期用的是上海日期。已按官方 Luma 日历校正：每周三芝加哥时间 14:00 开始、时长 1 小时；夏令时（11/1 前）对应上海次日 03:00，冬令时对应 04:00。后续场次已从官方日历补到 12/23。平台以 Luma 标注的 Discord 为准，部分场次同时有 X Space。10/28、11/4、11/11、11/18（上海 11/19）场已过约两周仍未见公开录屏，记为无法获取回放。11/25（上海 11/26）与 12/2（上海 12/3）场官方 X 仅见开场帖，尚无录屏，继续盯。",
       "missing": [],
-      "last_updated": "2026-11-26T11:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "视觉与视频制作"
       ]
@@ -433,7 +438,7 @@
       },
       "replay": {
         "channel": "YouTube（Figma Weave 频道）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -443,7 +448,7 @@
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "视觉与视频制作",
         "AI 工作流与智能体"
@@ -569,7 +574,7 @@
       },
       "replay": {
         "channel": "Luma 活动页",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -578,7 +583,7 @@
       ],
       "notes": "开始时间与原表一致。官方主办名称是 Queens Tech + Innovation Challenge。页面未承诺公开回放。",
       "missing": [],
-      "last_updated": "2026-11-12T21:30:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "增长与 GTM"
       ]
@@ -1541,7 +1546,7 @@
         }
       ],
       "format": "AMA",
-      "platform": null,
+      "platform": "Crowdcast",
       "schedule": [
         {
           "start": "2026-12-04T02:00:00+08:00",
@@ -1562,6 +1567,11 @@
           "type": "host",
           "label": "系列日历",
           "url": "https://luma.com/thenewplaybookama"
+        },
+        {
+          "type": "replay",
+          "label": "回放页（Crowdcast）",
+          "url": "https://www.crowdcast.io/c/y8Bf-U1jRFQmjp1gw5Hss"
         }
       ],
       "price": {
@@ -1571,19 +1581,17 @@
         "note": null
       },
       "replay": {
-        "channel": "会后录像，在报名者的同一观看链接开放",
-        "status": "upcoming",
-        "url": null
+        "channel": "Crowdcast（公开页标明 Watch replay；报名者用原观看链接即可回看）",
+        "status": "replay_available",
+        "url": "https://www.crowdcast.io/c/y8Bf-U1jRFQmjp1gw5Hss"
       },
       "tags": [
         "growth",
         "gtm"
       ],
-      "notes": "美国中部时间 12/3 12:00–1:00 PM（11/30 按 Luma 页更正，此前记为 1:00 PM 开始）。观看链接在活动前一天发给报名者，会后同一链接可看录像。页面未写直播平台。",
-      "missing": [
-        "platform"
-      ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "notes": "美国中部时间 12/3 12:00–1:00 PM。直播与回放都在 Crowdcast。会后当天公开页已出现 Watch replay。",
+      "missing": [],
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "增长与 GTM"
       ]
@@ -1732,6 +1740,46 @@
           "date": "2026-12-09",
           "label": null,
           "url": "https://deepline.com/office-hours"
+        },
+        {
+          "start": "2027-01-05T01:00:00+08:00",
+          "end": "2027-01-05T01:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2027-01-05",
+          "label": null,
+          "url": "https://luma.com/kq6c0rqw"
+        },
+        {
+          "start": "2027-01-19T01:00:00+08:00",
+          "end": "2027-01-19T01:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2027-01-19",
+          "label": null,
+          "url": "https://luma.com/2j1uf3f5"
+        },
+        {
+          "start": "2027-02-02T01:00:00+08:00",
+          "end": "2027-02-02T01:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2027-02-02",
+          "label": null,
+          "url": "https://luma.com/djg7givm"
+        },
+        {
+          "start": "2027-02-16T01:00:00+08:00",
+          "end": "2027-02-16T01:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2027-02-16",
+          "label": null,
+          "url": "https://luma.com/ajmos6k5"
+        },
+        {
+          "start": "2027-03-02T01:00:00+08:00",
+          "end": "2027-03-02T01:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2027-03-02",
+          "label": null,
+          "url": "https://luma.com/0qch7mrv"
         }
       ],
       "links": [
@@ -1749,6 +1797,31 @@
           "type": "register",
           "label": "12/8 场 Luma 页",
           "url": "https://luma.com/3xnj65yo"
+        },
+        {
+          "type": "register",
+          "label": "1/5 场 Luma 页",
+          "url": "https://luma.com/kq6c0rqw"
+        },
+        {
+          "type": "register",
+          "label": "1/19 场 Luma 页",
+          "url": "https://luma.com/2j1uf3f5"
+        },
+        {
+          "type": "register",
+          "label": "2/2 场 Luma 页",
+          "url": "https://luma.com/djg7givm"
+        },
+        {
+          "type": "register",
+          "label": "2/16 场 Luma 页",
+          "url": "https://luma.com/ajmos6k5"
+        },
+        {
+          "type": "register",
+          "label": "3/2 场 Luma 页",
+          "url": "https://luma.com/0qch7mrv"
         }
       ],
       "price": {
@@ -1766,9 +1839,9 @@
         "growth",
         "gtm"
       ],
-      "notes": "美东 12/8 12:00–12:45 PM，Google Meet。之后每两周周二一场（1/5、1/19、2/2…）。",
+      "notes": "每场美东中午 12:00–12:45，上海 01:00–01:45，Google Meet。官网已公布 12/8、1/5、1/19、2/2、2/16、3/2 各场的独立 Luma 报名页。",
       "missing": [],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "销售获客",
         "AI 工作流与智能体"
@@ -2058,7 +2131,7 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2066,7 +2139,7 @@
       ],
       "notes": "美东 12/2 14:00–15:00。免费，Luma 报名。页面未提回放。",
       "missing": [],
-      "last_updated": "2026-11-23T12:00:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "品牌叙事"
       ]
@@ -2234,7 +2307,7 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2245,7 +2318,7 @@
       "missing": [
         "speakers"
       ],
-      "last_updated": "2026-11-24T11:30:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "内容策略"
@@ -2417,7 +2490,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2430,7 +2503,7 @@
         "schedule.end",
         "replay.channel"
       ],
-      "last_updated": "2026-11-25T12:00:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -2860,7 +2933,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2872,7 +2945,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-11-27T12:15:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "增长与 GTM"
@@ -2921,7 +2994,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2933,7 +3006,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-11-27T12:15:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "内容策略"
@@ -3074,7 +3147,7 @@
       "speakers": [
         {
           "name": "Cyrille C. Catel",
-          "title": null
+          "title": "APX Vision"
         }
       ],
       "format": "Meetup",
@@ -3117,10 +3190,9 @@
       ],
       "notes": "法语场。主持人会顺带介绍自己的咨询服务。页面未提回放。",
       "missing": [
-        "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -3202,7 +3274,7 @@
       },
       "replay": {
         "channel": "报名者会后收到录像；往期场次在 Gamma Live 页可点播",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3213,7 +3285,7 @@
       ],
       "notes": "12/2 场页面主讲写 Coming Soon，简介写由 COO Diana 主讲。Admin 101 面向 Team、Business、Enterprise 套餐的工作区管理员。",
       "missing": [],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "品牌叙事"
@@ -3435,7 +3507,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3447,7 +3519,7 @@
         "schedule.end",
         "replay.channel"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -3628,7 +3700,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3640,7 +3712,7 @@
         "speakers",
         "replay.channel"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4046,18 +4118,16 @@
         "note": null
       },
       "replay": {
-        "channel": null,
-        "status": "upcoming",
+        "channel": "页面未提回放；会后感谢邮件只给了折扣码",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
         "brand"
       ],
       "notes": "偏产品演示，含现场用产品做定位报告。页面未提回放。",
-      "missing": [
-        "replay.channel"
-      ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "missing": [],
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "品牌叙事"
       ]
@@ -4103,6 +4173,11 @@
           "type": "host",
           "label": "The GTM Club",
           "url": "https://www.thegtmclub.com/join/"
+        },
+        {
+          "type": "replay",
+          "label": "回放页",
+          "url": "https://courses.thegtmclub.com/c/office-hours/office-hours-3-manufacturing-logistics?pastEvents=true&sort=desc&iframe=false"
         }
       ],
       "price": {
@@ -4112,9 +4187,9 @@
         "note": null
       },
       "replay": {
-        "channel": null,
-        "status": "upcoming",
-        "url": null
+        "channel": "主办方课程站（报名者可看）",
+        "status": "replay_available",
+        "url": "https://courses.thegtmclub.com/c/office-hours/office-hours-3-manufacturing-logistics?pastEvents=true&sort=desc&iframe=false"
       },
       "tags": [
         "growth",
@@ -4122,10 +4197,9 @@
       ],
       "notes": "旧金山时间 12/2 8:00 AM。平台未写，页面未提回放。",
       "missing": [
-        "platform",
-        "replay.channel"
+        "platform"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "销售获客",
         "增长与 GTM"
@@ -4388,7 +4462,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4401,7 +4475,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "视觉与视频制作"
@@ -4699,7 +4773,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4711,7 +4785,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-03T12:00:00+08:00",
+      "last_updated": "2026-12-04T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -4775,6 +4849,129 @@
       "topics": [
         "品牌叙事",
         "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "meet-manus-2-dubai-online",
+      "title": "Meet Manus 2.0 | Dubai | Online",
+      "summary": "迪拜线下的 Meet Manus 2.0 因 60 个座位满员而加开的线上场，不限人数，用浏览器里的 Kmeet 参加。主持人 Cyrille C. Catel 是 Manus 2.0 的进阶用户，会用两小时现场演示自己搭出来的东西，并讲他怎么把 2.0 当作咨询工作的副驾驶；也欢迎带着自己的项目、问题和失败案例来交流。每位报名者送 8,000 Manus credits，还可以把作品提交到 Manus Challenge / Best Flight Award，前五名会接受视频采访，优胜者受邀在下一场 Meet Manus 2.0 上展示。适合想看真实用法、愿意跟做的人。",
+      "host": "Cyrille C. Catel（APX Vision）",
+      "speakers": [
+        {
+          "name": "Cyrille C. Catel",
+          "title": "APX Vision"
+        }
+      ],
+      "format": "Meetup",
+      "platform": "Kmeet",
+      "schedule": [
+        {
+          "start": "2026-12-07T22:30:00+08:00",
+          "end": "2026-12-08T00:30:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-07",
+          "label": null,
+          "url": "https://luma.com/16y1q9k0"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/16y1q9k0"
+        },
+        {
+          "type": "host",
+          "label": "主持人主页",
+          "url": "https://www.apx.vision"
+        },
+        {
+          "type": "other",
+          "label": "对应的迪拜线下场（已满）",
+          "url": "https://luma.com/3gqqq2zr"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "每位报名者送 8,000 Manus credits，并含挑战赛参赛资格"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "迪拜时间 12/7 18:30–20:30，与线下场同时进行。开场在上海晚上可直播，结束落入睡眠时段。页面未提回放。主持人会顺带介绍自己的咨询服务。精选。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-04T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "gamma-from-connector-to-system-chatgpt",
+      "title": "From connector to system: getting the most out of Gamma inside ChatGPT",
+      "summary": "Gamma 官方点播课，由平台负责人 Byron Jones 主讲，约 35 分钟。讲怎么把 Gamma 嵌进 ChatGPT 里变成一套工作系统，而不只是装一个插件：用虚构投行 Meridian VC 的会前材料做演示，覆盖 ChatGPT 里的 Gamma 插件和 MCP 工具、社媒自动发布与轮播图、工作区与模板指令、从 PowerPoint 导入，以及在 ChatGPT 里直接发起和修改 Gamma。适合已经在用 ChatGPT、想把出稿流程连起来的人。原直播在 11/11，现已公开点播。",
+      "host": "Gamma",
+      "speakers": [
+        {
+          "name": "Byron Jones",
+          "title": "Head of Platform, Gamma"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Goldcast",
+      "schedule": [
+        {
+          "start": "2026-11-11T00:30:00+08:00",
+          "end": "2026-11-11T01:15:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-11-11",
+          "label": "点播（原直播）",
+          "url": "https://gamma.ondemand.goldcast.io/on-demand/50204569-2977-4a01-9c97-1ccb43e1cdd0"
+        }
+      ],
+      "links": [
+        {
+          "type": "replay",
+          "label": "点播回放",
+          "url": "https://gamma.ondemand.goldcast.io/on-demand/50204569-2977-4a01-9c97-1ccb43e1cdd0"
+        },
+        {
+          "type": "host",
+          "label": "Gamma Live 活动页",
+          "url": "https://lab.gamma.app/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "Goldcast 公开点播（含章节和文字稿）",
+        "status": "replay_available",
+        "url": "https://gamma.ondemand.goldcast.io/on-demand/50204569-2977-4a01-9c97-1ccb43e1cdd0"
+      },
+      "tags": [
+        "aigc",
+        "content",
+        "workshop"
+      ],
+      "notes": "原直播 2026-11-10 16:30–17:15 UTC。12/4 在 Gamma Community 公告里发现点播入口。页面可公开观看。",
+      "missing": [],
+      "last_updated": "2026-12-04T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "社媒运营"
       ]
     }
   ]

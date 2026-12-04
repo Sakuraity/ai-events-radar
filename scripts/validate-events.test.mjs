@@ -53,6 +53,7 @@ const SEED_TITLES = [
   "From One Idea to Multi-Platform Content with Manus",
   "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
   "From clarity to confidence: the principles of good GEO",
+  "From connector to system: getting the most out of Gamma inside ChatGPT",
   "GEO for B2B SaaS: What's working now",
   "Gamma Live: Gamma 5 livestreams (December)",
   "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
@@ -65,6 +66,7 @@ const SEED_TITLES = [
   "How to Get Better AI Results by Teaching HubSpot About Your Business",
   "How to Get Your Business Recommended by AI — December 2026",
   "How to make your company a source in AI answers",
+  "Meet Manus 2.0 | Dubai | Online",
   "Meet Manus 2.0 | FRANÇAIS | Session en Ligne",
   "Midjourney Office Hours（David Holz）",
   "Notion Labs UAE: Build, Ask & Learn (online)",
@@ -158,10 +160,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 70 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 72 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 70);
+  assert.equal(data.events.length, 72);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),

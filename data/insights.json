@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-03T12:00:00+08:00",
+  "last_updated": "2026-12-04T12:00:00+08:00",
   "disclaimer": "初步观察。结论只依据当前站点已收录的场次，不代表整个行业，也不外推未收录的产品活动。",
   "sample": {
-    "event_count": 70,
-    "session_count": 92,
+    "event_count": 72,
+    "session_count": 99,
     "date_range": {
       "start": "2026-10-29",
-      "end": "2027-01-20"
+      "end": "2027-03-02"
     },
-    "note": "日期范围为这 70 场在 events.json 里出现的最早和最晚一场（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。11/30 起加入 Manus、Gamma、HeyGen、Perplexity、Make、n8n 等 AI 产品官方或社区的线上教学场次；12/1 又新增 Gumloop、Runway、OpenAI Forum、Lovable 大使等 6 场；12/2 新增 Manus 的两场创作者合办课，TwoSetAI 系列多了 2027 年 1 月一场；12/3 新增 Perrill 的 AI 搜索数据分享和 HubSpot 用户组一场，Every 系列多了 12/8 一场。下面各节里的分项数字仍按 11/30 的 60 场统计，下次复盘时再整体重算。"
+    "note": "日期范围为这 72 场在 events.json 里出现的最早和最晚一场（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。12/4 新增 Manus 2.0 迪拜线上场和一场 Gamma × ChatGPT 点播课，Deepline Office Hours 补了 2027 年 1–3 月五场。下面各节里的分项数字仍按 11/30 的 60 场统计，下次复盘时再整体重算。"
   },
   "sections": [
     {
