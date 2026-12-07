@@ -137,6 +137,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
       "make-community-live-agent-working-while-you-sleep",
       "gohvio-fireside-ai-helps-everyone-argue-faster",
       "n8n-porto-alegre-google-maps-prospecting",
+      "livestorm-be-the-answer-b2b-ai-search",
       "gumloop-learning-cohort-2026-12",
       "stand-out-on-linkedin-personal-branding-ai",
       "heygen-trust-at-scale-panel",
@@ -187,11 +188,11 @@ test("topic selection keeps vocabulary order and drops unknown values", () => {
 test("topic counts use the fixed vocabulary", () => {
   assert.deepEqual(countByTopic(data.events), {
     "内容策略": 16,
-    "社媒运营": 7,
+    "社媒运营": 8,
     "个人品牌": 5,
     "品牌叙事": 16,
     "增长与 GTM": 16,
-    "AI 搜索可见度": 16,
+    "AI 搜索可见度": 17,
     "AI 工作流与智能体": 31,
     "销售获客": 8,
     "视觉与视频制作": 9
@@ -215,7 +216,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 72);
+  assert.equal(ids(base).length, 73);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -230,6 +231,7 @@ test("content topic filter is any-match and combines with the other filters", ()
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
+    "livestorm-be-the-answer-b2b-ai-search",
     "manus-hat-tip-linkedin-posts-into-pipeline",
     "manus-one-idea-multi-platform-content",
     "sej-live-2026-12-ai-search-strategy",
@@ -245,6 +247,7 @@ test("content topic filter is any-match and combines with the other filters", ()
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
+    "livestorm-be-the-answer-b2b-ai-search",
     "manus-hat-tip-linkedin-posts-into-pipeline",
     "manus-one-idea-multi-platform-content",
     "sej-live-2026-12-ai-search-strategy",
@@ -276,6 +279,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "heygen-bootcamp-2026",
     "how-much-of-your-next-product-launch-can-ai-handle",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
+    "livestorm-be-the-answer-b2b-ai-search",
     "lovable-virtual-office-hours-taipei-2026-12",
     "manus-run-your-business-workshop",
     "meet-manus-2-dubai-online",

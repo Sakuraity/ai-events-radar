@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-04T12:00:00+08:00",
+  "updated_at": "2026-12-07T12:00:00+08:00",
   "intro": "按主题记我从这些海外线上活动里看到的关键洞察。每张卡会随新活动更新，改动记在卡片的更新记录里。依据都链到具体活动或公开页面，标低置信的是我的猜测。",
   "sample": {
-    "event_count": 72,
-    "session_count": 99,
+    "event_count": 73,
+    "session_count": 101,
     "source": "data/events.json"
   },
   "themes": [
@@ -40,7 +40,8 @@
       "watch": "Manus 这类 AI 应用和模型、创作工具，怎么做课程、社区和教学。",
       "open_questions": [
         "Manus Fellow、Claude Community Leader 这类身份，之后会不会配统一课件和考核？",
-        "不发录像、只送额度的现场课，留下来的人会不会比看录像的多？"
+        "不发录像、只送额度的现场课，留下来的人会不会比看录像的多？",
+        "比赛换来的作品，会不会被产品拿去当自己的教学案例？"
       ]
     },
     {
@@ -638,7 +639,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "evidence": [
         {
           "event_id": null,
@@ -687,6 +688,12 @@
           "title": "Claude Community 活动日历",
           "url": "https://luma.com/claudecommunity",
           "fact": "11/30 查看时，未来场次里没有线上场"
+        },
+        {
+          "event_id": null,
+          "title": "Manus Community 官方 Luma 日历（12/7 抓取）",
+          "url": "https://luma.com/manuscommunity",
+          "fact": "未来的 13 场里 11 场是线下 Fellow 活动，线上只有法语场和一场多平台内容工作坊。"
         }
       ],
       "next": "看官方线上课会不会也交给大使来讲，或者社区开始成批办线上场。出现任何一种，这张卡要改。",
@@ -698,6 +705,10 @@
         {
           "date": "2026-11-30",
           "change": "判断改了：从「AI 应用的教学多在线下」改成「社区在线下、官方线上留给固定产品课」。11/30 开始追踪产品官方入口后，看到 Gamma、HeyGen、Perplexity、Manus 都有官方线上课。"
+        },
+        {
+          "date": "2026-12-07",
+          "change": "补依据：12/7 的 Manus 社区日历，13 场里 11 场线下。判断不变。"
         }
       ]
     },
@@ -922,7 +933,7 @@
       "confidence": "低",
       "status": "watching",
       "first_seen": "2026-11-30",
-      "updated": "2026-12-02",
+      "updated": "2026-12-07",
       "evidence": [
         {
           "event_id": "manus-run-your-business-workshop",
@@ -947,6 +958,18 @@
           "title": "Turn LinkedIn Posts Into Pipeline（Hat Tip x Manus）",
           "url": "https://www.youtube.com/watch?v=Zv1lfRKGcVk",
           "fact": "Manus 请外部内容代理创始人讲 LinkedIn 获客的那场，会后约 12 天把 57 分钟完整录像发到了官方 YouTube。"
+        },
+        {
+          "event_id": "gamma-live-gamma-5-december",
+          "title": "Gamma Live: Gamma 5 livestreams (December)",
+          "url": "https://gamma.registration.goldcast.io/events/76b137bb-4870-48eb-80bb-1af70d1bb7e6",
+          "fact": "12/4 的入门场直播后半天内就给报名者发了完整录像和精选，其中不少资料链到帮助中心和提示词指南。"
+        },
+        {
+          "event_id": "meet-manus-2-dubai-online",
+          "title": "Meet Manus 2.0 | Dubai | Online",
+          "url": "https://luma.com/16y1q9k0",
+          "fact": "每位报名者送 8,000 credits，页面没提回放。"
         }
       ],
       "next": "看 Manus 之后的工作坊是否一直不发录像，以及别家有没有学这种只送额度、不给录像的做法。",
@@ -958,6 +981,10 @@
         {
           "date": "2026-12-02",
           "change": "补依据：Manus 自己也两种都做，自家的上手工作坊不发录像，请外部创作者讲方法的那场发了完整录像。"
+        },
+        {
+          "date": "2026-12-07",
+          "change": "补依据：Gamma 会后很快发录像，Manus 迪拜线上场送额度、没提回放，两种做法继续并存。判断不变。"
         }
       ]
     },
@@ -970,7 +997,7 @@
       "confidence": "中",
       "status": "watching",
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "evidence": [
         {
           "event_id": "gamma-live-gamma-5-december",
@@ -995,13 +1022,67 @@
           "title": "Perplexity Workshops",
           "url": "https://www.perplexity.ai/hub/workshops",
           "fact": "点播课按法务、买方投研、咨询、营销团队、商务拓展分"
+        },
+        {
+          "event_id": null,
+          "title": "Claude Community Singapore | Skills Clinic for Sales, GTM & Marketing",
+          "url": "https://luma.com/claude-tjmy",
+          "fact": "12/8 的线下场，按销售、GTM 和营销岗位开。"
+        },
+        {
+          "event_id": null,
+          "title": "Austin | Claude for Revenue & GTM",
+          "url": "https://luma.com/claude-7yzp",
+          "fact": "12/8 的线下场，按营收和 GTM 岗位开。"
         }
       ],
-      "next": "看接下来一个月新开的产品直播里，按行业命名的比例是继续上升，还是又回到通用功能课。",
+      "next": "看接下来一个月新开的线上产品直播里，按行业或岗位命名的比例是继续上升，还是只出现在线下社区场。",
       "history": [
         {
           "date": "2026-11-30",
           "change": "新增。11/30 周一复盘，从产品官方活动页里归纳。"
+        },
+        {
+          "date": "2026-12-07",
+          "change": "补依据：Claude 社区这周的场次里出现按岗位命名的两场（线下）。仍是观察，因为这张卡讲的是线上直播。"
+        }
+      ]
+    },
+    {
+      "id": "contests-as-teaching",
+      "theme_id": "ai-app-education",
+      "title": "AI 产品用有奖比赛让用户自己练出作品",
+      "summary": "Higgsfield 每周一题，Bolt、Lovable 也办过有奖赛，教学交给用户自己做。",
+      "body": "我这周翻了几个产品的官方入口，发现比起直播课，有几家更常放的是比赛。Higgsfield 每周一个命题，奖金池从 6 万额度涨到 10 万，参赛作品最近一期到了 814 件。Bolt 和 Lovable 也办过奖金比赛。我猜这是在用额度换用户作品，顺便当教学。",
+      "confidence": "低",
+      "status": "watching",
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "evidence": [
+        {
+          "event_id": null,
+          "title": "Higgsfield Contests",
+          "url": "https://higgsfield.ai/contests",
+          "fact": "每周一个命题（WCC#1 到 #7），奖金池从 6 万额度涨到 10 万；#6 有 814 件参赛作品，#7 开放到 12/9。"
+        },
+        {
+          "event_id": null,
+          "title": "Bolt Builders Week",
+          "url": "https://bolt.new/builders-week",
+          "fact": "10 月办了一周的免费建造周末、直播课和比赛，三个获奖作品共拿 17,500 美元奖金。"
+        },
+        {
+          "event_id": null,
+          "title": "Lovable Updates & events 视频页",
+          "url": "https://lovable.dev/videos/updates",
+          "fact": "有「$10K Prize Hackathon」的开幕直播，和产品教程放在同一个频道。"
+        }
+      ],
+      "next": "看这些比赛的获奖作品，后面有没有被产品自己拿来当教学案例；如果参赛人数掉下去，这张卡就降级。",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "首版。周一复盘时从 Higgsfield、Bolt、Lovable 的官方入口提炼，先标为观察中、低置信。"
         }
       ]
     }

@@ -30,6 +30,7 @@ const SEED_TITLES = [
   "AI for Growth Lab: Turn Website Visitors into Leads with AI",
   "AI for Growth Lab: Write Articles That ChatGPT and Google AI Will Quote",
   "Automatic Lunch Webinar - Ep 0 - Let's Lunch with Nod (OSS Personal n8n AI Agent Assistant)",
+  "Be the Answer: Winning B2B AI Search with LinkedIn and Webinars",
   "Before You Build: Portability and Exit in AI Workflows",
   "Build Your Personal Brand With AI in One Hour",
   "Build your AI Content Machine + Q&A",
@@ -160,10 +161,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 72 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 73 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 72);
+  assert.equal(data.events.length, 73);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),
