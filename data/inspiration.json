@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-03T10:15:00+08:00",
+  "last_updated": "2026-12-07T10:30:00+08:00",
   "baseline_date": "2026-11-28",
   "update_cadence": "每周一、周四",
   "disclaimer": "公开页面观察，均为初步判断。依据本轮打开或检索到的公开页面整理，未注册、未登录、未付费。查不到的字段留空，不代表功能不存在。结论只覆盖当前样本，不外推未收录的产品。",
@@ -118,21 +118,16 @@
       "content_source": "用户 UGC 为主；Higgsfield Selected 与 Originals 为官方精选与出品；Creator Partnership Program 成员（官方页面写明提供每月续订的完整套餐、积分支持、增长建议与直连渠道）提供稳定供给；顶部徽章标记 Creative Partners、官方账号和大赛前列创作者。",
       "organization": "Discovery 首页：Higgsfield Selected 项目、Featured Creators（带评分与一句话身份）、Grants 横幅、当前比赛，以及 Open Projects 与 Shots 精选。Open Projects 分栏：Popular / Talent Contest / Global Film Festival / Higgsfield Originals。Projects 页支持搜索、排序，并可筛选比赛项目、非比赛项目与收藏；Shots 页可按图 / 视频、模型和收藏筛选。Creators 页每张卡显示评分、头衔和作品，可搜索、排序，并筛选已关注的创作者。Contests 页按进行中、即将开始和已结束（含获奖作品）分组。",
       "interaction": "点赞（心形）；评论、分享项目；关注创作者（Feed 中有 Following 视图，Likes 保存点赞内容）；Shot 与开放 prompt 的项目可 recreate；Global Film Festival 等部分比赛作品用点赞 / 点踩评分；Rooms 内关注、投稿与聊天（建房需付费套餐，每人最多 3 个，建房后可加管理员）；比赛可组队（Talent Contest 最多 4 人）；Discord 有 community-events、prompt-discussion、collaborations、community-streams 等频道，并有 Community Stage 直播。",
-      "rewards": "社区评分（公开显示在头像下方）：完善资料 +3、连接 Discord +5、完成 Academy 入门课 +15、首发 Open Project +4、首次 remix 他人项目 +2、项目被验证 +30、已验证项目被他人复刻 +1/次（有月度上限）、获批博客且至少 20 赞 +20、作品被官方宣传使用 +50、Weekly Challenge 获奖 +10 至 +65。积分奖励：评分达 100 / 500 / 1,000 分分别送 5,000 / 75,000 / 200,000 积分；获批博客最多 5,000 积分；被官方宣传最多 200,000 积分；积分需在 Rating 页手动 Claim，未领取不过期。浏览量、收到的点赞、粉丝不加分。Grants 最高 200,000 生成积分，无需申请，官方团队每周审阅已发布的 Open Project；评审口径写作 Idea / Taste / Craft，页面明确写「No lottery, no likes count」。Talent Contest 奖金池 100 万美元：第 1 名 20 万、第 2 名 15 万、第 3 名 10 万、2 个观众选择奖各 5 万、15 个提名奖各 3 万。Weekly Challenge（WCC）奖池：Contests 页显示 WCC#1、#2 为 60,000 积分，WCC#3 至 #7 为 100,000 积分。比赛页数据：WCC#1 第 1–3 名 30,000 / 20,000 / 10,000 积分，另有 5 个 Honorable Mention（0 积分）；WCC#6、#7 第 1–3 名 50,000 / 30,000 / 15,000 积分，Style Champion 5,000 积分，5 个 Honorable Mention（0 积分）。",
+      "rewards": "社区评分（公开显示在头像下方）：完善资料 +3、连接 Discord +5、完成 Academy 入门课 +15、首发 Open Project +4、首次 remix 他人项目 +2、项目被验证 +30、已验证项目被他人复刻 +1/次（有月度上限）、获批博客且至少 20 赞 +20、作品被官方宣传使用 +50、Weekly Challenge 获奖 +10 至 +65。积分奖励：评分达 100 / 500 / 1,000 分分别送 5,000 / 75,000 / 200,000 积分；获批博客最多 5,000 积分；被官方宣传最多 200,000 积分；积分需在 Rating 页手动 Claim，未领取不过期。浏览量、收到的点赞、粉丝不加分。Grants 最高 200,000 生成积分，无需申请，官方团队每周审阅已发布的 Open Project；评审口径写作 Idea / Taste / Craft，页面明确写「No lottery, no likes count」。Talent Contest 奖金池 100 万美元：第 1 名 20 万、第 2 名 15 万、第 3 名 10 万、2 个观众选择奖各 5 万、15 个提名奖各 3 万。Weekly Challenge（WCC）奖池：Contests 页显示 WCC#1、#2 为 60,000 积分，WCC#3 至 #7 为 100,000 积分。比赛页数据：WCC#1 第 1–3 名 30,000 / 20,000 / 10,000 积分，另有 5 个 Honorable Mention（0 积分）；WCC#6、#7 第 1–3 名 50,000 / 30,000 / 15,000 积分，Style Champion 5,000 积分，5 个 Honorable Mention（0 积分）。 RUN:TIME Hackathon（2026-12-06 官方 X 预告）：总奖金 50 万美元、55 个奖项，其中 5 位各得 5 万美元。",
       "conversion": "浏览不需要 Higgsfield 账号；点赞、关注、发布需要账号。作品从私有的 Assets 库发布（Publish → 四步：Details / Assets / Cover / Access）；项目页「View full project」可只读打开同一个工作室空间，看到 brief、元素与文件夹。发布前会经社区准则审核，审核期间项目保持私有并显示 In review。比赛项目必须在 Cinema Studio 的专属项目里制作，系统据此核验生成发生在比赛窗口内。积分回到同一个账号余额，可用于任何生成。Academy 入门课免费，页面写明「Nothing to buy」。",
-      "scale": "Community 首页 Featured Creators 展示 12 位，另标 +655 View all（2026-12-03 为 +654）；Academy 页显示 100,000+ 创作者在学；项目卡显示浏览或点赞类数字（如 LAST SIGNAL 项目旁 635，含义页面未标注，待确认）。Contests 页 Weekly challenges 列表的 Entries（2026-12-03 所见）：WCC#1 321、#2 193、#3 252、#4 276、#5 446、#6 824、#7 89（开放首日）。比赛页数据中另有提交计数（如 WCC#6 为 284），与列表数字不同，含义待确认。",
-      "update_cadence": "Weekly Challenge 为常设周期：每周一个新 brief，由 Higgsfield 团队评审，除前三名与 Honorable Mentions 外每轮选出一个 Style Champion。Grants 每周审阅。大型比赛另有时间线：Talent Contest 11-12 开放投稿、11-26 截止、11-26 至 12-02 评审、12-03 公布结果（官方规则写作 Potential winners announced，之后 14 天内核验、核验后 45 天内付奖）。WCC 每轮一周，WCC#7 为 12-03 至 12-10（Asia/Shanghai，01:00 起止）。",
-      "recent_updates": "2026-10-17 官方博客发布 Community，同日 Academy 上线。帮助中心文章首次发布于 2026-10-08，页面标注 2026-11-12 更新（美国日期，换算后约为 2026-11-13 凌晨）。2026-11-28 重新打开：Community 页顶部 tab 现为 Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；Grants 页写明无需申请；Talent Contest 页显示 Submissions closed，Judging in progress，12-03 公布结果。2026-11-30 起 Talent Contest 的 Submissions 页出现 Shortlist 视图（The Talent Shortlist），官方规则写明 11-30 至 12-02（UTC）为 Audience Choice 投票与评审期。2026-12-03 约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、The jury has cast its votes、Winners will be announced soon，并有 View shortlist 入口；获奖名单尚未公布。同页 Weekly challenges 列表（One theme, one week. Credits for the winners.）列出 WCC#1 到 WCC#7，WCC#7: Before They Meet 于 2026-12-03 01:00（Asia/Shanghai）开放，12-10 01:00 截止。",
+      "scale": "Community 首页 Featured Creators 展示 12 位，另标 +655 View all（2026-12-03 为 +654）；Academy 页显示 100,000+ 创作者在学；项目卡显示浏览或点赞类数字（如 LAST SIGNAL 项目旁 635，含义页面未标注，待确认）。Contests 页 Weekly challenges 列表的 Entries（2026-12-03 所见）：WCC#1 321、#2 193、#3 252、#4 276、#5 446、#6 824、#7 89（开放首日；2026-12-07 为 487）。比赛页数据中另有提交计数（如 WCC#6 为 284），与列表数字不同，含义待确认。 Talent Contest：官方 X 写超过 3,000 部投稿、20 部获奖（2026-12-05）。Featured Creators 2026-12-07 为 +644 View all。",
+      "update_cadence": "Weekly Challenge 为常设周期：每周一个新 brief，由 Higgsfield 团队评审，除前三名与 Honorable Mentions 外每轮选出一个 Style Champion。Grants 每周审阅。大型比赛另有时间线：Talent Contest 11-12 开放投稿、11-26 截止、11-26 至 12-02 评审、12-03 公布结果（官方规则写作 Potential winners announced，之后 14 天内核验、核验后 45 天内付奖）。WCC 每轮一周，WCC#7 为 12-03 至 12-10（Asia/Shanghai，01:00 起止）。 Talent Contest 结果实际在 12-04（美国日期）公布，页面时间线随之改为 Dec 4。另有 48 小时快赛形态（RUN:TIME Hackathon，2026-12-06 预告，开赛日期待确认）。",
+      "recent_updates": "2026-10-17 官方博客发布 Community，同日 Academy 上线。帮助中心文章首次发布于 2026-10-08，页面标注 2026-11-12 更新（美国日期，换算后约为 2026-11-13 凌晨）。2026-11-28 重新打开：Community 页顶部 tab 现为 Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；Grants 页写明无需申请；Talent Contest 页显示 Submissions closed，Judging in progress，12-03 公布结果。2026-11-30 起 Talent Contest 的 Submissions 页出现 Shortlist 视图（The Talent Shortlist），官方规则写明 11-30 至 12-02（UTC）为 Audience Choice 投票与评审期。2026-12-03 约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、The jury has cast its votes、Winners will be announced soon，并有 View shortlist 入口；获奖名单尚未公布。同页 Weekly challenges 列表（One theme, one week. Credits for the winners.）列出 WCC#1 到 WCC#7，WCC#7: Before They Meet 于 2026-12-03 01:00（Asia/Shanghai）开放，12-10 01:00 截止。 2026-12-05 04:03（Asia/Shanghai）官方 X 账号 @higgsfield_ai 宣布 Talent Contest 获奖：超过 3,000 部投稿、20 部获奖、奖金共 100 万美元。2026-12-07 打开比赛页：时间线改为 Winners Announced Dec 4，新增 Winners tab（$1,000,000 in prizes. Here is who won what.），每部获奖片配评委 Jama Jurabaev 的短评；第 1 名 ANTHROPY（kasheev，20 万美元）、第 2 名 Googly（machinamachina，15 万）、第 3 名 And first place and $200,000 goes to…（shestak，10 万，一部讽刺 AI 电影比赛的短片）。Contests 页 Talent Contest 卡片改为 Winners announced / Watch the winning films。2026-12-06 05:00（Asia/Shanghai）官方 X 预告 RUN:TIME Hackathon：48 小时内完成 45–90 秒短片，开赛时公布秘密命题，作品发到 X 后提交链接，共 55 个奖项、奖金 50 万美元（5 部各 5 万美元），页面写作 Coming soon to Higgsfield，站内尚未看到对应页面。",
       "examples": [
         {
           "title": "LET ME GROW（postmodern_hedgehog_200）",
           "url": "https://higgsfield.ai/@postmodern_hedgehog_200/projects/let-me-grow",
           "note": "Discovery 首页 Higgsfield Selected 区域第一项，两位创作者，手绘风短片"
-        },
-        {
-          "title": "Audition Tape（arewehuman_ai）",
-          "url": "https://higgsfield.ai/@arewehuman_ai/projects/audition-tape",
-          "note": "Discovery 首页精选项目"
         },
         {
           "title": "Buzkashi（babrou）",
@@ -145,6 +140,11 @@
           "note": "100 万美元奖金池的 3–7 分钟 AI 短片比赛页，含 General / Rules / Submissions 三个 tab"
         },
         {
+          "title": "ANTHROPY（kasheev）",
+          "url": "https://higgsfield.ai/@kasheev/projects/anthropy",
+          "note": "Talent Contest 第 1 名（20 万美元），获奖页附评委短评"
+        },
+        {
           "title": "WCC#7: Before They Meet",
           "url": "https://higgsfield.ai/contests/wcc-before-they-meet",
           "note": "本周 Weekly Challenge：120 秒动画短片，在两地两个角色之间切换直到同框；奖池 100,000 积分"
@@ -153,14 +153,14 @@
       "unconfirmed": [
         "Rooms 页内当前有哪些房间及其人数，本轮未读到（页面前端渲染）。",
         "项目卡上数字（如 635、44）的确切含义，页面未标注。",
-        "Talent Contest 获奖名单：官方规则写 2026-12-03 公布，本轮打开时页面仍写 Winners will be announced soon。",
         "Weekly challenges 列表的 Entries 数与比赛页数据中的提交计数不一致，含义待确认。",
-        "Shortlist 入围作品数量，页面前端渲染，本轮未读到。"
+        "Talent Contest 第 4–20 名及 Audience Choice 获奖作品：Winners tab 只在服务端页面里读到前三名，其余前端渲染；第三方帖子提到 World Concept、Wild Card 等类别名，官方页面未核实。",
+        "RUN:TIME Hackathon 的开赛日期、报名入口与评审规则：截至 2026-12-07 只有官方 X 预告，higgsfield.ai/hackathon 返回 404。"
       ],
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-07",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -215,6 +215,18 @@
         {
           "label": "WCC#7: Before They Meet",
           "url": "https://higgsfield.ai/contests/wcc-before-they-meet"
+        },
+        {
+          "label": "Talent Contest Winners tab",
+          "url": "https://higgsfield.ai/contests/talent-contest?tab=winners"
+        },
+        {
+          "label": "官方 X：Talent Contest 获奖公告（2026-12-05）",
+          "url": "https://x.com/higgsfield_ai/status/2128943398979858519"
+        },
+        {
+          "label": "官方 X：RUN:TIME Hackathon 预告（2026-12-06）",
+          "url": "https://x.com/higgsfield_ai/status/2129319978109374855"
         }
       ],
       "notes": "本轮用 X 公开读取查过 @higgsfield 在 10 月中旬与 Community、Grants 相关的帖子，没有找到一条专门宣布 Community 上线的帖子；公开读取可能漏帖。",
@@ -2492,6 +2504,18 @@
       "product_id": "higgsfield",
       "summary": "约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、Winners will be announced soon，获奖名单尚未公布（官方规则写 12-03 公布）。",
       "source_url": "https://higgsfield.ai/community/contests"
+    },
+    {
+      "date": "2026-12-05",
+      "product_id": "higgsfield",
+      "summary": "04:03（Asia/Shanghai）官方 X 宣布 Talent Contest 获奖：超过 3,000 部投稿、20 部获奖、奖金共 100 万美元；比赛页新增 Winners tab，每部获奖片附评委短评，第 1 名为 ANTHROPY（kasheev）。",
+      "source_url": "https://x.com/higgsfield_ai/status/2128943398979858519"
+    },
+    {
+      "date": "2026-12-06",
+      "product_id": "higgsfield",
+      "summary": "05:00（Asia/Shanghai）官方 X 预告 RUN:TIME Hackathon：48 小时内按开赛时公布的秘密命题做 45–90 秒短片，发到 X 后提交链接；55 个奖项、总奖金 50 万美元（5 部各 5 万）。站内页面尚未上线。",
+      "source_url": "https://x.com/higgsfield_ai/status/2129319978109374855"
     }
   ],
   "patterns": [
@@ -3097,7 +3121,7 @@
       "observations": [
         {
           "product_id": "higgsfield",
-          "note": "Weekly Challenge 每周一个新 brief，团队评审，2026-12-03 已到第 7 轮，奖池从前两轮的 60,000 积分提到 100,000 积分；Grants 每周审阅。"
+          "note": "Weekly Challenge 每周一个新 brief，团队评审，2026-12-03 已到第 7 轮，奖池从前两轮的 60,000 积分提到 100,000 积分；Grants 每周审阅。 2026-12-06 另预告 48 小时的 RUN:TIME Hackathon（作品发到 X 后提交链接）。"
         },
         {
           "product_id": "suno",
@@ -3226,6 +3250,25 @@
         {
           "product_id": "chatgpt",
           "note": "受管理工作区里受限插件显示 Disabled by admin。"
+        }
+      ]
+    },
+    {
+      "id": "results-as-showcase",
+      "title": "把比赛结果做成可看的作品页",
+      "summary": "初步观察：比赛结束后，结果页本身成了一个作品展示入口：Higgsfield Talent Contest 在比赛页加 Winners tab，按名次排列获奖片，每部配评委短评和观看入口，Contests 卡片改成 Watch the winning films；Runway Gen:48 页也以获奖片合集呈现往届结果。评语告诉后来者「什么样的作品会赢」，比单纯的名单更能当教程用。",
+      "product_ids": [
+        "higgsfield",
+        "runway"
+      ],
+      "observations": [
+        {
+          "product_id": "higgsfield",
+          "note": "2026-12-07 所见 Winners tab：第 1–3 名各配评委 Jama Jurabaev 的一段短评，并链接到作品项目页。"
+        },
+        {
+          "product_id": "runway",
+          "note": "Gen:48 页展示获奖片合集。"
         }
       ]
     }
