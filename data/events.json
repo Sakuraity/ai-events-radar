@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-07T12:00:00+08:00",
+  "last_updated": "2026-12-09T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -967,7 +967,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -977,7 +977,7 @@
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-11-26T11:45:00+08:00",
+      "last_updated": "2026-12-09T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -3324,6 +3324,11 @@
           "type": "host",
           "label": "Gamma Live 活动页",
           "url": "https://lab.gamma.app/events"
+        },
+        {
+          "type": "replay",
+          "label": "公开点播（48 分钟，含章节）",
+          "url": "https://gamma.ondemand.goldcast.io/on-demand/e75874e2-d4a3-4af8-a324-9db5e030022c"
         }
       ],
       "price": {
@@ -3333,9 +3338,9 @@
         "note": null
       },
       "replay": {
-        "channel": "报名者会后收到录像",
-        "status": "upcoming",
-        "url": null
+        "channel": "Gamma 公开点播页",
+        "status": "replay_available",
+        "url": "https://gamma.ondemand.goldcast.io/on-demand/e75874e2-d4a3-4af8-a324-9db5e030022c"
       },
       "tags": [
         "brand",
@@ -3344,7 +3349,7 @@
       ],
       "notes": "精选。页面写明来不了也可以报名，会后发录像。",
       "missing": [],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-09T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "内容策略",
@@ -5052,6 +5057,439 @@
       "last_updated": "2026-12-07T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
+        "社媒运营"
+      ]
+    },
+    {
+      "id": "learn-with-manus-ai-powered-presentations",
+      "title": "Learn With Manus: Master AI-Powered Presentations",
+      "summary": "Manus 官方社区的「Learn With Manus」系列线上课。这一期讲 Manus Slides：用演示加实际案例，把想法、调研和数据做成专业演示稿，覆盖营销提案、业务策略和季度汇报等场景。议程包括怎样做出结构和设计都到位的演示稿、营销与日常工作里的真实用法，以及保持品牌一致的做法，最后有现场问答。对 Manus 新手和老用户都开放。",
+      "host": "Manus Community",
+      "speakers": [
+        {
+          "name": "Michelle Tan",
+          "title": "Head of Business, Manus"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-11T09:00:00+08:00",
+          "end": "2026-12-11T10:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-11",
+          "label": null,
+          "url": "https://luma.com/manus-ja9c"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/manus-ja9c"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "页面写明 Manus 2.0 在 DesignArena 的 Slides 榜单排第一。页面没写是否有录像，也没写是否送 credits。美西 12/10 17:00，上海白天可直播。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "otterlyai-geo-experiments-december-2026",
+      "title": "GEO Experiments - December 2026 Edition",
+      "summary": "OtterlyAI 每月一期的 GEO 实验复盘。团队拿自己做的实验结果来讲，包括没有效果的那些，重点是什么真的能提高在 AI 回答里的被引用。内容是真实数据加现场问答，时长 60 分钟。适合做 SEO、内容和市场的人。",
+      "host": "OtterlyAI",
+      "speakers": [
+        {
+          "name": "Thomas Peham",
+          "title": "CEO and Co-Founder, OtterlyAI"
+        },
+        {
+          "name": "Thaylise Nakamoto",
+          "title": "GEO Strategist and Consultant, OtterlyAI"
+        },
+        {
+          "name": "Rick Tousseyn",
+          "title": "AI Researcher and GEO Content Strategist, OtterlyAI"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-15T23:00:00+08:00",
+          "end": "2026-12-16T00:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-15",
+          "label": null,
+          "url": "https://luma.com/6d5ijv79"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/6d5ijv79"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到录像",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "content",
+        "visibility"
+      ],
+      "notes": "页面写明来不了也可以报名，会发录像。美西 12/15 07:00。主办方是 AI 搜索监测工具公司，内容用自家实验数据。上海晚上可直播。",
+      "missing": [],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度"
+      ]
+    },
+    {
+      "id": "digitalmarketersnyc-chatgpt-ads-prompt-data",
+      "title": "Get Ahead with ChatGPT Ads Using Prompt Data",
+      "summary": "Digital Marketers NYC 办的免费 webinar，请 Evertune 的两位讲者来讲。内容是做 ChatGPT 广告时不要照搬 Google 广告的结构，而是用提示词数据（用户在问什么、ChatGPT 推荐了哪些品牌、哪些主题上自己品牌缺席）来搭账户，再看早期数据和案例。45 分钟，约 25–30 分钟讲，后面是现场问答。",
+      "host": "Digital Marketers NYC",
+      "speakers": [
+        {
+          "name": "Ed Chater",
+          "title": null
+        },
+        {
+          "name": "Mark Sherman",
+          "title": null
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-10T03:30:00+08:00",
+          "end": "2026-12-10T04:30:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-10",
+          "label": null,
+          "url": "https://luma.com/ycd6wsiq"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/ycd6wsiq"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "visibility"
+      ],
+      "notes": "美东 12/9 14:30。讲者来自 Evertune（追踪品牌在 AI 回答里出现情况的工具公司），内容带自家数据。页面没写是否有录像，睡眠时段。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "mighty-humans-building-brands-age-of-ai-sameness",
+      "title": "Building brands in the age of AI sameness",
+      "summary": "Mighty Humans 的「Advent Calendar」第 16 扇门。大家都用同样的 AI 工具，品牌就容易看起来都一样；讲者 Thiago Bersou 讲品牌和品牌背后的人怎样在这种情况下保持辨识度。内容包括为什么 AI 工具会把品牌推向雷同、保持品牌独特的办法，以及怎样用到自己的品牌或生意上。60 分钟，Google Meet。",
+      "host": "Mighty Humans",
+      "speakers": [
+        {
+          "name": "Thiago Bersou",
+          "title": "Mighty Human, founder of Panama Red"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-17T01:00:00+08:00",
+          "end": "2026-12-17T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://www.eventbrite.com/e/building-brands-in-the-age-of-ai-sameness-tickets-2005938887210"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Eventbrite 活动页",
+          "url": "https://www.eventbrite.com/e/building-brands-in-the-age-of-ai-sameness-tickets-2005938887210"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "主办方录像（页面写会录制）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand"
+      ],
+      "notes": "主办方是非营利社群。UTC 12/16 17:00。页面写会录制，方便错过的人补看。睡眠时段。",
+      "missing": [],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "hubspot-aeo-office-hours-lessons-2026",
+      "title": "What We Know About AEO Now: Lessons From 2026",
+      "summary": "HubSpot AEO Office Hours 的年终一期。回顾 2026 年做 AEO 学到的东西：不同 AI 引擎怎样发现和推荐品牌、AI 共识和品牌可信度的作用、HubSpot 里 AEO 可见度趋势和引用数据能说明什么、哪些做法值得优先、哪些可能是干扰，以及 2027 年该关注什么。带问答，鼓励参会者分享自己的经验。",
+      "host": "HubSpot Academy & Community Programs",
+      "speakers": null,
+      "format": "Office Hours",
+      "platform": "HubSpot 社区活动平台",
+      "schedule": [
+        {
+          "start": "2026-12-17T03:00:00+08:00",
+          "end": "2026-12-17T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://events.hubspot.com/events/313066"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://events.hubspot.com/events/313066"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "visibility"
+      ],
+      "notes": "美东 12/16 14:00。页面没写主讲人，也没写是否有录像。睡眠时段。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "mito-make-a-month-of-content-in-60-minutes",
+      "title": "Make a Month of Content in 60 Minutes: AI Images, Video & Ads, Live",
+      "summary": "MITO 官方的线上演示课。拿一张图片（产品、人脸、logo 或视频帧），在 60 分钟里现场做出产品图、UGC 风格视频和一条完整的 15 秒广告，再讲怎样把 MITO 接到 Claude 或 Codex 批量出变体，最后有现场测验和问答。没有幻灯片，不需要 AI 基础。适合做广告素材和内容的营销人。",
+      "host": "MITO AI",
+      "speakers": [
+        {
+          "name": "Josh Villarin",
+          "title": "Growth & Content Lead, MITO"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-18T03:00:00+08:00",
+          "end": "2026-12-18T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://luma.com/khi0jsiz"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/khi0jsiz"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": "报名者会后收到回放和提示词",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "content",
+        "workshop"
+      ],
+      "notes": "美西 12/17 11:00。页面写现场参加送免费 credits，来不了可以报名后收回放。主办方是产品公司，现场用 MITO 演示。睡眠时段。",
+      "missing": [],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "视觉与视频制作",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "rysing-build-a-personal-brand-so-ai-cannot-replace-you",
+      "title": "Build a personal brand so AI cannot replace you",
+      "summary": "面向创始人和服务提供者的免费 90 分钟 Zoom 大师课，讲定位、可见度和内容。核心是找出 AI 复制不了的那一点并让它被看见，怎样定位让客户因为你而不是价格来选你，以及 2027 年怎样用 LinkedIn。讲者是维也纳品牌与可见度工作室 rysing 的创始人。",
+      "host": "Anzhelika Tauber",
+      "speakers": [
+        {
+          "name": "Anzhelika Tauber",
+          "title": "Founder, rysing"
+        }
+      ],
+      "format": "Masterclass",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-17T02:00:00+08:00",
+          "end": "2026-12-17T03:30:00+08:00",
+          "duration_minutes": 90,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://www.eventbrite.at/e/build-a-personal-brand-so-ai-cannot-replace-you-tickets-2005718603335"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Eventbrite 活动页",
+          "url": "https://www.eventbrite.at/e/build-a-personal-brand-so-ai-cannot-replace-you-tickets-2005718603335"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "无回放（页面写明不录制）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand"
+      ],
+      "notes": "维也纳时间 12/16 19:00。页面写明没有录像。讲者经营品牌工作室，可能带服务介绍。睡眠时段。",
+      "missing": [],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "female-founders-breakfast-personal-branding-claude-linkedin",
+      "title": "Personal Branding & Claude for Linkedin",
+      "summary": "Female Founders Breakfast 欧洲社群的线上 webinar。讲怎样有策略地用 LinkedIn 做个人品牌：表达自己的独特价值、做有共鸣的内容、扩大可见度，把线上存在变成真实的人脉和机会，不靠追点赞也不用每天花很多时间。60 分钟，Zoom，收 5 欧元承诺费。",
+      "host": "Female Founders Breakfast — Europe",
+      "speakers": null,
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-17T01:30:00+08:00",
+          "end": "2026-12-17T02:30:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://luma.com/7mitr4ev"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/7mitr4ev"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 5,
+        "currency": "EUR",
+        "note": "承诺费，录像仅限会员"
+      },
+      "replay": {
+        "channel": "仅限 Skool 社群的 Business Pass 和高级会员",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "德国时间 12/16 18:30。页面写这 5 欧元是承诺费不是定价。录像只给会员，普通参会者拿不到。页面没写主讲人。睡眠时段。",
+      "missing": [
+        "speakers"
+      ],
+      "last_updated": "2026-12-09T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
         "社媒运营"
       ]
     }

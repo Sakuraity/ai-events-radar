@@ -33,12 +33,14 @@ const SEED_TITLES = [
   "Be the Answer: Winning B2B AI Search with LinkedIn and Webinars",
   "Before You Build: Portability and Exit in AI Workflows",
   "Build Your Personal Brand With AI in One Hour",
+  "Build a personal brand so AI cannot replace you",
   "Build your AI Content Machine + Q&A",
   "Building Your Marketing AI Operating System",
   "Building an AI Workflow - Live Session",
   "Building an AI-Assisted GTM Strategy for Smarter, Faster Acquisition",
   "Building an Agentic GTM Engine Workshop - Round 2",
   "Building an Agentic GTM Engine Workshop - Round 3",
+  "Building brands in the age of AI sameness",
   "Codify your brand: how to market with AI in 2027",
   "Community Live Session: Your Agent, Working While You Sleep – Make × Supabase",
   "Create Your AI Growth Brief: Get People to Find and Use What You Built",
@@ -55,8 +57,10 @@ const SEED_TITLES = [
   "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
   "From clarity to confidence: the principles of good GEO",
   "From connector to system: getting the most out of Gamma inside ChatGPT",
+  "GEO Experiments - December 2026 Edition",
   "GEO for B2B SaaS: What's working now",
   "Gamma Live: Gamma 5 livestreams (December)",
+  "Get Ahead with ChatGPT Ads Using Prompt Data",
   "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
   "Gumloop Learning Cohort (December 2026)",
   "HeyGen Bootcamp 2026: Be your best self, every time",
@@ -67,6 +71,8 @@ const SEED_TITLES = [
   "How to Get Better AI Results by Teaching HubSpot About Your Business",
   "How to Get Your Business Recommended by AI — December 2026",
   "How to make your company a source in AI answers",
+  "Learn With Manus: Master AI-Powered Presentations",
+  "Make a Month of Content in 60 Minutes: AI Images, Video & Ads, Live",
   "Meet Manus 2.0 | Dubai | Online",
   "Meet Manus 2.0 | FRANÇAIS | Session en Ligne",
   "Midjourney Office Hours（David Holz）",
@@ -75,6 +81,7 @@ const SEED_TITLES = [
   "OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線",
   "PR's Seat at the GEO Table: How PR Can Take Ownership of AI Visibility",
   "Perplexity Enterprise Monthly Onboarding",
+  "Personal Branding & Claude for Linkedin",
   "Practical AI at Work: Stay on brand with AI Images",
   "Run Your Business with Manus",
   "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
@@ -89,6 +96,7 @@ const SEED_TITLES = [
   "Wellows Webinar, Session 4: Make AI Quote You",
   "Wellows Webinar, Session 5: Your 30-Day AI Visibility Plan, Built Live",
   "What 100+ Brands Taught Us About AI Search",
+  "What We Know About AEO Now: Lessons From 2026",
   "Why Geo, Why Now?",
   "Workshop n8n Porto Alegre: prospecção com Google Maps na prática",
   "You Don't Need 50,000 Subscribers",
@@ -161,10 +169,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 73 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 81 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 73);
+  assert.equal(data.events.length, 81);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),
