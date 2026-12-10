@@ -136,6 +136,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "geo-for-b2b-saas-whats-working-now",
     "openai-forum-fde-japan-ai-deployment",
     "make-community-live-agent-working-while-you-sleep",
+    "genspark-agentlar-ile-viral-video-yapalim",
     "gohvio-fireside-ai-helps-everyone-argue-faster",
     "n8n-porto-alegre-google-maps-prospecting",
     "learn-with-manus-ai-powered-presentations",
@@ -143,10 +144,12 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "gumloop-learning-cohort-2026-12",
     "stand-out-on-linkedin-personal-branding-ai",
     "otterlyai-geo-experiments-december-2026",
+    "personize-more-pipeline-less-budget-b2b-ai",
     "heygen-trust-at-scale-panel",
     "build-with-ai-club-voice-note-into-six-posts",
     "fresh-egg-principles-of-good-geo",
     "uk-business-academy-distinctiveness-in-ai-search",
+    "waca-genspark-now-vol16",
     "mighty-humans-building-brands-age-of-ai-sameness",
     "coalition-agentic-commerce-playbook",
     "female-founders-breakfast-personal-branding-claude-linkedin",
@@ -199,11 +202,11 @@ test("topic counts use the fixed vocabulary", () => {
     "社媒运营": 9,
     "个人品牌": 7,
     "品牌叙事": 19,
-    "增长与 GTM": 17,
+    "增长与 GTM": 18,
     "AI 搜索可见度": 20,
-    "AI 工作流与智能体": 32,
-    "销售获客": 8,
-    "视觉与视频制作": 11
+    "AI 工作流与智能体": 34,
+    "销售获客": 9,
+    "视觉与视频制作": 12
   });
 });
 
@@ -224,7 +227,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 81);
+  assert.equal(ids(base).length, 84);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -306,6 +309,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "tenacious-marketing-recommended-by-ai-2026-12",
     "uk-business-academy-distinctiveness-in-ai-search",
     "unitedads-geo-source-in-ai-answers",
+    "waca-genspark-now-vol16",
     "why-geo-why-now",
   ]);
 });

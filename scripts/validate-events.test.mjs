@@ -29,6 +29,7 @@ const SEED_TITLES = [
   "AI for Growth Lab: Turn One Voice Note into Six Posts with AI",
   "AI for Growth Lab: Turn Website Visitors into Leads with AI",
   "AI for Growth Lab: Write Articles That ChatGPT and Google AI Will Quote",
+  "Agentlar ile Viral Video Yapalım",
   "Automatic Lunch Webinar - Ep 0 - Let's Lunch with Nod (OSS Personal n8n AI Agent Assistant)",
   "Be the Answer: Winning B2B AI Search with LinkedIn and Webinars",
   "Before You Build: Portability and Exit in AI Workflows",
@@ -76,6 +77,7 @@ const SEED_TITLES = [
   "Meet Manus 2.0 | Dubai | Online",
   "Meet Manus 2.0 | FRANÇAIS | Session en Ligne",
   "Midjourney Office Hours（David Holz）",
+  "More Pipeline, Less Budget: 5 Practical AI Tactics for B2B Growth",
   "Notion Labs UAE: Build, Ask & Learn (online)",
   "Office hours #3 - Selling to manufacturing & logistics",
   "OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線",
@@ -103,6 +105,7 @@ const SEED_TITLES = [
   "Your Story Is Your Brand: The Story Behind the Ask",
   "n8n Community Meetup Kanpur (online): Phase 1 & 2",
   "n8n Mumbai Community Agents Edition: Agent Builder & Nod",
+  "【WACA主催】Genspark NOW vol.16",
 ];
 
 function sample() {
@@ -169,10 +172,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 81 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 84 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 81);
+  assert.equal(data.events.length, 84);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),

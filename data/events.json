@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-09T12:00:00+08:00",
+  "last_updated": "2026-12-10T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -1042,7 +1042,7 @@
         "gtm",
         "visibility"
       ],
-      "notes": "Wellows 官网的本场页面已放出完整录像，免费观看，填邮箱为可选。",
+      "notes": "Wellows 官网的本场页面已放出完整录像，免费观看，填写联系方式为可选。",
       "missing": [],
       "last_updated": "2026-11-16T11:45:00+08:00",
       "topics": [
@@ -1648,7 +1648,7 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -1657,7 +1657,7 @@
       ],
       "notes": "新西兰时间 12/10 14:00–14:45（美东 12/9 20:00）。Zoom 链接会前 48 小时发给报名者。",
       "missing": [],
-      "last_updated": "2026-11-17T11:45:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -1705,7 +1705,7 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -1714,7 +1714,7 @@
       ],
       "notes": "美东 12/9 13:00–14:00。属于 2027 Queens Tech + Innovation Challenge 线上工作坊系列。",
       "missing": [],
-      "last_updated": "2026-11-18T11:45:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "内容策略"
       ]
@@ -2370,7 +2370,7 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2381,7 +2381,7 @@
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-11-24T11:30:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "增长与 GTM"
@@ -2670,7 +2670,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2682,7 +2682,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-11-25T12:00:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "内容策略"
@@ -2819,7 +2819,7 @@
       },
       "replay": {
         "channel": "仅向报名者提供（页面写明报名即含录像）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2828,7 +2828,7 @@
       ],
       "notes": "美东时间 12/9 12:00–3:00 PM，共三节，每节约 55 分钟。页面写明免费、报名可获得全部录像。直播平台为 BigMarker。",
       "missing": [],
-      "last_updated": "2026-11-27T12:15:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "内容策略",
@@ -3975,7 +3975,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3985,7 +3985,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4277,7 +4277,7 @@
         "gtm",
         "workshop"
       ],
-      "notes": "原定美东 12/3 1:00 PM（上海 12/4 02:00）。主办方在开场前一天通知因突发情况取消，称 2027 年 1 月改期，新时间公布后再更新。页面写明会把完整录像、演示稿和会上用到的智能体模板发到报名邮箱。",
+      "notes": "原定美东 12/3 1:00 PM（上海 12/4 02:00）。主办方在开场前一天通知因突发情况取消，称 2027 年 1 月改期，新时间公布后再更新。页面写明会把完整录像、演示稿和会上用到的智能体模板发给报名者。",
       "missing": [
         "schedule.start",
         "schedule.end",
@@ -4354,7 +4354,7 @@
       "tags": [
         "workshop"
       ],
-      "notes": "美东 12/14–12/18 这一周。页面未写票价，报名表只要姓名和邮箱；FAQ 写明直播会录像并在每节后分享，前提是有 Gumloop 账号。周三、周五两节的具体钟点页面未写。",
+      "notes": "美东 12/14–12/18 这一周。页面未写票价，报名表只要基本联系信息；FAQ 写明直播会录像并在每节后分享，前提是有 Gumloop 账号。周三、周五两节的具体钟点页面未写。",
       "missing": [
         "platform",
         "schedule.end"
@@ -4554,7 +4554,7 @@
       },
       "replay": {
         "channel": "OpenAI Forum（往期直播多有回放页）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4562,7 +4562,7 @@
       ],
       "notes": "上海白天时段（日本 12:15–13:00）。日语场，偏企业 AI 落地经验和 FDE 职业分享。",
       "missing": [],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4605,7 +4605,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4616,7 +4616,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4728,7 +4728,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4741,7 +4741,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-02T12:00:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "内容策略",
         "社媒运营",
@@ -4851,7 +4851,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4863,7 +4863,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-03T12:00:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "AI 工作流与智能体"
@@ -4917,7 +4917,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4928,7 +4928,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -5217,7 +5217,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5229,7 +5229,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-10T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "增长与 GTM"
@@ -5491,6 +5491,185 @@
       "topics": [
         "个人品牌",
         "社媒运营"
+      ]
+    },
+    {
+      "id": "genspark-agentlar-ile-viral-video-yapalim",
+      "title": "Agentlar ile Viral Video Yapalım",
+      "summary": "Genspark 官方社区日历上的土耳其语线上工作坊。现场用 Genspark 的智能体把一个视频点子做成能分享的短视频，从写短脚本、定视觉方向到剪辑完整走一遍。适合做内容但卡在视频环节的人，以及营销和小商家。不需要基础，建议会前先准备好 Genspark 账号跟着做。",
+      "host": "Genspark.ai",
+      "speakers": [
+        {
+          "name": "Tolga Vuranel",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-11T01:00:00+08:00",
+          "end": "2026-12-11T02:30:00+08:00",
+          "duration_minutes": 90,
+          "date": "2026-12-11",
+          "label": "伊斯坦布尔 12/10 20:00",
+          "url": "https://luma.com/genspark-xlrp"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/genspark-xlrp"
+        },
+        {
+          "type": "host",
+          "label": "Genspark Luma 日历",
+          "url": "https://luma.com/genspark"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "报名需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "content",
+        "workshop"
+      ],
+      "notes": "土耳其语。审批通过后发 Zoom 链接。页面没提回放，也没写送 credits。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-10T12:00:00+08:00",
+      "topics": [
+        "视觉与视频制作",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "personize-more-pipeline-less-budget-b2b-ai",
+      "title": "More Pipeline, Less Budget: 5 Practical AI Tactics for B2B Growth",
+      "summary": "Personize 的 CMO Matthew Langie 讲 5 个用 AI 做 B2B 营销的打法，配真实工作流、提示词和现场演示：挑出最值得投入的目标账户、小预算做 ABM、按单个买家做个性化活动、从已有线索里挖更多价值、规模化执行同时算清成本和效果。30 分钟讲解加 15 分钟问答。适合 CMO、ABM、需求生成和增长团队。",
+      "host": "Personize Events",
+      "speakers": [
+        {
+          "name": "Matthew Langie",
+          "title": "CMO, Personize"
+        }
+      ],
+      "format": "Masterclass",
+      "platform": "LinkedIn Live",
+      "schedule": [
+        {
+          "start": "2026-12-16T01:00:00+08:00",
+          "end": "2026-12-16T01:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-16",
+          "label": "美东 12/15 12:00 PM",
+          "url": "https://luma.com/6f985ch1"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/6f985ch1"
+        },
+        {
+          "type": "register",
+          "label": "LinkedIn Live 直播页",
+          "url": "https://www.linkedin.com/events/7534385612531961856/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm"
+      ],
+      "notes": "主办方是 B2B 营销工具公司，内容会带自家工具。页面没提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-10T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM",
+        "销售获客"
+      ]
+    },
+    {
+      "id": "waca-genspark-now-vol16",
+      "title": "【WACA主催】Genspark NOW vol.16",
+      "summary": "日本网站分析士协会（WACA）每月一次的 Genspark 线上讲座，由两位 Genspark 官方大使（Genspark Genius）主讲，介绍 Genspark 的用法和案例。页面没写本期具体议题。仅限 WACA 正会员报名。",
+      "host": "一般社団法人ウェブ解析士協会（WACA）",
+      "speakers": [
+        {
+          "name": "小室良祐",
+          "title": "Genspark Genius；合同会社SHORT STOP代表"
+        },
+        {
+          "name": "上津原研介",
+          "title": "Genspark Genius"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-16T19:00:00+08:00",
+          "end": "2026-12-16T20:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-16",
+          "label": "日本 20:00",
+          "url": "https://web-mining.doorkeeper.jp/events/200605"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://web-mining.doorkeeper.jp/events/200605"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "仅限 WACA 正会员"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc"
+      ],
+      "notes": "日语。结束时间为预定，可能前后变动。页面没提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-10T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
       ]
     }
   ]
