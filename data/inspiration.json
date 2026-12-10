@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-07T10:30:00+08:00",
+  "last_updated": "2026-12-10T11:30:00+08:00",
   "baseline_date": "2026-11-28",
   "update_cadence": "每周一、周四",
   "disclaimer": "公开页面观察，均为初步判断。依据本轮打开或检索到的公开页面整理，未注册、未登录、未付费。查不到的字段留空，不代表功能不存在。结论只覆盖当前样本，不外推未收录的产品。",
@@ -78,7 +78,8 @@
           "name": "Rooms",
           "kind": "community",
           "url": "https://higgsfield.ai/community/rooms",
-          "status": "active"
+          "status": "changed",
+          "status_note": "2026-12-10 所见：Community 二级 tab 已不再列出 Rooms（2026-12-07 仍在）；/community/rooms 仍返回 200，但显示的是 Discovery 首页内容。未确认是否已下线或改入口。"
         },
         {
           "name": "Blogs",
@@ -91,7 +92,7 @@
           "kind": "contests",
           "url": "https://higgsfield.ai/contests/talent-contest",
           "status": "active",
-          "status_note": "2026-11-30 起 Submissions 页有 Shortlist 视图；2026-12-03 Contests 页显示 Judging complete、Winners will be announced soon，获奖名单尚未公布。"
+          "status_note": "2026-12-04（美国日期）公布获奖，比赛页新增 Winners tab；2026-12-10 页面数据可见前三名、2 个 Audience Choice 与 5 个提名类别（每类 3 部）。"
         },
         {
           "name": "Creators",
@@ -109,31 +110,43 @@
           "name": "Weekly Challenges",
           "kind": "contests",
           "url": "https://higgsfield.ai/community/contests",
-          "status": "active"
+          "status": "changed",
+          "status_note": "2026-12-10 开放的 WCC#8 奖池为 300,000 积分（此前 #3–#7 为 100,000），Honorable Mention 由 0 积分改为每部 15,000 积分。"
+        },
+        {
+          "name": "Arena",
+          "kind": "leaderboard",
+          "url": "https://higgsfield.ai/arena",
+          "status": "active",
+          "status_note": "2026-12-10 所见为官网主导航新入口：盲测两两对比视频与图像模型，按人类偏好出排行榜。"
+        },
+        {
+          "name": "Prompt Battle",
+          "kind": "contests",
+          "url": "https://higgsfield.ai/contests/arena",
+          "status": "unreachable",
+          "status_note": "首页横幅与官方 X 均链接到此页；2026-12-10 未登录请求返回 404 页面（页面标题仍为 Prompt Battle），未确认是否已下线，可能需登录或前端渲染。"
+        },
+        {
+          "name": "RUN:TIME Hackathon",
+          "kind": "contests",
+          "url": "https://higgsfield.ai/contests/runtime-contest",
+          "status": "unreachable",
+          "status_note": "官方 X「Enter the RUN:TIME Hackathon here」链接到此页，首页横幅也指向此页；2026-12-10 未登录请求返回 404 页面，未确认是否已下线，可能需登录或前端渲染。"
         }
       ],
       "profile": "Higgsfield 把 Community 做成「生成之后的去处」：用户在工作室里生成的内容默认私有，只有主动发布才会进入公开空间。发布物分为 Open Project（成果加 brief、素材文件夹、所用模型，prompt 可选公开）、Shot（单条生成加 prompt、模型与设置）、Blog 和 Feed 动态。围绕它有一套公开的评分、积分里程碑、Grants 和比赛体系，Academy 入门课也计入评分，形成从学习到发布再到奖励的链路。官网页面浏览无需账号，点赞、关注、发布需要账号。",
-      "placement": "官网顶部主导航有「Community」「Academy」「Contests」三个并列入口（均在 Explore、Image、Video、Audio 等产品入口之后）。Community 页内有二级 tab：Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；帮助中心另说明还有 Feed 与 Following、Likes 子视图。Community 页底部依次是 Creator Partnership Program、Creator Hub 与 Discord 区块。",
+      "placement": "官网顶部主导航有「Community」「Academy」「Contests」三个并列入口（均在 Explore、Image、Video、Audio 等产品入口之后）。Community 页内有二级 tab：Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；帮助中心另说明还有 Feed 与 Following、Likes 子视图。Community 页底部依次是 Creator Partnership Program、Creator Hub 与 Discord 区块。 2026-12-10 所见：官网主导航改为 Home / Image / Video / Audio / MCP / Agentic / Studios / Community / Contests / Arena / Learn，Contests 与 Arena 成为与 Community 并列的一级入口；Academy 出现在页脚 Resources。Community 二级 tab 变为 Discovery / Projects / Shots / Creators / Contests / Blogs / Originals（Rooms 不再列出）。首页轮播位放了 Prompt Battle 与 RUN:TIME 两个 50 万美元比赛。",
       "content_types": "Open Project（成果、项目 brief、素材文件夹、所用模型，prompt 可选择公开或隐藏）；Shot（单张图或视频，打开后可见 prompt、模型与设置，可 recreate）；Blog（制作过程写作，含 prompt 块）；Post（Feed 短动态，可附作品）；Originals（Higgsfield Studio 出品影片）；Rooms（围绕单一话题聚合作品与聊天）。项目页展示：成果与描述、浏览数、生成次数、消耗积分（作者选择公开时）、创建日期、所用工具与模型占比（Stack）、项目 brief、文件夹与资产。",
       "content_source": "用户 UGC 为主；Higgsfield Selected 与 Originals 为官方精选与出品；Creator Partnership Program 成员（官方页面写明提供每月续订的完整套餐、积分支持、增长建议与直连渠道）提供稳定供给；顶部徽章标记 Creative Partners、官方账号和大赛前列创作者。",
       "organization": "Discovery 首页：Higgsfield Selected 项目、Featured Creators（带评分与一句话身份）、Grants 横幅、当前比赛，以及 Open Projects 与 Shots 精选。Open Projects 分栏：Popular / Talent Contest / Global Film Festival / Higgsfield Originals。Projects 页支持搜索、排序，并可筛选比赛项目、非比赛项目与收藏；Shots 页可按图 / 视频、模型和收藏筛选。Creators 页每张卡显示评分、头衔和作品，可搜索、排序，并筛选已关注的创作者。Contests 页按进行中、即将开始和已结束（含获奖作品）分组。",
-      "interaction": "点赞（心形）；评论、分享项目；关注创作者（Feed 中有 Following 视图，Likes 保存点赞内容）；Shot 与开放 prompt 的项目可 recreate；Global Film Festival 等部分比赛作品用点赞 / 点踩评分；Rooms 内关注、投稿与聊天（建房需付费套餐，每人最多 3 个，建房后可加管理员）；比赛可组队（Talent Contest 最多 4 人）；Discord 有 community-events、prompt-discussion、collaborations、community-streams 等频道，并有 Community Stage 直播。",
-      "rewards": "社区评分（公开显示在头像下方）：完善资料 +3、连接 Discord +5、完成 Academy 入门课 +15、首发 Open Project +4、首次 remix 他人项目 +2、项目被验证 +30、已验证项目被他人复刻 +1/次（有月度上限）、获批博客且至少 20 赞 +20、作品被官方宣传使用 +50、Weekly Challenge 获奖 +10 至 +65。积分奖励：评分达 100 / 500 / 1,000 分分别送 5,000 / 75,000 / 200,000 积分；获批博客最多 5,000 积分；被官方宣传最多 200,000 积分；积分需在 Rating 页手动 Claim，未领取不过期。浏览量、收到的点赞、粉丝不加分。Grants 最高 200,000 生成积分，无需申请，官方团队每周审阅已发布的 Open Project；评审口径写作 Idea / Taste / Craft，页面明确写「No lottery, no likes count」。Talent Contest 奖金池 100 万美元：第 1 名 20 万、第 2 名 15 万、第 3 名 10 万、2 个观众选择奖各 5 万、15 个提名奖各 3 万。Weekly Challenge（WCC）奖池：Contests 页显示 WCC#1、#2 为 60,000 积分，WCC#3 至 #7 为 100,000 积分。比赛页数据：WCC#1 第 1–3 名 30,000 / 20,000 / 10,000 积分，另有 5 个 Honorable Mention（0 积分）；WCC#6、#7 第 1–3 名 50,000 / 30,000 / 15,000 积分，Style Champion 5,000 积分，5 个 Honorable Mention（0 积分）。 RUN:TIME Hackathon（2026-12-06 官方 X 预告）：总奖金 50 万美元、55 个奖项，其中 5 位各得 5 万美元。",
+      "interaction": "点赞（心形）；评论、分享项目；关注创作者（Feed 中有 Following 视图，Likes 保存点赞内容）；Shot 与开放 prompt 的项目可 recreate；Global Film Festival 等部分比赛作品用点赞 / 点踩评分；Rooms 内关注、投稿与聊天（建房需付费套餐，每人最多 3 个，建房后可加管理员）；比赛可组队（Talent Contest 最多 4 人）；Discord 有 community-events、prompt-discussion、collaborations、community-streams 等频道，并有 Community Stage 直播。 2026-12-08 起 Arena 上的 Prompt Battle：用户提交视频 prompt，两个模型盲跑，社区投票决定排行（官方 X）。RUN:TIME Hackathon 要求作品先发到 X 再提交链接。",
+      "rewards": "社区评分（公开显示在头像下方）：完善资料 +3、连接 Discord +5、完成 Academy 入门课 +15、首发 Open Project +4、首次 remix 他人项目 +2、项目被验证 +30、已验证项目被他人复刻 +1/次（有月度上限）、获批博客且至少 20 赞 +20、作品被官方宣传使用 +50、Weekly Challenge 获奖 +10 至 +65。积分奖励：评分达 100 / 500 / 1,000 分分别送 5,000 / 75,000 / 200,000 积分；获批博客最多 5,000 积分；被官方宣传最多 200,000 积分；积分需在 Rating 页手动 Claim，未领取不过期。浏览量、收到的点赞、粉丝不加分。Grants 最高 200,000 生成积分，无需申请，官方团队每周审阅已发布的 Open Project；评审口径写作 Idea / Taste / Craft，页面明确写「No lottery, no likes count」。Talent Contest 奖金池 100 万美元：第 1 名 20 万、第 2 名 15 万、第 3 名 10 万、2 个观众选择奖各 5 万、15 个提名奖各 3 万。Weekly Challenge（WCC）奖池：Contests 页显示 WCC#1、#2 为 60,000 积分，WCC#3 至 #7 为 100,000 积分。比赛页数据：WCC#1 第 1–3 名 30,000 / 20,000 / 10,000 积分，另有 5 个 Honorable Mention（0 积分）；WCC#6、#7 第 1–3 名 50,000 / 30,000 / 15,000 积分，Style Champion 5,000 积分，5 个 Honorable Mention（0 积分）。 RUN:TIME Hackathon（2026-12-06 官方 X 预告）：总奖金 50 万美元、55 个奖项，其中 5 位各得 5 万美元。 2026-12-10 所见 WCC#8 奖池 300,000 积分：第 1–3 名 100,000 / 70,000 / 40,000，5 个 Honorable Mention 各 15,000，Style Champion 15,000（WCC#7 为 50,000 / 30,000 / 15,000、HM 0、Style Champion 5,000）。RUN:TIME 开赛帖写明 5 个 5 万美元大奖与 50 个 5,000 美元奖。Prompt Battle（官方 X 2026-12-08）总额 50 万美元：第 1 名 25,000、第 2 名 15,000、第 3 名 10,000 美元，另 90 位各 5,000 美元。",
       "conversion": "浏览不需要 Higgsfield 账号；点赞、关注、发布需要账号。作品从私有的 Assets 库发布（Publish → 四步：Details / Assets / Cover / Access）；项目页「View full project」可只读打开同一个工作室空间，看到 brief、元素与文件夹。发布前会经社区准则审核，审核期间项目保持私有并显示 In review。比赛项目必须在 Cinema Studio 的专属项目里制作，系统据此核验生成发生在比赛窗口内。积分回到同一个账号余额，可用于任何生成。Academy 入门课免费，页面写明「Nothing to buy」。",
-      "scale": "Community 首页 Featured Creators 展示 12 位，另标 +655 View all（2026-12-03 为 +654）；Academy 页显示 100,000+ 创作者在学；项目卡显示浏览或点赞类数字（如 LAST SIGNAL 项目旁 635，含义页面未标注，待确认）。Contests 页 Weekly challenges 列表的 Entries（2026-12-03 所见）：WCC#1 321、#2 193、#3 252、#4 276、#5 446、#6 824、#7 89（开放首日；2026-12-07 为 487）。比赛页数据中另有提交计数（如 WCC#6 为 284），与列表数字不同，含义待确认。 Talent Contest：官方 X 写超过 3,000 部投稿、20 部获奖（2026-12-05）。Featured Creators 2026-12-07 为 +644 View all。",
-      "update_cadence": "Weekly Challenge 为常设周期：每周一个新 brief，由 Higgsfield 团队评审，除前三名与 Honorable Mentions 外每轮选出一个 Style Champion。Grants 每周审阅。大型比赛另有时间线：Talent Contest 11-12 开放投稿、11-26 截止、11-26 至 12-02 评审、12-03 公布结果（官方规则写作 Potential winners announced，之后 14 天内核验、核验后 45 天内付奖）。WCC 每轮一周，WCC#7 为 12-03 至 12-10（Asia/Shanghai，01:00 起止）。 Talent Contest 结果实际在 12-04（美国日期）公布，页面时间线随之改为 Dec 4。另有 48 小时快赛形态（RUN:TIME Hackathon，2026-12-06 预告，开赛日期待确认）。",
-      "recent_updates": "2026-10-17 官方博客发布 Community，同日 Academy 上线。帮助中心文章首次发布于 2026-10-08，页面标注 2026-11-12 更新（美国日期，换算后约为 2026-11-13 凌晨）。2026-11-28 重新打开：Community 页顶部 tab 现为 Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；Grants 页写明无需申请；Talent Contest 页显示 Submissions closed，Judging in progress，12-03 公布结果。2026-11-30 起 Talent Contest 的 Submissions 页出现 Shortlist 视图（The Talent Shortlist），官方规则写明 11-30 至 12-02（UTC）为 Audience Choice 投票与评审期。2026-12-03 约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、The jury has cast its votes、Winners will be announced soon，并有 View shortlist 入口；获奖名单尚未公布。同页 Weekly challenges 列表（One theme, one week. Credits for the winners.）列出 WCC#1 到 WCC#7，WCC#7: Before They Meet 于 2026-12-03 01:00（Asia/Shanghai）开放，12-10 01:00 截止。 2026-12-05 04:03（Asia/Shanghai）官方 X 账号 @higgsfield_ai 宣布 Talent Contest 获奖：超过 3,000 部投稿、20 部获奖、奖金共 100 万美元。2026-12-07 打开比赛页：时间线改为 Winners Announced Dec 4，新增 Winners tab（$1,000,000 in prizes. Here is who won what.），每部获奖片配评委 Jama Jurabaev 的短评；第 1 名 ANTHROPY（kasheev，20 万美元）、第 2 名 Googly（machinamachina，15 万）、第 3 名 And first place and $200,000 goes to…（shestak，10 万，一部讽刺 AI 电影比赛的短片）。Contests 页 Talent Contest 卡片改为 Winners announced / Watch the winning films。2026-12-06 05:00（Asia/Shanghai）官方 X 预告 RUN:TIME Hackathon：48 小时内完成 45–90 秒短片，开赛时公布秘密命题，作品发到 X 后提交链接，共 55 个奖项、奖金 50 万美元（5 部各 5 万美元），页面写作 Coming soon to Higgsfield，站内尚未看到对应页面。",
+      "scale": "Community 首页 Featured Creators 展示 12 位，另标 +655 View all（2026-12-03 为 +654）；Academy 页显示 100,000+ 创作者在学；项目卡显示浏览或点赞类数字（如 LAST SIGNAL 项目旁 635，含义页面未标注，待确认）。Contests 页 Weekly challenges 列表的 Entries（2026-12-03 所见）：WCC#1 321、#2 193、#3 252、#4 276、#5 446、#6 824、#7 89（开放首日；2026-12-07 为 487）。比赛页数据中另有提交计数（如 WCC#6 为 284），与列表数字不同，含义待确认。 Talent Contest：官方 X 写超过 3,000 部投稿、20 部获奖（2026-12-05）。Featured Creators 2026-12-07 为 +644 View all。 2026-12-10 所见：Featured Creators +632 View all；WCC 列表 Entries：#1 317、#2 191、#3 250、#4 274、#5 439、#6 803、#7 633（已结束），#8 开放当天 104；WCC#7 比赛页 submissionsCount 为 222，与列表 633 仍不一致。Talent Contest 获奖页数据：前三名 + 2 个 Audience Choice + 5 个提名类别各 3 部，共 20 部，与 100 万美元奖金结构对应。",
+      "update_cadence": "Weekly Challenge 为常设周期：每周一个新 brief，由 Higgsfield 团队评审，除前三名与 Honorable Mentions 外每轮选出一个 Style Champion。Grants 每周审阅。大型比赛另有时间线：Talent Contest 11-12 开放投稿、11-26 截止、11-26 至 12-02 评审、12-03 公布结果（官方规则写作 Potential winners announced，之后 14 天内核验、核验后 45 天内付奖）。WCC 每轮一周，WCC#7 为 12-03 至 12-10（Asia/Shanghai，01:00 起止）。 Talent Contest 结果实际在 12-04（美国日期）公布，页面时间线随之改为 Dec 4。另有 48 小时快赛形态（RUN:TIME Hackathon，2026-12-06 预告，开赛日期待确认）。 2026-12-10 补充：RUN:TIME 于 2026-12-07 20:00（Asia/Shanghai）开赛，原为 48 小时，12-09 官方宣布延期 4 天，投稿截至 12-13 20:00、结果 12-16 20:00（Asia/Shanghai）。Prompt Battle 2026-12-08 开放，官方写 72 小时投稿。WCC#8 为 12-10 01:00 至 12-17 01:00（Asia/Shanghai）。",
+      "recent_updates": "2026-10-17 官方博客发布 Community，同日 Academy 上线。帮助中心文章首次发布于 2026-10-08，页面标注 2026-11-12 更新（美国日期，换算后约为 2026-11-13 凌晨）。2026-11-28 重新打开：Community 页顶部 tab 现为 Discovery / Projects / Shots / Creators / Contests / Rooms / Blogs / Originals；Grants 页写明无需申请；Talent Contest 页显示 Submissions closed，Judging in progress，12-03 公布结果。2026-11-30 起 Talent Contest 的 Submissions 页出现 Shortlist 视图（The Talent Shortlist），官方规则写明 11-30 至 12-02（UTC）为 Audience Choice 投票与评审期。2026-12-03 约 10:10（Asia/Shanghai）打开 Contests 页：Talent Contest 显示 Judging complete、The jury has cast its votes、Winners will be announced soon，并有 View shortlist 入口；获奖名单尚未公布。同页 Weekly challenges 列表（One theme, one week. Credits for the winners.）列出 WCC#1 到 WCC#7，WCC#7: Before They Meet 于 2026-12-03 01:00（Asia/Shanghai）开放，12-10 01:00 截止。 2026-12-05 04:03（Asia/Shanghai）官方 X 账号 @higgsfield_ai 宣布 Talent Contest 获奖：超过 3,000 部投稿、20 部获奖、奖金共 100 万美元。2026-12-07 打开比赛页：时间线改为 Winners Announced Dec 4，新增 Winners tab（$1,000,000 in prizes. Here is who won what.），每部获奖片配评委 Jama Jurabaev 的短评；第 1 名 ANTHROPY（kasheev，20 万美元）、第 2 名 Googly（machinamachina，15 万）、第 3 名 And first place and $200,000 goes to…（shestak，10 万，一部讽刺 AI 电影比赛的短片）。Contests 页 Talent Contest 卡片改为 Winners announced / Watch the winning films。2026-12-06 05:00（Asia/Shanghai）官方 X 预告 RUN:TIME Hackathon：48 小时内完成 45–90 秒短片，开赛时公布秘密命题，作品发到 X 后提交链接，共 55 个奖项、奖金 50 万美元（5 部各 5 万美元），页面写作 Coming soon to Higgsfield，站内尚未看到对应页面。 2026-12-07 20:00（Asia/Shanghai）官方 X 宣布 RUN:TIME Hackathon 开赛，秘密命题为「片中要有绿色」；12-09 09:00 宣布延期至 12-13 20:00 截稿、12-16 20:00 公布结果。2026-12-08 05:56 官方 X 宣布 Arena 上的 Prompt Battle（社区盲投，总额 50 万美元）。2026-12-10 打开：主导航新增 Contests、Arena 一级入口，Community 二级 tab 不再列出 Rooms；WCC#7 结束（633 entries，第 1 名 Extraction / r4ijen），WCC#8: Close Enough 开放，奖池升至 300,000 积分。",
       "examples": [
-        {
-          "title": "LET ME GROW（postmodern_hedgehog_200）",
-          "url": "https://higgsfield.ai/@postmodern_hedgehog_200/projects/let-me-grow",
-          "note": "Discovery 首页 Higgsfield Selected 区域第一项，两位创作者，手绘风短片"
-        },
-        {
-          "title": "Buzkashi（babrou）",
-          "url": "https://higgsfield.ai/@babrou/projects/buzkashi",
-          "note": "Discovery 首页精选项目"
-        },
         {
           "title": "Higgsfield Talent Contest",
           "url": "https://higgsfield.ai/contests/talent-contest",
@@ -148,21 +161,32 @@
           "title": "WCC#7: Before They Meet",
           "url": "https://higgsfield.ai/contests/wcc-before-they-meet",
           "note": "本周 Weekly Challenge：120 秒动画短片，在两地两个角色之间切换直到同框；奖池 100,000 积分"
+        },
+        {
+          "title": "WCC#8: Close Enough",
+          "url": "https://higgsfield.ai/contests/wcc-close-enough",
+          "note": "2026-12-10 开放：120 秒写实短片，景别不能比腰部以上更宽；奖池 300,000 积分"
+        },
+        {
+          "title": "Locker（reel_akz）",
+          "url": "https://higgsfield.ai/@reel_akz/projects/locker",
+          "note": "Talent Contest Audience Choice 获奖作品之一（页面数据所见）"
         }
       ],
       "unconfirmed": [
-        "Rooms 页内当前有哪些房间及其人数，本轮未读到（页面前端渲染）。",
+        "Rooms 是否已下线：2026-12-10 Community tab 不再列出，/community/rooms 显示 Discovery 内容，官方未见说明。",
         "项目卡上数字（如 635、44）的确切含义，页面未标注。",
-        "Weekly challenges 列表的 Entries 数与比赛页数据中的提交计数不一致，含义待确认。",
-        "Talent Contest 第 4–20 名及 Audience Choice 获奖作品：Winners tab 只在服务端页面里读到前三名，其余前端渲染；第三方帖子提到 World Concept、Wild Card 等类别名，官方页面未核实。",
-        "RUN:TIME Hackathon 的开赛日期、报名入口与评审规则：截至 2026-12-07 只有官方 X 预告，higgsfield.ai/hackathon 返回 404。"
+        "Weekly challenges 列表的 Entries 数与比赛页数据中的提交计数不一致（如 WCC#7 为 633 与 222），往期 Entries 每轮小幅回落，含义待确认。",
+        "Prompt Battle 与 RUN:TIME 比赛页对未登录请求返回 404，具体规则、评审方式与投稿数本轮未读到。",
+        "WCC#8 奖池提到 300,000 积分是单轮特例还是之后的常态。",
+        "WCC#7 的 Honorable Mention 与 Style Champion 名单（页面数据只列出前三名）。"
       ],
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-07",
-      "status": "active",
-      "status_note": "",
+      "last_checked": "2026-12-10",
+      "status": "changed",
+      "status_note": "2026-12-10：主导航新增 Contests、Arena 入口；Community 二级 tab 不再列出 Rooms；Weekly Challenge 奖池提高。主模块 Community 仍可打开。",
       "sources": [
         {
           "label": "Community 页",
@@ -227,6 +251,30 @@
         {
           "label": "官方 X：RUN:TIME Hackathon 预告（2026-12-06）",
           "url": "https://x.com/higgsfield_ai/status/2129319978109374855"
+        },
+        {
+          "label": "Arena 页",
+          "url": "https://higgsfield.ai/arena"
+        },
+        {
+          "label": "WCC#8: Close Enough",
+          "url": "https://higgsfield.ai/contests/wcc-close-enough"
+        },
+        {
+          "label": "官方 X：RUN:TIME 开赛（2026-12-07）",
+          "url": "https://x.com/higgsfield_ai/status/2129908805203050599"
+        },
+        {
+          "label": "官方 X：Prompt Battle（2026-12-08）",
+          "url": "https://x.com/higgsfield_ai/status/2130058933645758940"
+        },
+        {
+          "label": "官方 X：RUN:TIME 延期（2026-12-09）",
+          "url": "https://x.com/higgsfield_ai/status/2130467672802644406"
+        },
+        {
+          "label": "官方 X @higgsfield_ai",
+          "url": "https://x.com/higgsfield_ai"
         }
       ],
       "notes": "本轮用 X 公开读取查过 @higgsfield 在 10 月中旬与 Community、Grants 相关的帖子，没有找到一条专门宣布 Community 上线的帖子；公开读取可能漏帖。",
@@ -288,7 +336,8 @@
           "评分只认动作，不认流量：被验证、被复刻、被官方采用才加分，奖励的是可复用的作品（初步观察）。",
           "积分是闭环货币：评分里程碑送积分，积分回到生成余额（初步观察）。",
           "完成 Academy 入门课可获 +15 分，把新手到创作者连成一条路径（初步观察）。",
-          "2026-10-09 官方 X 介绍 Community Presets for Higgsfield Katana，可在 Claude 里用社区预设换成自己的人物或产品后复刻。"
+          "2026-10-09 官方 X 介绍 Community Presets for Higgsfield Katana，可在 Claude 里用社区预设换成自己的人物或产品后复刻。",
+          "比赛形态在一周内从「作品赛」扩到「prompt 赛」：Prompt Battle 让用户提交难题 prompt、由社区盲投，参与门槛低于做完整短片（初步观察）。"
         ]
       }
     },
@@ -427,7 +476,7 @@
       "evidence": "部分打开",
       "evidence_note": "首页已打开；Gallery 直链 /featured 返回 404，入口未确认。2026-12-03 复查 krea.ai/gallery 返回 404。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "Gallery 的真实入口尚未确认，不能据此判断模块已下线。",
       "sources": [
@@ -588,7 +637,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -730,7 +779,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -822,7 +871,7 @@
       "evidence": "部分打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -958,7 +1007,7 @@
       "evidence": "仅搜到",
       "evidence_note": "本轮打开页面只返回标题。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -990,19 +1039,26 @@
           "kind": "directory",
           "url": "https://claude.com/resources/articles/organization-skills-and-directory",
           "status": "active"
+        },
+        {
+          "name": "Explore（Artifacts）",
+          "kind": "explore",
+          "url": "https://claude.ai/explore",
+          "status": "active",
+          "status_note": "2026-12-09 官方 changelog 宣布 beta，Team 与 Enterprise 可用；产品页需登录，本轮未打开。"
         }
       ],
-      "profile": "Claude 的 Skills 目录是 2025-12-18 官方文章宣布的：合作方 skills（Notion、Canva、Figma、Atlassian、Stripe、Zapier、Vercel、Cloudflare、Sentry 等）集中在 claude.com/connectors 供浏览，管理员可在组织里统一预置，同时发布 Agent Skills 开放标准。2026-09-25 的帮助中心文章显示 skills、connectors、plugins 已并入同一个目录，路径是 Customize 左侧栏，选 Skills、Connectors 或 Plugins 后进入 Discover。目录里的 skill 先预览、点 Add 即启用，装好后只读，想改要下载副本再上传。",
-      "placement": "Claude 应用或桌面端左侧栏 Customize，选 Skills、Connectors 或 Plugins 后进入 Discover；Skills 页点「+」再选 Browse skills。官方文章在 claude.com/resources，目录网页在 claude.com/connectors。",
-      "content_types": "Skills、connectors（可连接的服务）、plugins；合作方 skills 覆盖 Notion、Canva、Figma、Atlassian、Stripe、Zapier、Vercel、Cloudflare、Sentry 等；Team 与 Enterprise 的「Your organization」tab 显示管理员预置或同事发布的 skills。",
+      "profile": "Claude 的 Skills 目录是 2025-12-18 官方文章宣布的：合作方 skills（Notion、Canva、Figma、Atlassian、Stripe、Zapier、Vercel、Cloudflare、Sentry 等）集中在 claude.com/connectors 供浏览，管理员可在组织里统一预置，同时发布 Agent Skills 开放标准。2026-09-25 的帮助中心文章显示 skills、connectors、plugins 已并入同一个目录，路径是 Customize 左侧栏，选 Skills、Connectors 或 Plugins 后进入 Discover。目录里的 skill 先预览、点 Add 即启用，装好后只读，想改要下载副本再上传。 2026-12-09 另上线 Explore（beta）：组织内同事共享的 artifact（如仪表盘、计算器）集中在一个页面，可原样使用或点 Make your own 得到可改的私有副本；管理员可把作品置顶，其余由 Claude 按用户推荐。",
+      "placement": "Claude 应用或桌面端左侧栏 Customize，选 Skills、Connectors 或 Plugins 后进入 Discover；Skills 页点「+」再选 Browse skills。官方文章在 claude.com/resources，目录网页在 claude.com/connectors。 Explore 在左侧栏（单独入口或在 More 下），网址 claude.ai/explore（帮助中心）。",
+      "content_types": "Skills、connectors（可连接的服务）、plugins；合作方 skills 覆盖 Notion、Canva、Figma、Atlassian、Stripe、Zapier、Vercel、Cloudflare、Sentry 等；Team 与 Enterprise 的「Your organization」tab 显示管理员预置或同事发布的 skills。 Explore：同事共享的 artifacts，如仪表盘、计算器；另有可选的 Everyone 区，是 Anthropic 挑选的一小组公开 artifacts。",
       "content_source": "官方与合作伙伴；组织可自建 skill 并发布给组织；个人也可上传自己的 skill 文件夹。",
-      "organization": "统一目录按 Skills / Connectors / Plugins 三个 tab，各自有 Discover；组织内有「Your organization」tab。更细的分类名本轮未找到。",
-      "interaction": "Add 安装、启用与关闭；预览显示 skill 的完整内容；创建 skill 可描述需求让 Claude 帮忙起草，或上传文件夹，或使用 skill-creator。未见点赞、评论或排行。",
+      "organization": "统一目录按 Skills / Connectors / Plugins 三个 tab，各自有 Discover；组织内有「Your organization」tab。更细的分类名本轮未找到。 Explore 分 Your org 与 Everyone 两区；管理员用 Feature on Explore 置顶，其余按用户个性化推荐（帮助中心写作 Claude picks the rest），支持搜索与浏览。",
+      "interaction": "Add 安装、启用与关闭；预览显示 skill 的完整内容；创建 skill 可描述需求让 Claude 帮忙起草，或上传文件夹，或使用 skill-creator。未见点赞、评论或排行。 Explore：作者在 Share 里开 Show on Explore 才会列出；同事可 Make your own 复制一份再改，复制版可能带上原作的文件与已保存数据。",
       "rewards": "未发现面向创作者的积分或奖金（待确认）。",
-      "conversion": "目录内点 Add 即进入自己的 skills 列表并默认启用，Claude 会在相关时自动使用；目录中的 skill 只读，需修改则下载副本再上传。",
+      "conversion": "目录内点 Add 即进入自己的 skills 列表并默认启用，Claude 会在相关时自动使用；目录中的 skill 只读，需修改则下载副本再上传。 Explore 中的 artifact 可直接使用，或 Make your own 生成私有副本后让 Claude 修改。",
       "scale": "页面未给出 skills 总数。合作方引言里提到 7 位合作伙伴代表（页面轮播 1/7）。",
       "update_cadence": "待确认。",
-      "recent_updates": "2025-12-18：官方宣布组织级 skill 管理、合作方 skills 目录与 Agent Skills 开放标准。2026-09-25：帮助中心文章说明 skills、connectors、plugins 的统一目录。第三方文章称 2026-10-29 Claude 开始把 plugins、skills、connectors 合并到同一个 Plugins 页面，官方来源待确认。",
+      "recent_updates": "2025-12-18：官方宣布组织级 skill 管理、合作方 skills 目录与 Agent Skills 开放标准。2026-09-25：帮助中心文章说明 skills、connectors、plugins 的统一目录。第三方文章称 2026-10-29 Claude 开始把 plugins、skills、connectors 合并到同一个 Plugins 页面，官方来源待确认。 2026-12-07（页面日期）：Enterprise 计划获得统一的 Plugins 页，自建插件排在前面。2026-12-09（页面日期）：Explore 进入 beta，Team 默认开启、Enterprise 默认关闭；帮助中心说明 Explore 不改变访问权限，只展示用户本来就能打开的 artifact。",
       "examples": [
         {
           "title": "Skills for organizations, partners, the ecosystem（2025-12-18）",
@@ -1013,19 +1069,30 @@
           "title": "Browse skills, connectors, and plugins in one directory（2026-09-25）",
           "url": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory",
           "note": "帮助中心文章：统一目录的访问路径"
+        },
+        {
+          "title": "Explore is now in beta（2026-12-09）",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta",
+          "note": "官方 changelog：同事共享的 artifact 可用或 Make your own"
+        },
+        {
+          "title": "Manage Explore on Team and Enterprise plans",
+          "url": "https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enterprise-plans",
+          "note": "帮助中心：Your org / Everyone 两区、Feature on Explore、管理员设置"
         }
       ],
       "unconfirmed": [
         "目录内具体 skill 标题与分类，需登录产品查看。",
         "目录是否有排行或使用量。",
-        "claude.com/connectors 网页目录本轮未打开。"
+        "claude.com/connectors 网页目录本轮未打开。",
+        "Explore 页面里的实际条目、排序与是否显示使用量，需登录查看。"
       ],
       "evidence": "部分打开",
-      "evidence_note": "官方公告与帮助中心文章已打开；产品内目录需登录，本轮未查看。",
+      "evidence_note": "官方公告、changelog 与帮助中心文章已打开；产品内目录与 Explore 需登录，本轮未查看。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
-      "status": "active",
-      "status_note": "",
+      "last_checked": "2026-12-10",
+      "status": "changed",
+      "status_note": "2026-12-09 新增 Explore（beta）模块。",
       "sources": [
         {
           "label": "官方公告：Skills for organizations, partners, the ecosystem",
@@ -1034,6 +1101,14 @@
         {
           "label": "帮助中心：Browse skills, connectors, and plugins in one directory",
           "url": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory"
+        },
+        {
+          "label": "Changelog：Explore is now in beta",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        },
+        {
+          "label": "帮助中心：Manage Explore on Team and Enterprise plans",
+          "url": "https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enterprise-plans"
         }
       ]
     },
@@ -1094,7 +1169,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1167,7 +1242,7 @@
       "evidence": "已打开",
       "evidence_note": "已打开 Community 页；Launched 子模块打不开。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "Community 仍可打开。被跟踪的作品榜 Launched 在 2026-11-28 无法访问，见该模块状态与更新日志。2026-12-03 复查 launched.lovable.app 仍为 Project not found。",
       "sources": [
@@ -1238,7 +1313,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1310,7 +1385,7 @@
       "evidence": "部分打开",
       "evidence_note": "打开了 bolt.new 首页；/gallery 返回 404。未找到 changelog 入口。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "unreachable",
       "status_note": "被跟踪的 Gallery 模块在 2026-11-28 无法打开，未确认是否已下线。404 页提到 use cases 与 templates，本轮未逐页核对。2026-12-03 复查 /gallery 仍返回 404。",
       "sources": [
@@ -1382,7 +1457,7 @@
       "evidence": "部分打开",
       "evidence_note": "模板页本轮返回 403；官方研究博客已打开。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1492,7 +1567,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1630,7 +1705,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1697,7 +1772,7 @@
       "evidence": "部分打开",
       "evidence_note": "官方 Sharing FAQ 与 changelog 已打开；Bundle 示例页与站内入口本轮未查看。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1762,7 +1837,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1829,7 +1904,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1886,7 +1961,7 @@
       "evidence": "部分打开",
       "evidence_note": "页面为前端渲染，本轮未能完整读取分类细节。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -1992,19 +2067,26 @@
           "kind": "community",
           "url": "https://www.framer.com/blog/framer-3/",
           "status": "active"
+        },
+        {
+          "name": "Workspace Skills",
+          "kind": "skills",
+          "url": "https://www.framer.com/updates/workspace-skills",
+          "status": "active",
+          "status_note": "2026-12-08 官方 Updates 发布；在 Workspace Settings → Skills 管理，需登录。"
         }
       ],
       "profile": "Framer 2026-06-16 发布 Framer 3.0 时把 Marketplace 并入新的 Framer Community。官方博客列出 Community 包含 Marketplace、Gallery、Awards、Social Feed、Members、Contests 六个板块，目标是让创作者展示作品、建立声誉并变现。模板页（/marketplace/templates/）本轮首屏有 Agent Templates（标 New，内置设计系统与 skills，让 agent 代为修改）、几十个行业与类型分类、Price（Free / Paid）与 Style 过滤，排序为 Trending、Best、Recent。官方数据：7,000+ 创作者在 Marketplace 卖模板与组件，2025 年付给创作者 650 万美元（同比增长 200%），且不抽成创作者收入。",
       "placement": "官网 Resources 与 Marketplace；Community 在 Framer 3.0 后包含 Marketplace 等六个板块。",
-      "content_types": "网站模板、插件、组件、矢量；Agent Templates；Gallery 作品；Awards、Social Feed、Members、Contests。",
+      "content_types": "网站模板、插件、组件、矢量；Agent Templates；Gallery 作品；Awards、Social Feed、Members、Contests。 2026-12-08 起另有 Workspace Skills：在工作区内共享的 skills，适合品牌规则、设计系统、语气与交付清单。",
       "content_source": "社区创作者（页面卡片署名作者与价格）。",
       "organization": "行业与类型分类（Portfolio、AI、Agency、Ecommerce、Education、Real Estate、Hospitality、Events 等，每类下有子标签，如 Portfolio 下 Artists、Designers、Photography、Resume）；排序 Trending / Best / Recent；价格 Free / Paid；Style。",
       "interaction": "购买或免费获取模板、发布作品、参加 Contests 与 Awards，另有 Members 与 Social Feed 板块。创作者保留 100% 收入，模板另有 50% 推荐佣金，为期 12 个月（前期核对）。",
       "rewards": "创作者保留全部收入，另有 50% 推荐佣金；Awards 与 Contests 的具体奖励本轮未读到。",
-      "conversion": "模板预览后进入 Framer 编辑；卡片上标注 Free 或价格。",
+      "conversion": "模板预览后进入 Framer 编辑；卡片上标注 Free 或价格。 Workspace Skills 写一次后 Framer Agent 在工作区所有项目中使用，可设为始终生效或按需调用；管理员和编辑者在后台添加，也可让 Agent 从任意项目生成。",
       "scale": "7,000+ 创作者、2025 年 650 万美元创作者支付（官方博客）；平台层面 188,000+ 公司、400 万+ 已发布网站。",
       "update_cadence": "模板榜按 Trending / Recent 滚动；Community 相关公告随产品发布。",
-      "recent_updates": "2026-06-16：Framer 3.0 发布 Agents、Branching 与新 Community，同日博客「Why Marketplace is becoming part of the new Framer Community」说明 Marketplace 评审系统的变化。Agent Templates 页标 New，具体上线日期未找到。",
+      "recent_updates": "2026-06-16：Framer 3.0 发布 Agents、Branching 与新 Community，同日博客「Why Marketplace is becoming part of the new Framer Community」说明 Marketplace 评审系统的变化。Agent Templates 页标 New，具体上线日期未找到。 2026-12-08（页面日期）：Updates 发布 Workspace Skills，skill 从单项目扩展到整个工作区共享。",
       "examples": [
         {
           "title": "Asher Vale（Asad Khaleel，Free）",
@@ -2033,9 +2115,9 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
-      "status": "active",
-      "status_note": "",
+      "last_checked": "2026-12-10",
+      "status": "changed",
+      "status_note": "2026-12-08 新增 Workspace Skills（工作区内共享），公开 Marketplace 本身未见变化。",
       "sources": [
         {
           "label": "Marketplace Templates",
@@ -2044,6 +2126,10 @@
         {
           "label": "Framer 3.0 博客",
           "url": "https://www.framer.com/blog/framer-3/"
+        },
+        {
+          "label": "Updates：Workspace Skills（2026-12-08）",
+          "url": "https://www.framer.com/updates/workspace-skills"
         }
       ]
     },
@@ -2100,7 +2186,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2157,7 +2243,7 @@
       "evidence": "已打开",
       "evidence_note": "",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2287,7 +2373,7 @@
       "evidence": "已打开",
       "evidence_note": "2026-12-03 官方 /updates 可打开（2026-11-30 返回 500），最近一条为 2026-12-02 MCP 支持 shared libraries 与 app cards，与 Made in Webflow 无直接关系。",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "status": "active",
       "status_note": "",
       "sources": [
@@ -2516,6 +2602,54 @@
       "product_id": "higgsfield",
       "summary": "05:00（Asia/Shanghai）官方 X 预告 RUN:TIME Hackathon：48 小时内按开赛时公布的秘密命题做 45–90 秒短片，发到 X 后提交链接；55 个奖项、总奖金 50 万美元（5 部各 5 万）。站内页面尚未上线。",
       "source_url": "https://x.com/higgsfield_ai/status/2129319978109374855"
+    },
+    {
+      "date": "2026-12-07",
+      "product_id": "higgsfield",
+      "summary": "20:00（Asia/Shanghai）官方 X 宣布 RUN:TIME Hackathon 开赛：秘密命题为片中要有绿色，45–90 秒，作品发到 X 后提交链接；5 个 5 万美元大奖与 50 个 5,000 美元奖。",
+      "source_url": "https://x.com/higgsfield_ai/status/2129908805203050599"
+    },
+    {
+      "date": "2026-12-07",
+      "product_id": "claude",
+      "summary": "Changelog（页面日期）：Enterprise 计划获得统一的 Plugins 页，组织自建插件排在前面。",
+      "source_url": "https://claude.com/changelog/plugins-page-on-enterprise-plans"
+    },
+    {
+      "date": "2026-12-08",
+      "product_id": "higgsfield",
+      "summary": "05:56（Asia/Shanghai）官方 X 宣布 Higgsfield Arena 上的 Prompt Battle：用户提交视频 prompt，两个模型盲跑、社区投票，总额 50 万美元（第 1 名 2.5 万，另 90 位各 5,000），72 小时投稿。",
+      "source_url": "https://x.com/higgsfield_ai/status/2130058933645758940"
+    },
+    {
+      "date": "2026-12-08",
+      "product_id": "framer",
+      "summary": "Updates 发布 Workspace Skills：skill 写一次即可在工作区所有项目中由 Framer Agent 使用，可设为始终生效或按需调用。",
+      "source_url": "https://www.framer.com/updates/workspace-skills"
+    },
+    {
+      "date": "2026-12-09",
+      "product_id": "higgsfield",
+      "summary": "09:00（Asia/Shanghai）官方 X 宣布 RUN:TIME 延期 4 天：投稿截至 12-13 20:00，结果 12-16 20:00（均为 Asia/Shanghai）。",
+      "source_url": "https://x.com/higgsfield_ai/status/2130467672802644406"
+    },
+    {
+      "date": "2026-12-09",
+      "product_id": "claude",
+      "summary": "Changelog（页面日期）：Explore 进入 beta，Team 与 Enterprise 用户可浏览同事共享的 artifacts，原样使用或 Make your own 复制后修改；管理员可置顶，另有可选的 Anthropic 精选公开区。",
+      "source_url": "https://claude.com/changelog/explore-is-now-in-beta"
+    },
+    {
+      "date": "2026-12-10",
+      "product_id": "higgsfield",
+      "summary": "01:00（Asia/Shanghai）WCC#8: Close Enough 开放，奖池 300,000 积分（此前每轮 100,000），Honorable Mention 由 0 改为每部 15,000 积分，Style Champion 由 5,000 改为 15,000。",
+      "source_url": "https://higgsfield.ai/contests/wcc-close-enough"
+    },
+    {
+      "date": "2026-12-10",
+      "product_id": "higgsfield",
+      "summary": "本轮所见（12-07 时仍为旧版）：官网主导航新增 Contests、Arena 一级入口；Community 二级 tab 不再列出 Rooms，/community/rooms 显示 Discovery 内容，未确认是否下线。",
+      "source_url": "https://higgsfield.ai/community"
     }
   ],
   "patterns": [
@@ -2606,7 +2740,8 @@
         "raycast",
         "v0",
         "manus",
-        "notion"
+        "notion",
+        "claude"
       ],
       "observations": [
         {
@@ -2640,6 +2775,10 @@
         {
           "product_id": "notion",
           "note": "Skills 页有 Top skill 与 Editor's pick 两个编辑位。"
+        },
+        {
+          "product_id": "claude",
+          "note": "Explore 由管理员 Feature on Explore 置顶，其余按用户推荐；另有 Anthropic 挑选的 Everyone 区。"
         }
       ]
     },
@@ -2920,13 +3059,14 @@
     {
       "id": "lifecycle-risk",
       "title": "广场型模块的生命周期风险",
-      "summary": "初步观察：作品广场需要持续运营和审核，否则可能停滞或下线。本轮直接看到 Lovable Launched 与 Bolt Gallery 的页面无法打开，而 Bolt 另有官方模板页可用。另外，Airtable Universe 有社区反馈称新提交不再被收录（待验证），Perplexity 把 Spaces 迁成了 Projects，ChatGPT 用 Plugin Directory 取代 App Directory。",
+      "summary": "初步观察：作品广场需要持续运营和审核，否则可能停滞或下线。本轮直接看到 Lovable Launched 与 Bolt Gallery 的页面无法打开，而 Bolt 另有官方模板页可用。另外，Airtable Universe 有社区反馈称新提交不再被收录（待验证），Perplexity 把 Spaces 迁成了 Projects，ChatGPT 用 Plugin Directory 取代 App Directory。 2026-12-10 又看到 Higgsfield Community 二级 tab 不再列出 Rooms（是否下线待确认）。",
       "product_ids": [
         "lovable",
         "bolt",
         "airtable",
         "perplexity",
-        "chatgpt"
+        "chatgpt",
+        "higgsfield"
       ],
       "observations": [
         {
@@ -2948,6 +3088,10 @@
         {
           "product_id": "chatgpt",
           "note": "2026-07-09 App Directory 被 Plugin Directory 取代。"
+        },
+        {
+          "product_id": "higgsfield",
+          "note": "2026-12-10 Community tab 去掉 Rooms，/community/rooms 显示 Discovery 内容。"
         }
       ]
     },
@@ -3121,7 +3265,7 @@
       "observations": [
         {
           "product_id": "higgsfield",
-          "note": "Weekly Challenge 每周一个新 brief，团队评审，2026-12-03 已到第 7 轮，奖池从前两轮的 60,000 积分提到 100,000 积分；Grants 每周审阅。 2026-12-06 另预告 48 小时的 RUN:TIME Hackathon（作品发到 X 后提交链接）。"
+          "note": "Weekly Challenge 每周一个新 brief，团队评审，奖池从前两轮 60,000 积分提到 100,000，2026-12-10 开放的 WCC#8 再提到 300,000；Grants 每周审阅；另有 48 小时 RUN:TIME Hackathon（12-07 开赛，后延期至 12-13）与 72 小时 Prompt Battle。"
         },
         {
           "product_id": "suno",
@@ -3227,12 +3371,13 @@
     {
       "id": "org-scoped-directories",
       "title": "组织内的私有目录与默认分发",
-      "summary": "初步观察：除了公开目录，几家产品在给组织加一层私有分发：Raycast 2026-12-02 让组织设置默认扩展（自动安装或作为推荐），并可用 AI 搜索组织私有 Store；Figma 2026-11-30 起 Enterprise 可把模板和 skills 发布到 workspace；Claude 有组织级 skill 管理；ChatGPT 受管理工作区里受限插件显示 Disabled by admin。公开目录负责发现，组织目录负责「默认装什么、谁能用」。",
+      "summary": "初步观察：除了公开目录，几家产品在给组织加一层私有分发：Raycast 2026-12-02 让组织设置默认扩展（自动安装或作为推荐），并可用 AI 搜索组织私有 Store；Figma 2026-11-30 起 Enterprise 可把模板和 skills 发布到 workspace；Claude 有组织级 skill 管理，2026-12-09 又推出组织内的 artifact 广场 Explore；Framer 2026-12-08 推出工作区共享的 Workspace Skills；ChatGPT 受管理工作区里受限插件显示 Disabled by admin。公开目录负责发现，组织目录负责「默认装什么、谁能用」，组织内广场也开始承担「看同事做了什么、复制一份」的作用。",
       "product_ids": [
         "raycast",
         "figma",
         "claude",
-        "chatgpt"
+        "chatgpt",
+        "framer"
       ],
       "observations": [
         {
@@ -3245,11 +3390,15 @@
         },
         {
           "product_id": "claude",
-          "note": "2025-12-18 官方宣布组织级 skill 管理。"
+          "note": "2025-12-18 官方宣布组织级 skill 管理；2026-12-09 Explore（beta）让同事共享的 artifact 可被浏览并 Make your own。"
         },
         {
           "product_id": "chatgpt",
           "note": "受管理工作区里受限插件显示 Disabled by admin。"
+        },
+        {
+          "product_id": "framer",
+          "note": "2026-12-08 Workspace Skills：一份 skill 在工作区所有项目中由 Agent 使用。"
         }
       ]
     },

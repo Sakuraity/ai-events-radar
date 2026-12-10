@@ -100,7 +100,7 @@ test("seed inspiration file passes every schema rule", () => {
   assert.equal(data.baseline_date, "2026-11-28");
   assert.equal(data.groups.length, 5);
   assert.equal(data.products.length, 29);
-  assert.equal(data.changelog.length, 35);
+  assert.equal(data.changelog.length, 43);
   assert.equal(data.patterns.length, 18);
   assert.ok(data.products.every((product) => product.modules.length >= 1));
   assert.ok(data.products.every((product) => product.sources.length >= 1));
