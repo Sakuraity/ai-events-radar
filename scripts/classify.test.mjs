@@ -144,6 +144,10 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "gumloop-learning-cohort-2026-12",
     "stand-out-on-linkedin-personal-branding-ai",
     "otterlyai-geo-experiments-december-2026",
+    "strawberry-build-ai-sales-agents-live",
+    "swan-office-hours-ai-native-gtm-2026-12",
+    "manifest-aeo-system-dtc-claude",
+    "gtm-full-throttle-aeo-roundtable-2026-12",
     "personize-more-pipeline-less-budget-b2b-ai",
     "heygen-trust-at-scale-panel",
     "build-with-ai-club-voice-note-into-six-posts",
@@ -159,9 +163,12 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "runway-catalog-to-campaigns-webinar",
     "meet-manus-2-french-online",
     "dataxgrowth-building-an-ai-workflow-live",
+    "synter-tnt-growth-ai-agents-digital-marketing",
     "mito-make-a-month-of-content-in-60-minutes",
     "n8n-mumbai-agents-edition-online",
+    "buildclub-ai-upgrade-small-business",
     "tenacious-marketing-recommended-by-ai-2026-12",
+    "lovable-tabby-builder-series-2026-12",
     "codify-your-brand-ai-builders-israel",
     "build-your-personal-brand-with-ai",
   ],
@@ -202,10 +209,10 @@ test("topic counts use the fixed vocabulary", () => {
     "社媒运营": 9,
     "个人品牌": 7,
     "品牌叙事": 19,
-    "增长与 GTM": 18,
-    "AI 搜索可见度": 20,
-    "AI 工作流与智能体": 34,
-    "销售获客": 9,
+    "增长与 GTM": 20,
+    "AI 搜索可见度": 22,
+    "AI 工作流与智能体": 39,
+    "销售获客": 10,
     "视觉与视频制作": 12
   });
 });
@@ -227,7 +234,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 84);
+  assert.equal(ids(base).length, 91);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -295,6 +302,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "learn-with-manus-ai-powered-presentations",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "livestorm-be-the-answer-b2b-ai-search",
+    "lovable-tabby-builder-series-2026-12",
     "lovable-virtual-office-hours-taipei-2026-12",
     "manus-run-your-business-workshop",
     "meet-manus-2-dubai-online",
@@ -306,6 +314,8 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "openai-forum-fde-japan-ai-deployment",
     "otterlyai-geo-experiments-december-2026",
     "practical-ai-at-work-stay-on-brand-ai-images",
+    "strawberry-build-ai-sales-agents-live",
+    "swan-office-hours-ai-native-gtm-2026-12",
     "tenacious-marketing-recommended-by-ai-2026-12",
     "uk-business-academy-distinctiveness-in-ai-search",
     "unitedads-geo-source-in-ai-answers",

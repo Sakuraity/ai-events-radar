@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-10T12:00:00+08:00",
+  "last_updated": "2026-12-11T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -2191,7 +2191,7 @@
       },
       "replay": {
         "channel": "Gohvio 官网公开完整录像（报名者两天内另收要点和短视频）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2199,7 +2199,7 @@
       ],
       "notes": "美东 12/10 12:00（17:00 UTC）。页面写明完整录像会发布在 gohvio.io。",
       "missing": [],
-      "last_updated": "2026-11-23T12:00:00+08:00",
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "增长与 GTM",
         "AI 工作流与智能体"
@@ -3450,9 +3450,9 @@
         "note": null
       },
       "replay": {
-        "channel": "HeyGen 活动页（往期网络研讨会都提供回放）",
-        "status": "upcoming",
-        "url": null
+        "channel": "HeyGen 活动页点播（三场录像均已上线）",
+        "status": "replay_available",
+        "url": "https://www.heygen.com/events/heygen-bootcamp-2026"
       },
       "tags": [
         "aigc"
@@ -3464,7 +3464,7 @@
         "platform",
         "schedule.start"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "视觉与视频制作"
       ]
@@ -3594,7 +3594,7 @@
       },
       "replay": {
         "channel": "Wistia 报名页写明报名后可点播全部场次",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3605,7 +3605,7 @@
       "missing": [
         "schedule.end"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -3850,7 +3850,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3862,7 +3862,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "销售获客",
         "AI 工作流与智能体"
@@ -5098,7 +5098,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5109,7 +5109,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "视觉与视频制作"
@@ -5536,7 +5536,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5549,7 +5549,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-10T12:00:00+08:00",
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "视觉与视频制作",
         "AI 工作流与智能体"
@@ -5668,6 +5668,421 @@
         "replay.channel"
       ],
       "last_updated": "2026-12-10T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "swan-office-hours-ai-native-gtm-2026-12",
+      "title": "Swan Office Hours with Ariel",
+      "summary": "Swan 负责 GTM 的 Ariel Cohen 带的线上 office hours：先快速看产品新功能和路线，再现场展示 Swan 自己怎样用自家产品跑 AI 原生的 go-to-market，之后开放提问。没有固定议程，适合想看一家 AI 创业公司怎样做自己 GTM 的人。",
+      "host": "Swan",
+      "speakers": [
+        {
+          "name": "Ariel Cohen",
+          "title": "负责 Swan 的 GTM"
+        }
+      ],
+      "format": "Office Hours",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-15T23:00:00+08:00",
+          "end": "2026-12-16T00:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-15",
+          "label": "以色列 12/15 17:00",
+          "url": "https://luma.com/swan-0brw"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/swan-0brw"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm"
+      ],
+      "notes": "主办方是产品公司，会演示自家产品。名额有限。页面没提回放。上海晚上可直播。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-11T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "strawberry-build-ai-sales-agents-live",
+      "title": "Get More Customers and Grow Revenue: Build Your AI Sales Agents Live",
+      "summary": "Strawberry 的 CEO 和 Epicenter 联合创始人现场讲怎样搭销售智能体：Epicenter 怎样用智能体找线索、拿新客户，Strawberry 怎样只用一个智能体加技能跑自己的销售，再现场替一位参会者搭一套从找客户、个性化序列、会前准备到会后复盘的流程，并一键分享给整个团队。面向创始人主导销售的团队、销售负责人和 RevOps。",
+      "host": "Strawberry",
+      "speakers": [
+        {
+          "name": "Charles Maddock",
+          "title": "CEO, Strawberry"
+        },
+        {
+          "name": "Christoffer Granfelt",
+          "title": "Co-founder, Epicenter"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-15T23:00:00+08:00",
+          "end": "2026-12-16T00:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-15",
+          "label": "斯德哥尔摩 12/15 16:00；之后可选加 30 分钟继续搭建",
+          "url": "https://luma.com/lahxngga"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/lahxngga"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到完整录像（页面写明）",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm",
+        "workshop"
+      ],
+      "notes": "页面写明现场参加送 Strawberry credits，报名者都会收到完整录像。主办方是产品公司，现场演示自家工具。上海晚上可直播。",
+      "missing": [],
+      "last_updated": "2026-12-11T12:00:00+08:00",
+      "topics": [
+        "销售获客",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "gtm-full-throttle-aeo-roundtable-2026-12",
+      "title": "Roundtable around AEO - \"Your Buyer Asked ChatGPT, Claude, Gemini. It Named Your Competitor.\"",
+      "summary": "围绕 AEO 的线上圆桌：B2B 买家越来越多先在 ChatGPT、Perplexity、Gemini 里做调研，答案引擎没提到你，你就进不了候选名单。讨论营销团队怎样看待和衡量这件事。适合 B2B 营销和增长负责人。",
+      "host": "GTM Full Throttle Events",
+      "speakers": [
+        {
+          "name": "Michael Falato",
+          "title": null
+        },
+        {
+          "name": "Pete Sanidas",
+          "title": null
+        },
+        {
+          "name": "Shelby",
+          "title": null
+        }
+      ],
+      "format": "Roundtable",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-16T00:00:00+08:00",
+          "end": "2026-12-16T01:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-16",
+          "label": "美东 12/15 11:00 AM",
+          "url": "https://luma.com/4dk4lpi2"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/4dk4lpi2"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm",
+        "visibility"
+      ],
+      "notes": "页面引用 G2 2026 年 3 月对 1,076 位买家的调查数据。报名表必填电话、LinkedIn 和公司。页面没提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-11T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度"
+      ]
+    },
+    {
+      "id": "manifest-aeo-system-dtc-claude",
+      "title": "Build an AEO System for Your DTC Brand Using Claude",
+      "summary": "30 分钟现场演示：用 Claude 给 DTC 品牌搭一套 AEO（答案引擎优化）系统，看品牌在 ChatGPT、Perplexity 等 AI 搜索里怎么出现、找出顾客会问 AI 的产品问题、分析网站产品页和评论里影响被推荐的缺口。适合做 DTC 电商的品牌方。",
+      "host": "Manifest AI × RLOE",
+      "speakers": null,
+      "format": "Live Build",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-16T00:00:00+08:00",
+          "end": "2026-12-16T00:30:00+08:00",
+          "duration_minutes": 30,
+          "date": "2026-12-16",
+          "label": "美东 12/15 11:00 AM",
+          "url": "https://luma.com/ud45rq72"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/ud45rq72"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "visibility",
+        "workshop"
+      ],
+      "notes": "Manifest AI 是给电商用的 AI 导购助手，内容可能带自家产品。页面没写主讲人姓名，也没提回放。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-11T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "synter-tnt-growth-ai-agents-digital-marketing",
+      "title": "How to Run All of Digital Marketing with AI Agents (with Adam Treboutat, TNT Growth)",
+      "summary": "Synter 创始人对谈增长代理公司 TNT Growth 创始人，45 分钟讲增长团队怎样把执行交给 AI 智能体、策略留在人手里：25 位以上营销人在 Claude 里用来省掉投放搭建、素材测试和报表时间的真实流程；Claude 给 10 条建议有 5 条是错的时怎样筛；Meta 投放怎样带动 Google 品牌词与非品牌词搜索、PMax 与搜索、CTV 和程序化怎么配；怎样把广告和 CRM 数据理干净，让智能体基于真实收入做决定。适合投放和增长团队。",
+      "host": "Synter Events",
+      "speakers": [
+        {
+          "name": "Joel Horwitz",
+          "title": "Founder & CEO, Synter"
+        },
+        {
+          "name": "Adam Treboutat",
+          "title": "Founder & CEO, TNT Growth"
+        }
+      ],
+      "format": "Fireside chat",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-18T03:00:00+08:00",
+          "end": "2026-12-18T03:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-18",
+          "label": "美西 12/17 11:00 AM",
+          "url": "https://luma.com/zvx79qw9"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/zvx79qw9"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm"
+      ],
+      "notes": "主办方 Synter 是营销智能体产品公司。页面没写直播平台，也没提回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-11T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "lovable-tabby-builder-series-2026-12",
+      "title": "Build with Lovable — Tabby x Lovable Builder Series",
+      "summary": "Tabby 和 Lovable 合作的线上搭建课：先由 Tabby 产品经理讲怎样用 AI 加设计系统做像素级交互原型，再看 30 分钟 Lovable 现场演示，把一个想法做成能用的应用，之后大家自己动手搭、最后展示作品。面向没写过代码的创始人、学生和创作者。",
+      "host": "Tabby × Lovable（社区组织者 Numan Ashraf 等）",
+      "speakers": [
+        {
+          "name": "Daria Kasatkina",
+          "title": "Product Manager, Tabby"
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-23T23:00:00+08:00",
+          "end": "2026-12-24T01:00:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-23",
+          "label": "利雅得 12/23 18:00–20:00",
+          "url": "https://luma.com/86qvlfes"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://luma.com/86qvlfes"
+        },
+        {
+          "type": "host",
+          "label": "Lovable",
+          "url": "https://lovable.dev/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "精选。页面写明每位参会者送 100 个 Lovable credits（约 $25）。报名需主办方审批。Lovable 演示环节的讲者页面没写。页面没提回放。上海晚上可直播。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-11T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "buildclub-ai-upgrade-small-business",
+      "title": "The AI Upgrade | Small Business Kick Off & Demo Day",
+      "summary": "Build Club 给小企业主办的三周 AI 挑战，列在 Manus Academy 活动页。开营课讲挑战规则、用小企业例子讲提示词基础、快速过一遍 Replit、Photon、ElevenLabs、TinyFish 和 Treg 五个工具；Demo Day 由参赛者展示原来怎么做一项日常工作、现场跑新的 AI 流程、讲变化，没参加挑战的人也可以旁观。",
+      "host": "Build Club",
+      "speakers": [
+        {
+          "name": "Annie Liao",
+          "title": "Founder, Build Club"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-21T07:00:00+08:00",
+          "end": "2026-12-21T08:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-21",
+          "label": "Kick Off（悉尼 12/21 10:00）",
+          "url": "https://luma.com/fd4fzdc4"
+        },
+        {
+          "start": "2027-01-11T07:00:00+08:00",
+          "end": "2027-01-11T08:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-11",
+          "label": "Demo Day（悉尼 1/11 10:00）",
+          "url": "https://luma.com/buildclub-ixnn"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Kick Off 报名页",
+          "url": "https://luma.com/fd4fzdc4"
+        },
+        {
+          "type": "event",
+          "label": "Demo Day 报名页",
+          "url": "https://luma.com/buildclub-ixnn"
+        },
+        {
+          "type": "host",
+          "label": "Manus Academy 活动页",
+          "url": "https://academy.manus.im/events?online=1"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "workshop"
+      ],
+      "notes": "挂在 Manus Academy 上，但主办是 Build Club，演示的工具里没有 Manus。页面没提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]

@@ -35,6 +35,8 @@ const SEED_TITLES = [
   "Before You Build: Portability and Exit in AI Workflows",
   "Build Your Personal Brand With AI in One Hour",
   "Build a personal brand so AI cannot replace you",
+  "Build an AEO System for Your DTC Brand Using Claude",
+  "Build with Lovable — Tabby x Lovable Builder Series",
   "Build your AI Content Machine + Q&A",
   "Building Your Marketing AI Operating System",
   "Building an AI Workflow - Live Session",
@@ -62,6 +64,7 @@ const SEED_TITLES = [
   "GEO for B2B SaaS: What's working now",
   "Gamma Live: Gamma 5 livestreams (December)",
   "Get Ahead with ChatGPT Ads Using Prompt Data",
+  "Get More Customers and Grow Revenue: Build Your AI Sales Agents Live",
   "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
   "Gumloop Learning Cohort (December 2026)",
   "HeyGen Bootcamp 2026: Be your best self, every time",
@@ -71,6 +74,7 @@ const SEED_TITLES = [
   "How to Develop A Content Strategy You Can Sustain (and Where AI Can Actually Help You)",
   "How to Get Better AI Results by Teaching HubSpot About Your Business",
   "How to Get Your Business Recommended by AI — December 2026",
+  "How to Run All of Digital Marketing with AI Agents (with Adam Treboutat, TNT Growth)",
   "How to make your company a source in AI answers",
   "Learn With Manus: Master AI-Powered Presentations",
   "Make a Month of Content in 60 Minutes: AI Images, Video & Ads, Live",
@@ -85,10 +89,13 @@ const SEED_TITLES = [
   "Perplexity Enterprise Monthly Onboarding",
   "Personal Branding & Claude for Linkedin",
   "Practical AI at Work: Stay on brand with AI Images",
+  "Roundtable around AEO - \"Your Buyer Asked ChatGPT, Claude, Gemini. It Named Your Competitor.\"",
   "Run Your Business with Manus",
   "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
   "Stand out on LinkedIn: Personal branding in the age of AI",
   "Stop Being the Middleman: Become the Marketer-in-the-Loop.",
+  "Swan Office Hours with Ariel",
+  "The AI Upgrade | Small Business Kick Off & Demo Day",
   "The AI Visibility Playbook: 4 Experts, 4 Strategies, One Goal",
   "The New Playbook AMA: Go-to-Market & Marketing in the AI Era",
   "Trust at scale: How leading teams use AI without losing credibility",
@@ -172,10 +179,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 84 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 91 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 84);
+  assert.equal(data.events.length, 91);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),
