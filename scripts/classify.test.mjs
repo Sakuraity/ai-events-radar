@@ -81,7 +81,7 @@ test("duration prefers hours and keeps an end time that crosses midnight", () =>
 
 test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai", () => {
   const grouped = groupEvents(data.events, NOW);
-  assert.deepEqual(
+    assert.deepEqual(
     grouped.upcoming.map((event) => event.id),
     [
     "figma-weave-office-hours",
@@ -148,7 +148,9 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "swan-office-hours-ai-native-gtm-2026-12",
     "manifest-aeo-system-dtc-claude",
     "gtm-full-throttle-aeo-roundtable-2026-12",
+    "grok-bot-grok-build-live-demo-nairobi",
     "personize-more-pipeline-less-budget-b2b-ai",
+    "marklo-ai-powered-marketing-team-2027-playbook",
     "heygen-trust-at-scale-panel",
     "build-with-ai-club-voice-note-into-six-posts",
     "fresh-egg-principles-of-good-geo",
@@ -160,26 +162,37 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "rysing-build-a-personal-brand-so-ai-cannot-replace-you",
     "agentic-gtm-engine-round-3",
     "hubspot-aeo-office-hours-lessons-2026",
+    "thrivestack-ai-search-revenue-channel",
+    "manus-marketing-webathon-2026-12",
+    "make-it-obvious-aeo-lunch-learn-us",
     "runway-catalog-to-campaigns-webinar",
     "meet-manus-2-french-online",
     "dataxgrowth-building-an-ai-workflow-live",
     "synter-tnt-growth-ai-agents-digital-marketing",
     "mito-make-a-month-of-content-in-60-minutes",
     "n8n-mumbai-agents-edition-online",
+    "n8n-manila-online-workshop-2026-12",
     "buildclub-ai-upgrade-small-business",
     "tenacious-marketing-recommended-by-ai-2026-12",
     "lovable-tabby-builder-series-2026-12",
     "codify-your-brand-ai-builders-israel",
+    "intera-lovable-build-your-resolution",
+    "lovable-build-your-best-year-virtual-buildathon",
+    "designlab-figma-ai-brand-marketing",
+    "hubspot-aeo-office-hours-2027-01",
     "build-your-personal-brand-with-ai",
+    "brandification-brand-consistency-ai-workshop",
+    "ai-seo-geo-online-summit-2027-01",
+    "launchpad-magic-in-between-brand-story"
   ],
   );
-  assert.deepEqual(
+    assert.deepEqual(
     grouped.past.map((event) => event.id),
     [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "gamma-from-connector-to-system-chatgpt",
     "how-much-of-your-next-product-launch-can-ai-handle",
-    "create-your-ai-growth-brief",
+    "create-your-ai-growth-brief"
   ],
   );
 });
@@ -204,16 +217,16 @@ test("topic selection keeps vocabulary order and drops unknown values", () => {
 });
 
 test("topic counts use the fixed vocabulary", () => {
-  assert.deepEqual(countByTopic(data.events), {
-    "内容策略": 17,
-    "社媒运营": 9,
-    "个人品牌": 7,
-    "品牌叙事": 19,
-    "增长与 GTM": 20,
-    "AI 搜索可见度": 22,
-    "AI 工作流与智能体": 39,
-    "销售获客": 10,
-    "视觉与视频制作": 12
+    assert.deepEqual(countByTopic(data.events), {
+      "内容策略": 19,
+      "社媒运营": 9,
+      "个人品牌": 7,
+      "品牌叙事": 22,
+      "增长与 GTM": 22,
+      "AI 搜索可见度": 26,
+      "AI 工作流与智能体": 47,
+      "销售获客": 10,
+      "视觉与视频制作": 14
   });
 });
 
@@ -234,7 +247,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 91);
+  assert.equal(ids(base).length, 104);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -249,15 +262,17 @@ test("content topic filter is any-match and combines with the other filters", ()
     "gamma-live-logline-to-greenlight",
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
+    "hubspot-aeo-office-hours-2027-01",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "livestorm-be-the-answer-b2b-ai-search",
     "manus-hat-tip-linkedin-posts-into-pipeline",
+    "manus-marketing-webathon-2026-12",
     "manus-one-idea-multi-platform-content",
     "mito-make-a-month-of-content-in-60-minutes",
     "sej-live-2026-12-ai-search-strategy",
     "stand-out-on-linkedin-personal-branding-ai",
     "unitedads-geo-source-in-ai-answers",
-    "wellows-s4-make-ai-quote-you",
+    "wellows-s4-make-ai-quote-you"
   ]);
   assert.deepEqual(ids({ ...base, when: "upcoming", price: "free", topics: ["内容策略", "社媒运营"] }), [
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -266,15 +281,17 @@ test("content topic filter is any-match and combines with the other filters", ()
     "gamma-live-logline-to-greenlight",
     "go-to-market-in-the-ai-era",
     "heygen-trust-at-scale-panel",
+    "hubspot-aeo-office-hours-2027-01",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "livestorm-be-the-answer-b2b-ai-search",
     "manus-hat-tip-linkedin-posts-into-pipeline",
+    "manus-marketing-webathon-2026-12",
     "manus-one-idea-multi-platform-content",
     "mito-make-a-month-of-content-in-60-minutes",
     "sej-live-2026-12-ai-search-strategy",
     "stand-out-on-linkedin-personal-branding-ai",
     "unitedads-geo-source-in-ai-answers",
-    "wellows-s4-make-ai-quote-you",
+    "wellows-s4-make-ai-quote-you"
   ]);
   assert.deepEqual(ids({ ...base, topics: ["内容策略"], q: "wellows" }), ["wellows-s4-make-ai-quote-you"]);
   assert.deepEqual(ids({ ...base, topics: ["视觉与视频制作"], format: "Office Hours" }), [
@@ -290,6 +307,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     .sort();
   assert.deepEqual(awake, [
     "a-mini-masterclass-for-brands-using-ai-for-content",
+    "brandification-brand-consistency-ai-workshop",
     "build-with-ai-club-articles-ai-will-quote",
     "build-with-ai-club-voice-note-into-six-posts",
     "build-with-ai-club-website-visitors-into-leads",
@@ -299,15 +317,20 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "gumloop-how-gumloop-uses-gumloop-sales",
     "heygen-bootcamp-2026",
     "how-much-of-your-next-product-launch-can-ai-handle",
+    "intera-lovable-build-your-resolution",
+    "launchpad-magic-in-between-brand-story",
     "learn-with-manus-ai-powered-presentations",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "livestorm-be-the-answer-b2b-ai-search",
+    "lovable-build-your-best-year-virtual-buildathon",
     "lovable-tabby-builder-series-2026-12",
     "lovable-virtual-office-hours-taipei-2026-12",
+    "manus-marketing-webathon-2026-12",
     "manus-run-your-business-workshop",
     "meet-manus-2-dubai-online",
     "n8n-automatic-lunch-ep0-nod",
     "n8n-kanpur-online-meetup-series",
+    "n8n-manila-online-workshop-2026-12",
     "n8n-mumbai-agents-edition-online",
     "narratist-explain-your-business-in-one-sentence",
     "notion-labs-uae-online",
@@ -317,9 +340,10 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "strawberry-build-ai-sales-agents-live",
     "swan-office-hours-ai-native-gtm-2026-12",
     "tenacious-marketing-recommended-by-ai-2026-12",
+    "thrivestack-ai-search-revenue-channel",
     "uk-business-academy-distinctiveness-in-ai-search",
     "unitedads-geo-source-in-ai-answers",
     "waca-genspark-now-vol16",
-    "why-geo-why-now",
+    "why-geo-why-now"
   ]);
 });

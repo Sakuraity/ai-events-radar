@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-11T12:00:00+08:00",
+  "last_updated": "2026-12-14T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -379,7 +379,7 @@
           "end": "2026-12-04T01:00:00+08:00",
           "duration_minutes": 60,
           "date": "2026-12-04",
-          "label": "What's new in Figma Weave",
+          "label": "已结束 · What's new in Figma Weave",
           "url": null
         }
       ],
@@ -428,6 +428,16 @@
           "type": "other",
           "label": "YouTube 频道",
           "url": "https://www.youtube.com/figmaweave"
+        },
+        {
+          "type": "replay",
+          "label": "12/4 回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Ztj2D7Zwe9A"
+        },
+        {
+          "type": "replay",
+          "label": "Localize a campaign for new markets 回放（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Dnb2xXVI2H8"
         }
       ],
       "price": {
@@ -438,17 +448,17 @@
       },
       "replay": {
         "channel": "YouTube（Figma Weave 频道）",
-        "status": "awaiting_replay",
-        "url": null
+        "status": "replay_available",
+        "url": "https://www.youtube.com/watch?v=Ztj2D7Zwe9A"
       },
       "tags": [
         "aigc"
       ],
-      "notes": "开始时间与原表一致（美东 11:00，对应上海次日 00:00），每场 1 小时。11/13、11/20、11/27 三场回放都已在 YouTube 公开。Luma 日历已归档。11/27 场页面主持写 Kim Köhler（Creative Workflow Advocate, Figma Weave）。12/4「What's new」暂未找到新报名页。",
+      "notes": "开始时间为美东周四 11:00，对应上海周五 00:00，每场 1 小时。四场回放都已在 YouTube 公开；之后还有一场「Localize a campaign for new markets」也公开了录像。官方说每周四一场，排期写在 Luma 日历，但日历目前没有列出未来场次。11/27 场页面主持写 Kim Köhler（Creative Workflow Advocate, Figma Weave）。",
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-14T12:00:00+08:00",
       "topics": [
         "视觉与视频制作",
         "AI 工作流与智能体"
@@ -2670,7 +2680,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -2678,11 +2688,11 @@
         "visibility",
         "workshop"
       ],
-      "notes": "美西时间 12/8 4:00–5:30 PM。Luma 单场票 50 美元；课程页另写 drop-in 为 100 美元且含该场录像，活动页未写公开回放。",
+      "notes": "美西时间 12/8 4:00–5:30 PM。Luma 单场票 50 美元；课程页另写 drop-in 为 100 美元且含该场录像，活动页未写公开回放。 已结束；录像只放在付费课程里，没有公开回放。",
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-10T12:00:00+08:00",
+      "last_updated": "2026-12-14T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "内容策略"
@@ -4544,6 +4554,11 @@
           "type": "host",
           "label": "OpenAI Forum 活动",
           "url": "https://forum.openai.com/public/events"
+        },
+        {
+          "type": "replay",
+          "label": "回放页（OpenAI Forum）",
+          "url": "https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10"
         }
       ],
       "price": {
@@ -4553,16 +4568,16 @@
         "note": "仅限 OpenAI Forum 会员"
       },
       "replay": {
-        "channel": "OpenAI Forum（往期直播多有回放页）",
-        "status": "awaiting_replay",
-        "url": null
+        "channel": "OpenAI Forum",
+        "status": "replay_available",
+        "url": "https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10"
       },
       "tags": [
         "gtm"
       ],
-      "notes": "上海白天时段（日本 12:15–13:00）。日语场，偏企业 AI 落地经验和 FDE 职业分享。",
+      "notes": "上海白天时段（日本 12:15–13:00）。日语场，偏企业 AI 落地经验和 FDE 职业分享。 回放页已上线，页面提示加入 OpenAI Forum 后观看。",
       "missing": [],
-      "last_updated": "2026-12-10T12:00:00+08:00",
+      "last_updated": "2026-12-14T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -5042,19 +5057,19 @@
         "note": null
       },
       "replay": {
-        "channel": "报名者会后收到回放",
-        "status": "upcoming",
+        "channel": "报名者可见",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
         "gtm",
         "visibility"
       ],
-      "notes": "欧洲中部时间 12/11 11:00。页面写明来不了也可以报名，会后发回放。主办方是 webinar 工具公司，内容带自家产品数据。上海傍晚可直播。Sara Galego 和 Bri Herdhiana 的头衔页面未写。",
+      "notes": "欧洲中部时间 12/11 11:00。页面写明来不了也可以报名，会后发回放。主办方是 webinar 工具公司，内容带自家产品数据。已结束，回放只发给报名者，报名者可见。Sara Galego 和 Bri Herdhiana 的头衔页面未写。",
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-12-07T12:00:00+08:00",
+      "last_updated": "2026-12-14T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "社媒运营"
@@ -6084,6 +6099,764 @@
       ],
       "last_updated": "2026-12-11T12:00:00+08:00",
       "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "manus-marketing-webathon-2026-12",
+      "title": "The Manus marketing webathon: A hands-on workshop in marketing",
+      "summary": "Manus 官方社区的节日营销实操工作坊：拿一份营销需求，在 Manus 里做出整套活动物料，从发布帖、视频广告到线下促销物料和最后的复盘报告。前 45 分钟讲解演示和技巧，接着 30 分钟给自己的品牌改一版草稿，最后 20 分钟现场展示点评，评出前三名，最多送 2 万 Manus credits。现场提供临时 Manus Pro 权限和额度，开场时把提示词和用例文档放到 Learn With Manus 网站。",
+      "host": "Manus Community",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-17T20:00:00+08:00",
+          "end": "2026-12-17T22:00:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://luma.com/manus-aizm"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/manus-aizm"
+        },
+        {
+          "type": "host",
+          "label": "Manus Community 日历",
+          "url": "https://luma.com/manuscommunity"
+        },
+        {
+          "type": "other",
+          "label": "Learn With Manus 资料页",
+          "url": "https://webinar.manus.im/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "content",
+        "workshop"
+      ],
+      "notes": "精选。页面写明不发录像，只能现场参加。上海晚上可直播。英语。主讲人页面没写。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "内容策略",
+        "AI 工作流与智能体",
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "n8n-manila-online-workshop-2026-12",
+      "title": "n8n Online Workshop · Manila · End 2026 Smarter: Discover Automation with n8n",
+      "summary": "n8n 社区马尼拉站的线上入门工作坊，面向学生、自由职业者、职场人和小企业主，不需要编程背景。讲自动化的基本概念和真实例子，以及怎样用 n8n 连接各种应用、减少重复工作。",
+      "host": "n8n Community Events",
+      "speakers": [
+        {
+          "name": "Carmela De Leon",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-20T16:00:00+08:00",
+          "end": "2026-12-20T19:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2026-12-20",
+          "label": null,
+          "url": "https://luma.com/n8n-carmeladl1220"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/n8n-carmeladl1220"
+        },
+        {
+          "type": "host",
+          "label": "n8n 社区活动日历",
+          "url": "https://luma.com/n8n-events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "workshop"
+      ],
+      "notes": "上海下午可直播。页面没提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "grok-bot-grok-build-live-demo-nairobi",
+      "title": "Grok Bot × Grok Build Live Demo · Nairobi (Virtual)",
+      "summary": "Build Kenya（SpaceXSI 社区）年底的线上场。印度开发者 Srijan Paul 现场演示从点子到应用：先用 Grok Bot 调研一个想法、整理成需求，再在 Grok Build 里把它做成一个社区或活动管理工具，最后开放问答。面向工程师、学生和创始人。",
+      "host": "Build Kenya（SpaceXSI Community）",
+      "speakers": [
+        {
+          "name": "Srijan Paul",
+          "title": null
+        }
+      ],
+      "format": "Live Demo",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-16T01:00:00+08:00",
+          "end": "2026-12-16T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-16",
+          "label": null,
+          "url": "https://luma.com/spacexsi-knis"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/spacexsi-knis"
+        },
+        {
+          "type": "host",
+          "label": "Cursor 社区活动页",
+          "url": "https://cursor.com/community"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "workshop"
+      ],
+      "notes": "列在 Cursor 社区活动页。睡眠时段。页面没提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "marklo-ai-powered-marketing-team-2027-playbook",
+      "title": "The AI-Powered Marketing Team: Your 2027 Playbook",
+      "summary": "Marklo 面向消费品牌的免费月度大师课第一期，30 分钟。讲怎样把 ChatGPT、Claude 和专门工具组合进营销流程，把现有业务数据变成收入机会，从活动想法更快走到执行，哪些营销工作该自动化、哪些要留给人，以及怎样排 2027 年的 AI 落地路线。报名者会后收到一份 2027 AI 营销手册和录像。",
+      "host": "Marklo",
+      "speakers": [
+        {
+          "name": "Jessica Herrin",
+          "title": "CEO, Marklo；Stella & Dot 创始人"
+        }
+      ],
+      "format": "Masterclass",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-16T02:00:00+08:00",
+          "end": "2026-12-16T02:30:00+08:00",
+          "duration_minutes": 30,
+          "date": "2026-12-16",
+          "label": null,
+          "url": "https://luma.com/cq8reuid"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/cq8reuid"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到录像",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm"
+      ],
+      "notes": "系列第一期，之后每月一期。主办方是营销 AI 产品公司。睡眠时段，适合看录像。",
+      "missing": [],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "thrivestack-ai-search-revenue-channel",
+      "title": "5 Steps to Make AI Search a Revenue Channel | Live Online Workshop",
+      "summary": "ThriveStack 创始人 Gururaj Pandurangi 和 Sagar Chouhan 带 SaaS 创始人和增长团队动手做：带一个买家会问的问题，现场配好 Claude，在 MoltMentions 里跑这个问题，看答案引用了哪些页面。讲把 AI 搜索变成收入渠道的五步：衡量可见度、找引用缺口、在有追踪的前提下把流量和收入连起来、自动化检查、定目标。每人带走一个要查或要改的点和一份五步清单。",
+      "host": "ThriveStack",
+      "speakers": [
+        {
+          "name": "Gururaj Pandurangi",
+          "title": "Founder, ThriveStack"
+        },
+        {
+          "name": "Sagar Chouhan",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-17T17:30:00+08:00",
+          "end": "2026-12-17T20:30:00+08:00",
+          "duration_minutes": 180,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://luma.com/6py8zlah"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/6py8zlah"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "visibility",
+        "workshop"
+      ],
+      "notes": "精选。上海傍晚到晚上可直播。需要提前登录 Claude。主办方是 SaaS 增长工具公司，现场用自家产品。页面没提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "make-it-obvious-aeo-lunch-learn-us",
+      "title": "AEO Lunch & Learn: Get Your Tech Company Discovered in AI Search | US Edition",
+      "summary": "Make It Obvious 联合创始人 Surya Ganesan（前 Hamming AI 的 GEO 负责人）讲 AEO 入门：AI 搜索怎样发现、引用和推荐公司，怎样查自己的可见度和替你出现的竞品，网站、内容和第三方渠道各改什么，怎样衡量可见度和有效询盘。用一个完整例子走一遍，最后问答。面向美国 B2B SaaS、AI 和开发者工具公司，参会者会后拿到一份免费 AEO 评估。",
+      "host": "Make It Obvious",
+      "speakers": [
+        {
+          "name": "Surya Ganesan",
+          "title": "Co-founder, Make It Obvious"
+        },
+        {
+          "name": "Preet Patel",
+          "title": "Co-founder, Make It Obvious"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-18T01:00:00+08:00",
+          "end": "2026-12-18T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://luma.com/jm8en86d"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/jm8en86d"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "visibility"
+      ],
+      "notes": "面向美国公司的场次。睡眠时段。页面没提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度"
+      ]
+    },
+    {
+      "id": "ai-seo-geo-online-summit-2027-01",
+      "title": "AI SEO & GEO Online Summit | January 27, 2027",
+      "summary": "AI SEO 顾问 Chris Raulf 主办的两小时线上小型峰会，三节分享各带问答。Vishal Mahida 讲怎样向客户卖 GEO、客户真正期待什么、怎样定预期；Grace Leung 现场演示怎样用 AI 智能体和 skills 做调研、内容规划和容易被 AI 引用的素材，以及缺了好输入时会卡在哪；第三节由 Kate Marshall 主讲。主办方写明不推销，来不了也可以报名，会后发回放链接。",
+      "host": "Chris Raulf",
+      "speakers": [
+        {
+          "name": "Chris Raulf",
+          "title": "AI SEO Expert"
+        },
+        {
+          "name": "Vishal Mahida",
+          "title": null
+        },
+        {
+          "name": "Grace Leung",
+          "title": null
+        },
+        {
+          "name": "Kate Marshall",
+          "title": null
+        }
+      ],
+      "format": "Online Summit",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-28T00:00:00+08:00",
+          "end": "2027-01-28T02:00:00+08:00",
+          "duration_minutes": 120,
+          "date": "2027-01-28",
+          "label": null,
+          "url": "https://www.eventbrite.com/e/ai-seo-geo-online-summit-january-27-2027-tickets-2004774713134"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页（Eventbrite）",
+          "url": "https://www.eventbrite.com/e/ai-seo-geo-online-summit-january-27-2027-tickets-2004774713134"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到回放链接",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "visibility"
+      ],
+      "notes": "每季度一期。美国山地时间 1/27 9:00–11:00，上海睡眠时段，适合看回放。",
+      "missing": [
+        "speakers.title",
+        "platform"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "hubspot-aeo-office-hours-2027-01",
+      "title": "HubSpot AEO Office Hours: Build Your 2027 AEO Plan / Start 2027 Strong",
+      "summary": "HubSpot AEO Office Hours 的 1 月两期。1/13 讲怎样把 2026 年的经验变成 2027 年的 AEO 计划：找出最重要的发现类和品牌类提示词、建立可见度基线、用 HubSpot AEO 的建议排内容优先级、为可见度、引用、线索和业务影响定目标。1/20 讲头 90 天的行动：设好 AEO 追踪、挑提示词和 AI 引擎、把真实客户问题做成文章和视频、追踪发布的链接有没有被 AI 引用，建立每月复盘。",
+      "host": "HubSpot Academy & Community Programs",
+      "speakers": null,
+      "format": "Office Hours",
+      "platform": "HubSpot 社区活动平台",
+      "schedule": [
+        {
+          "start": "2027-01-14T03:00:00+08:00",
+          "end": "2027-01-14T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-14",
+          "label": "Build Your 2027 AEO Plan: What to Prioritize and Measure",
+          "url": "https://events.hubspot.com/events/313069"
+        },
+        {
+          "start": "2027-01-21T03:00:00+08:00",
+          "end": "2027-01-21T04:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-21",
+          "label": "Start 2027 Strong: Your First 90 Days of AEO Action",
+          "url": "https://events.hubspot.com/events/313067"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "1/13 活动页",
+          "url": "https://events.hubspot.com/events/313069"
+        },
+        {
+          "type": "event",
+          "label": "1/20 活动页",
+          "url": "https://events.hubspot.com/events/313067"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "content",
+        "visibility"
+      ],
+      "notes": "美东 1/13、1/20 14:00。页面没写主讲人，也没写是否有录像。睡眠时段。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "lovable-build-your-best-year-virtual-buildathon",
+      "title": "Build Your Best Year: Virtual Lovable Buildathon",
+      "summary": "Lovable 社区的三小时线上动手课：挑一个 2027 年的想法，用 Lovable 做出第一个能用的版本，不需要会写代码。六个可选题目：愿景板、年度仪表盘、职业路线图、冒险清单、年度回顾、十二个月的回忆。没有想法的话现场一起挑模板。",
+      "host": "Amy Anand（Lovable Community）",
+      "speakers": [
+        {
+          "name": "Amy Anand",
+          "title": "AI at Microsoft"
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-09T23:00:00+08:00",
+          "end": "2027-01-10T02:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-09",
+          "label": null,
+          "url": "https://luma.com/07atql8r"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/07atql8r"
+        },
+        {
+          "type": "host",
+          "label": "Lovable Community Hub",
+          "url": "https://community.lovable.app/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "workshop"
+      ],
+      "notes": "列在 Lovable Community Hub。上海深夜开场，后半段在睡眠时段。页面没提回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "designlab-figma-ai-brand-marketing",
+      "title": "Figma AI for Brand & Marketing",
+      "summary": "Designlab 的两节直播工作坊：从一份需求出发，先给 Figma 智能体设好品牌规则，再用 Figma Weave、Buzz 和 Slides 做出活动主视觉、本地化社媒套图和提案演示，最后把一次临时改需求推到所有物料里。可以带自己的品牌，也可以用提供的品牌。",
+      "host": "Designlab",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-12T01:00:00+08:00",
+          "end": "2027-01-12T04:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-12",
+          "label": "Session 1",
+          "url": "https://www.eventbrite.com/e/figma-ai-for-brand-marketing-tickets-2005963462716"
+        },
+        {
+          "start": "2027-01-14T01:00:00+08:00",
+          "end": "2027-01-14T04:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-14",
+          "label": "Session 2",
+          "url": null
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页（Eventbrite）",
+          "url": "https://www.eventbrite.com/e/figma-ai-for-brand-marketing-tickets-2005963462716"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 399,
+        "currency": "USD",
+        "note": "399–549 美元"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "付费。美东 1/11、1/13 12:00–15:00，两节都在上海睡眠时段。",
+      "missing": [
+        "speakers",
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "视觉与视频制作",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "intera-lovable-build-your-resolution",
+      "title": "Build Your Resolution: Your New Era, by Intera × Lovable",
+      "summary": "Intera 和 Lovable 合办的线上搭建课：把新年目标做成一个能用的应用，三个方向可选：习惯打卡、健身互助、存钱挑战。先在小组讨论室里理清想法，再在引导下用 Lovable 动手做，最后分享成果；2 月还有一次回访。不需要编程经验，需提前注册免费 Lovable 账号。",
+      "host": "Intera",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2027-01-09T21:00:00+08:00",
+          "end": "2027-01-10T00:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-09",
+          "label": null,
+          "url": "https://luma.com/mav14xwz"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/mav14xwz"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 5,
+        "currency": "EUR",
+        "note": "早鸟 5 欧元，之后 10 欧元，限 50 人"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "workshop"
+      ],
+      "notes": "付费。上海晚上可直播。Luma 时间为 3 小时，简介写两小时。页面没提回放。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "launchpad-magic-in-between-brand-story",
+      "title": "The Magic In Between: A Live Workshop to Write the Brand Story AI Can’t Write for You",
+      "summary": "新加坡 The Launchpad Group 的线上大师课。人人都用同样的 AI 工具，产出越来越像；讲者用四步框架带大家现场写出自己的品牌故事，讲品牌的两半、为什么先从故事和策略开始，写完可以直接放进 AI 工具、官网和自我介绍里用。",
+      "host": "The Launchpad Group",
+      "speakers": [
+        {
+          "name": "Priyanka Beswal",
+          "title": "Founder, More Than Studios"
+        }
+      ],
+      "format": "Masterclass",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2027-01-28T12:00:00+08:00",
+          "end": null,
+          "duration_minutes": null,
+          "date": "2027-01-28",
+          "label": null,
+          "url": "https://thelaunchpad.group/product/28-01-the-magic-in-between-a-live-workshop-to-write-the-brand-story-ai-cant-write-for-you/"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://thelaunchpad.group/product/28-01-the-magic-in-between-a-live-workshop-to-write-the-brand-story-ai-cant-write-for-you/"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 88,
+        "currency": "SGD",
+        "note": "会员免费"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "workshop"
+      ],
+      "notes": "付费（非会员 88 新加坡元）。上海中午可直播。页面没写结束时间和回放。",
+      "missing": [
+        "schedule.end",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "brandification-brand-consistency-ai-workshop",
+      "title": "Brand Consistency AI Workshop: Your Brand, Powered by AI",
+      "summary": "德国品牌管理公司 Brandification 的免费半天线上工作坊，面向企业高管、CMO 和品牌经理：用 AI 系统地分析品牌触点，找出不一致的地方，让品牌一致性可以衡量，附具体用例，最后给团队拟一份初步路线图。每期 10–12 人，英语场。",
+      "host": "Brandification",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-21T16:00:00+08:00",
+          "end": "2027-01-21T19:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-21",
+          "label": null,
+          "url": "https://brandification.com/en/brand-consistency-ai-workshop/"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://brandification.com/en/brand-consistency-ai-workshop/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "每期 10–12 人"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "workshop"
+      ],
+      "notes": "上海下午可直播。小班，页面没提回放。主办方做品牌管理咨询和软件。",
+      "missing": [
+        "speakers",
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "topics": [
+        "品牌叙事",
         "AI 工作流与智能体"
       ]
     }

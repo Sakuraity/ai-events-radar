@@ -8,13 +8,13 @@ test("pickTeaserInsights returns one card from each of three themes", () => {
   const picked = pickTeaserInsights(notes, 3);
   assert.equal(picked.length, 3);
   assert.equal(new Set(picked.map((item) => item.theme_id)).size, 3);
-  // Newest theme reps first (2026-12-07 gtm + ai-app-education cards), then theme order for ties.
+  // Newest theme reps first (2026-12-14 ai-visibility / gtm / ai-app-education), then theme order for ties.
   assert.deepEqual(
     picked.map((item) => item.theme_id),
     [
+      "ai-visibility",
       "gtm",
       "ai-app-education",
-      "brand-voice",
     ],
   );
 });
@@ -28,19 +28,25 @@ test("fresh marks stay hidden when every card shares the same updated date", () 
   const root = {
     dataset: { freshBaseline: notesFreshBaseline(notes) },
   };
-  const cards = notes.insights.slice(0, 3).map((insight) => {
-    const mark = { hidden: true };
-    const dateEl = { classList: { add() {}, remove() {} } };
-    return {
-      dataset: { updated: insight.updated },
-      querySelector(sel) {
-        if (sel === "[data-fresh-mark]") return mark;
-        if (sel === ".note-updated") return dateEl;
-        return null;
-      },
-      _mark: mark,
-    };
-  });
+  const sharedUpdated = notes.insights.find((insight) =>
+    notes.insights.filter((other) => other.updated === insight.updated).length >= 3,
+  ).updated;
+  const cards = notes.insights
+    .filter((insight) => insight.updated === sharedUpdated)
+    .slice(0, 3)
+    .map((insight) => {
+      const mark = { hidden: true };
+      const dateEl = { classList: { add() {}, remove() {} } };
+      return {
+        dataset: { updated: insight.updated },
+        querySelector(sel) {
+          if (sel === "[data-fresh-mark]") return mark;
+          if (sel === ".note-updated") return dateEl;
+          return null;
+        },
+        _mark: mark,
+      };
+    });
   applyFreshMarks(root, cards, Date.parse("2026-11-29T20:00:00+08:00"));
   assert.ok(cards.every((card) => card._mark.hidden));
 });

@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-10T12:00:00+08:00",
+  "updated_at": "2026-12-14T12:00:00+08:00",
   "intro": "按主题记我从这些海外线上活动里看到的关键洞察。每张卡会随新活动更新，改动记在卡片的更新记录里。依据都链到具体活动或公开页面，标低置信的是我的猜测。",
   "sample": {
-    "event_count": 91,
-    "session_count": 120,
+    "event_count": 104,
+    "session_count": 135,
     "source": "data/events.json"
   },
   "themes": [
@@ -14,7 +14,8 @@
       "watch": "品牌怎么进 AI 的回答里，这个领域的打法、归属和衡量往哪走。",
       "open_questions": [
         "GEO 这个名字什么时候会定下来，跟着谁定？",
-        "AI 可见度的预算最后归 SEO、公关还是品牌？"
+        "AI 可见度的预算最后归 SEO、公关还是品牌？",
+        "AEO 课开始讲定目标和连收入，会不会出现大家都认的一套指标？"
       ]
     },
     {
@@ -40,7 +41,7 @@
       "watch": "Manus 这类 AI 应用和模型、创作工具，怎么做课程、社区和教学。",
       "open_questions": [
         "Manus Fellow、Claude Community Leader 这类身份，之后会不会配统一课件和考核？",
-        "不发录像、只送额度的现场课，留下来的人会不会比看录像的多？",
+        "不给报名者录像的现场课，录像一般隔多久变成公开视频？",
         "比赛换来的作品，会不会被产品拿去当自己的教学案例？"
       ]
     },
@@ -113,7 +114,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "prweek-unicepta-prs-seat-at-the-geo-table",
@@ -138,6 +139,18 @@
           "title": "GEO for B2B SaaS: What's working now",
           "url": "https://www.kiwisaas.com/events/geo-for-b2b-saas-whats-working-now",
           "fact": "内容含如何补上 AI 搜索的归因缺口"
+        },
+        {
+          "event_id": "hubspot-aeo-office-hours-2027-01",
+          "title": "HubSpot AEO Office Hours（2027 年 1 月）",
+          "url": "https://events.hubspot.com/events/313069",
+          "fact": "1/13 那期讲怎样给可见度、引用、线索和业务影响定目标。"
+        },
+        {
+          "event_id": "thrivestack-ai-search-revenue-channel",
+          "title": "5 Steps to Make AI Search a Revenue Channel",
+          "url": "https://luma.com/6py8zlah",
+          "fact": "五步里有一步是在有追踪的前提下，把 AI 搜索带来的流量和收入连起来。"
         }
       ],
       "next": "看招聘职位和课程标题里，AI 可见度是挂在 SEO、公关还是品牌下面。",
@@ -145,6 +158,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：1 月的 AEO 课开始讲定目标、连收入。判断不变。"
         }
       ]
     },
@@ -157,7 +174,7 @@
       "confidence": "高",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "tenacious-marketing-recommended-by-ai-2026-12",
@@ -182,6 +199,12 @@
           "title": "How to make your company a source in AI answers",
           "url": "https://unitedads.com/services/training/geo",
           "fact": "德国机构课程页使用 GEO"
+        },
+        {
+          "event_id": null,
+          "title": "AEO, GEO, AI SEO... What Actually Works（Contrast）",
+          "url": "https://watch.getcontrast.io/register/ai-seo",
+          "fact": "标题把 AEO、GEO、AI SEO 三个词并列，正文写 whichever acronym you use。"
         }
       ],
       "next": "如果几个月后新活动标题都用回同一个词，就把这张卡改成「名字定了」。",
@@ -189,6 +212,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：又一场直播把三个名字并列放进标题。判断不变。"
         }
       ]
     },
@@ -201,7 +228,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "geo-for-b2b-saas-whats-working-now",
@@ -226,6 +253,12 @@
           "title": "Wellows Pricing",
           "url": "https://wellows.com/pricing/",
           "fact": "各档套餐都含 outreach 和 pitches 功能"
+        },
+        {
+          "event_id": "ai-seo-geo-online-summit-2027-01",
+          "title": "AI SEO & GEO Online Summit",
+          "url": "https://www.eventbrite.com/e/ai-seo-geo-online-summit-january-27-2027-tickets-2004774713134",
+          "fact": "第一节专讲怎样把 GEO 卖给客户、客户真正期待什么。"
         }
       ],
       "next": "看有没有 GEO 工具靠纯软件留住客户，或者代理商反过来推出自有软件。",
@@ -233,6 +266,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：1 月的 GEO 线上峰会第一节讲怎么把 GEO 卖给客户。判断不变。"
         }
       ]
     },
@@ -339,7 +376,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "agentic-gtm-engine-round-3",
@@ -364,6 +401,18 @@
           "title": "How Much of Your Next Product Launch Can AI Actually Handle?",
           "url": "https://luma.com/a0sfrkgz",
           "fact": "免费但需审批"
+        },
+        {
+          "event_id": "thrivestack-ai-search-revenue-channel",
+          "title": "5 Steps to Make AI Search a Revenue Channel",
+          "url": "https://luma.com/6py8zlah",
+          "fact": "免费需审批，必填公司名、公司网址和职位，还要选是否同意会后发结果并跟进。"
+        },
+        {
+          "event_id": "make-it-obvious-aeo-lunch-learn-us",
+          "title": "AEO Lunch & Learn | US Edition",
+          "url": "https://luma.com/jm8en86d",
+          "fact": "需审批，只面向美国科技公司，参会者会后拿到一份免费 AEO 评估。"
         }
       ],
       "next": "如果审批几乎全过、会后也没有销售跟进，这张卡就降级。",
@@ -371,6 +420,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：两场 AEO 工作坊把审批、会后评估和跟进直接写进报名页。判断不变。"
         }
       ]
     },
@@ -579,7 +632,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-30",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "build-with-ai-club-website-visitors-into-leads",
@@ -616,6 +669,24 @@
           "title": "Genspark Genius Program",
           "url": "https://www.genspark.ai/genius/",
           "fact": "招募本地社区负责人，提供免费 Plus 套餐、额度和办活动补贴，预计每月投入 10 到 20 小时"
+        },
+        {
+          "event_id": "grok-bot-grok-build-live-demo-nairobi",
+          "title": "Grok Bot × Grok Build Live Demo · Nairobi (Virtual)",
+          "url": "https://luma.com/spacexsi-knis",
+          "fact": "列在 Cursor 社区页，由肯尼亚的社区组织者办，请一位印度开发者做线上演示。"
+        },
+        {
+          "event_id": "n8n-manila-online-workshop-2026-12",
+          "title": "n8n Online Workshop · Manila",
+          "url": "https://luma.com/n8n-carmeladl1220",
+          "fact": "n8n 社区日历上的马尼拉线上入门课，由社区成员主讲。"
+        },
+        {
+          "event_id": "lovable-build-your-best-year-virtual-buildathon",
+          "title": "Build Your Best Year: Virtual Lovable Buildathon",
+          "url": "https://luma.com/07atql8r",
+          "fact": "Lovable Community Hub 上由社区成员开的线上搭建课。"
         }
       ],
       "next": "看社区领袖名单是否在变长，厂商会不会给他们统一课件。",
@@ -627,6 +698,10 @@
         {
           "date": "2026-11-30",
           "change": "补依据：n8n 大使主持的线上场、Genspark Genius 计划。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：Lovable、n8n、Cursor 社区页上的线上课也多由社区成员来办。判断不变。"
         }
       ]
     },
@@ -851,7 +926,7 @@
       "confidence": "中",
       "status": "active",
       "first_seen": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "build-your-personal-brand-with-ai",
@@ -876,6 +951,12 @@
           "title": "AI for Growth Lab: Write Articles That ChatGPT and Google AI Will Quote",
           "url": "https://luma.com/build-n24z",
           "fact": "同一 12 周项目的第 6 场，单场 $50"
+        },
+        {
+          "event_id": "launchpad-magic-in-between-brand-story",
+          "title": "The Magic In Between（The Launchpad Group）",
+          "url": "https://thelaunchpad.group/product/28-01-the-magic-in-between-a-live-workshop-to-write-the-brand-story-ai-cant-write-for-you/",
+          "fact": "会员免费，非会员单场 88 新加坡元。"
         }
       ],
       "next": "如果几乎没人从单场转成会员，这个判断就不成立。",
@@ -883,6 +964,10 @@
         {
           "date": "2026-11-29",
           "change": "首版。从 11/29 的观察笔记里提炼。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：Launchpad 的品牌故事课会员免费、非会员单场收费。判断不变。"
         }
       ]
     },
@@ -927,13 +1012,13 @@
     {
       "id": "live-only-vs-recording",
       "theme_id": "ai-app-education",
-      "title": "产品直播有两种做法，发录像攒内容，或者不发录像让人现场上手",
-      "summary": "Gamma、HeyGen 鼓励来不了也报名、会后发录像；Manus 写明不发录像，现场给临时额度。",
-      "body": "Gamma 每场都写着来不了也报名，会后发录像，往期页面还有完整文字稿。HeyGen 的往期网络研讨会全部挂着回放。Manus 那场经营工作坊反过来，页面写明不发录像，现场给临时 Pro 权限和额度让人跟着做。我猜前一种在攒线索和内容库，后一种在赌现场做出东西的人更容易留下来。",
-      "confidence": "低",
-      "status": "watching",
+      "title": "产品现场课不给报名者录像，过几周再剪成公开视频",
+      "summary": "Manus 现场课写明不发录像，几周后却把剪好的旧课放上 YouTube；Gamma、HeyGen 会后就给。",
+      "body": "Manus 新一场营销工作坊又写明不发录像，现场给临时 Pro 权限，前三名送额度。可它这周在 YouTube 上传了两场旧课，一场是 9 月底的创始人讲解，一场是 Learn with Manus 工作坊，简介注明里面提到的额度只给当时在场的人。Gamma、HeyGen 则会后很快发录像。我猜不发录像只是对报名者说的，录像最后还是会变成公开内容。",
+      "confidence": "中",
+      "status": "active",
       "first_seen": "2026-11-30",
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "manus-run-your-business-workshop",
@@ -970,9 +1055,27 @@
           "title": "Meet Manus 2.0 | Dubai | Online",
           "url": "https://luma.com/16y1q9k0",
           "fact": "每位报名者送 8,000 credits，页面没提回放。"
+        },
+        {
+          "event_id": "manus-marketing-webathon-2026-12",
+          "title": "The Manus marketing webathon",
+          "url": "https://luma.com/manus-aizm",
+          "fact": "页面写明不发录像；现场提供临时 Pro 权限和额度，现场展示评出前三名，最多送 2 万 credits。"
+        },
+        {
+          "event_id": null,
+          "title": "How to Use Manus 2.0 for Research, Slides, and Websites（YouTube）",
+          "url": "https://www.youtube.com/watch?v=66ytfeRqpvk",
+          "fact": "12/9 上传的 Learn with Manus 工作坊完整录像，约 79 分钟，简介写明录像里提到的试用和额度只给当时在场的人。"
+        },
+        {
+          "event_id": null,
+          "title": "Why We Built Manus 2.0（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Cfsjad-UejU",
+          "fact": "9/30 的 Manus 2.0 创始人讲解，12/11 才上传到官方 YouTube。"
         }
       ],
-      "next": "看 Manus 之后的工作坊是否一直不发录像，以及别家有没有学这种只送额度、不给录像的做法。",
+      "next": "看 12/17 的 Manus 营销工作坊之后会不会也出现在 YouTube、隔多久；如果一直不出现，就改回两种做法并存。",
       "history": [
         {
           "date": "2026-11-30",
@@ -985,6 +1088,10 @@
         {
           "date": "2026-12-07",
           "change": "补依据：Gamma 会后很快发录像，Manus 迪拜线上场送额度、没提回放，两种做法继续并存。判断不变。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "改写：从「发录像和不发录像两种做法」改成「现场不给报名者录像，之后剪成公开视频」。依据是 Manus 这周上传了两场旧课录像。置信度从低调到中，状态从观察中改为 active。"
         }
       ]
     },
@@ -997,7 +1104,7 @@
       "confidence": "中",
       "status": "watching",
       "first_seen": "2026-11-30",
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": "gamma-live-gamma-5-december",
@@ -1034,6 +1141,18 @@
           "title": "Austin | Claude for Revenue & GTM",
           "url": "https://luma.com/claude-7yzp",
           "fact": "12/8 的线下场，按营收和 GTM 岗位开。"
+        },
+        {
+          "event_id": null,
+          "title": "Why Brands Put Products in AI Short Dramas（Higgsfield YouTube）",
+          "url": "https://www.youtube.com/watch?v=vSxrPMlJjeA",
+          "fact": "12/12 到 12/14 连发五条讲 AI 短剧的教程，包括品牌为什么把产品放进 AI 短剧、怎样把一部短剧做成系列、怎样卖下一集。"
+        },
+        {
+          "event_id": null,
+          "title": "Lovable Community Hub",
+          "url": "https://community.lovable.app/events",
+          "fact": "社区活动按人群开：信仰社群的建站课、给职业女性的十人小班、给产品经理的原型课。"
         }
       ],
       "next": "看接下来一个月新开的线上产品直播里，按行业或岗位命名的比例是继续上升，还是只出现在线下社区场。",
@@ -1045,6 +1164,10 @@
         {
           "date": "2026-12-07",
           "change": "补依据：Claude 社区这周的场次里出现按岗位命名的两场（线下）。仍是观察，因为这张卡讲的是线上直播。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：Higgsfield 一周内围绕 AI 短剧连发教程，Lovable 社区课按人群切。判断不变。"
         }
       ]
     },
@@ -1052,12 +1175,12 @@
       "id": "contests-as-teaching",
       "theme_id": "ai-app-education",
       "title": "AI 产品用有奖比赛让用户自己练出作品",
-      "summary": "Higgsfield 每周一题，Bolt、Lovable 也办过有奖赛，教学交给用户自己做。",
-      "body": "我这周翻了几个产品的官方入口，发现比起直播课，有几家更常放的是比赛。Higgsfield 每周一个命题，奖金池从 6 万额度涨到 10 万，参赛作品最近一期到了 814 件。Bolt 和 Lovable 也办过奖金比赛。我猜这是在用额度换用户作品，顺便当教学。",
-      "confidence": "低",
+      "summary": "Higgsfield 每周一题、奖金池涨到 30 万额度，Manus 工作坊也加了现场评比，教学交给用户自己做。",
+      "body": "比起直播课，有几家更常放的是比赛。Higgsfield 每周一个命题，奖金池从 6 万额度涨到这一期的 30 万，每期几百件作品。Manus 这周的营销工作坊也在最后评前三、送额度。Bolt 和 Lovable 办过奖金赛。我猜这是在用额度换用户作品，顺便当教学。",
+      "confidence": "中",
       "status": "watching",
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "evidence": [
         {
           "event_id": null,
@@ -1076,13 +1199,29 @@
           "title": "Lovable Updates & events 视频页",
           "url": "https://lovable.dev/videos/updates",
           "fact": "有「$10K Prize Hackathon」的开幕直播，和产品教程放在同一个频道。"
+        },
+        {
+          "event_id": null,
+          "title": "Higgsfield Contests · WCC#8",
+          "url": "https://higgsfield.ai/contests",
+          "fact": "WCC#8「Close Enough」开放到 12/16，奖金池 30 万 credits，已有 572 件作品；#7 是 10 万 credits、628 件。"
+        },
+        {
+          "event_id": "manus-marketing-webathon-2026-12",
+          "title": "The Manus marketing webathon",
+          "url": "https://luma.com/manus-aizm",
+          "fact": "最后 20 分钟现场展示参会者的作品，评出前三名，最多送 2 万 Manus credits。"
         }
       ],
-      "next": "看这些比赛的获奖作品，后面有没有被产品自己拿来当教学案例；如果参赛人数掉下去，这张卡就降级。",
+      "next": "看获奖作品后面有没有被产品拿去当教学案例；奖金池再涨或别家跟进就转成 active，参赛人数掉下去就降级。",
       "history": [
         {
           "date": "2026-12-07",
           "change": "首版。周一复盘时从 Higgsfield、Bolt、Lovable 的官方入口提炼，先标为观察中、低置信。"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "补依据：Higgsfield WCC#8 奖金池涨到 30 万额度，Manus 营销工作坊加了现场评比送额度。判断不变，置信度从低调到中。"
         }
       ]
     }

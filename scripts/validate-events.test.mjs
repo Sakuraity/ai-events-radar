@@ -22,8 +22,11 @@ import {
 } from "./validate-events.mjs";
 
 const SEED_TITLES = [
+  "5 Steps to Make AI Search a Revenue Channel | Live Online Workshop",
   "A Mini-Masterclass for Brands Using AI for Content",
+  "AEO Lunch & Learn: Get Your Tech Company Discovered in AI Search | US Edition",
   "AI Helps Everyone Argue Faster. Now What?（Fireside & Firefights: AI Edition）",
+  "AI SEO & GEO Online Summit | January 27, 2027",
   "AI Slop vs Brand Gold: Protecting What Makes Your Brand Unique",
   "AI for Brand Trust and Market Visibility",
   "AI for Growth Lab: Turn One Voice Note into Six Posts with AI",
@@ -33,7 +36,10 @@ const SEED_TITLES = [
   "Automatic Lunch Webinar - Ep 0 - Let's Lunch with Nod (OSS Personal n8n AI Agent Assistant)",
   "Be the Answer: Winning B2B AI Search with LinkedIn and Webinars",
   "Before You Build: Portability and Exit in AI Workflows",
+  "Brand Consistency AI Workshop: Your Brand, Powered by AI",
+  "Build Your Best Year: Virtual Lovable Buildathon",
   "Build Your Personal Brand With AI in One Hour",
+  "Build Your Resolution: Your New Era, by Intera × Lovable",
   "Build a personal brand so AI cannot replace you",
   "Build an AEO System for Your DTC Brand Using Claude",
   "Build with Lovable — Tabby x Lovable Builder Series",
@@ -52,6 +58,7 @@ const SEED_TITLES = [
   "Distinctiveness in AI search: How to stand out and get found",
   "Earn Authority, Win Visibility: GEO for Growing eCommerce Brands",
   "Every Workshops & All-Access Office Hours (December 2026)",
+  "Figma AI for Brand & Marketing",
   "Figma Weave Office Hours",
   "Free live webinar: Can you explain your business in one sentence?",
   "From AI Discovery to Checkout: The Agentic Commerce Playbook",
@@ -66,6 +73,7 @@ const SEED_TITLES = [
   "Get Ahead with ChatGPT Ads Using Prompt Data",
   "Get More Customers and Grow Revenue: Build Your AI Sales Agents Live",
   "Go-to-Market in the AI Era: How to Stand Out When Anyone Can Build",
+  "Grok Bot × Grok Build Live Demo · Nairobi (Virtual)",
   "Gumloop Learning Cohort (December 2026)",
   "HeyGen Bootcamp 2026: Be your best self, every time",
   "How Gumloop Uses Gumloop: Sales Edition",
@@ -76,6 +84,7 @@ const SEED_TITLES = [
   "How to Get Your Business Recommended by AI — December 2026",
   "How to Run All of Digital Marketing with AI Agents (with Adam Treboutat, TNT Growth)",
   "How to make your company a source in AI answers",
+  "HubSpot AEO Office Hours: Build Your 2027 AEO Plan / Start 2027 Strong",
   "Learn With Manus: Master AI-Powered Presentations",
   "Make a Month of Content in 60 Minutes: AI Images, Video & Ads, Live",
   "Meet Manus 2.0 | Dubai | Online",
@@ -97,6 +106,9 @@ const SEED_TITLES = [
   "Swan Office Hours with Ariel",
   "The AI Upgrade | Small Business Kick Off & Demo Day",
   "The AI Visibility Playbook: 4 Experts, 4 Strategies, One Goal",
+  "The AI-Powered Marketing Team: Your 2027 Playbook",
+  "The Magic In Between: A Live Workshop to Write the Brand Story AI Can’t Write for You",
+  "The Manus marketing webathon: A hands-on workshop in marketing",
   "The New Playbook AMA: Go-to-Market & Marketing in the AI Era",
   "Trust at scale: How leading teams use AI without losing credibility",
   "Turn LinkedIn Posts Into Pipeline: A Founder's Playbook with Hat Tip x Manus",
@@ -112,6 +124,7 @@ const SEED_TITLES = [
   "Your Story Is Your Brand: The Story Behind the Ask",
   "n8n Community Meetup Kanpur (online): Phase 1 & 2",
   "n8n Mumbai Community Agents Edition: Agent Builder & Nod",
+  "n8n Online Workshop · Manila · End 2026 Smarter: Discover Automation with n8n",
   "【WACA主催】Genspark NOW vol.16",
 ];
 
@@ -179,10 +192,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 91 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 104 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 91);
+  assert.equal(data.events.length, 104);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),
