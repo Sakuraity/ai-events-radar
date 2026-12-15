@@ -28,6 +28,7 @@ const SEED_TITLES = [
   "AI Helps Everyone Argue Faster. Now What?（Fireside & Firefights: AI Edition）",
   "AI SEO & GEO Online Summit | January 27, 2027",
   "AI Slop vs Brand Gold: Protecting What Makes Your Brand Unique",
+  "AI Video for Brand & Marketing",
   "AI for Brand Trust and Market Visibility",
   "AI for Growth Lab: Turn One Voice Note into Six Posts with AI",
   "AI for Growth Lab: Turn Website Visitors into Leads with AI",
@@ -37,6 +38,8 @@ const SEED_TITLES = [
   "Be the Answer: Winning B2B AI Search with LinkedIn and Webinars",
   "Before You Build: Portability and Exit in AI Workflows",
   "Brand Consistency AI Workshop: Your Brand, Powered by AI",
+  "Brand Lab Live with Grace Walker, Creative Director at Spellbook",
+  "Build Your 2027 Cult Brand: Blueprint with Alex Manderstam & Manus",
   "Build Your Best Year: Virtual Lovable Buildathon",
   "Build Your Personal Brand With AI in One Hour",
   "Build Your Resolution: Your New Era, by Intera × Lovable",
@@ -76,6 +79,7 @@ const SEED_TITLES = [
   "Grok Bot × Grok Build Live Demo · Nairobi (Virtual)",
   "Gumloop Learning Cohort (December 2026)",
   "HeyGen Bootcamp 2026: Be your best self, every time",
+  "HeyGen Christmas Special: Create your Christmas video",
   "How Gumloop Uses Gumloop: Sales Edition",
   "How Much of Your Next Product Launch Can AI Actually Handle?",
   "How to Build an In-House Tool That Turns Your Catalog Into Campaigns",
@@ -104,13 +108,16 @@ const SEED_TITLES = [
   "Stand out on LinkedIn: Personal branding in the age of AI",
   "Stop Being the Middleman: Become the Marketer-in-the-Loop.",
   "Swan Office Hours with Ariel",
+  "The 2027 AI Growth Engine: Winning AI Search (GEO), Signal-Based Outreach & Decision Intelligence",
   "The AI Upgrade | Small Business Kick Off & Demo Day",
   "The AI Visibility Playbook: 4 Experts, 4 Strategies, One Goal",
   "The AI-Powered Marketing Team: Your 2027 Playbook",
+  "The GEO Problem: Why AI Isn't Recommending You and How to Change That",
   "The Magic In Between: A Live Workshop to Write the Brand Story AI Can’t Write for You",
   "The Manus marketing webathon: A hands-on workshop in marketing",
   "The New Playbook AMA: Go-to-Market & Marketing in the AI Era",
   "Trust at scale: How leading teams use AI without losing credibility",
+  "Turn Claude Into Your AI Marketing Partner",
   "Turn LinkedIn Posts Into Pipeline: A Founder's Playbook with Hat Tip x Manus",
   "TwoSetAI Workshop Series",
   "Wellows Webinar, Session 3: Why AI Trusts Your Competitors",
@@ -122,10 +129,11 @@ const SEED_TITLES = [
   "Workshop n8n Porto Alegre: prospecção com Google Maps na prática",
   "You Don't Need 50,000 Subscribers",
   "Your Story Is Your Brand: The Story Behind the Ask",
+  "Zero Click Content System: Make One Idea Travel Further",
   "n8n Community Meetup Kanpur (online): Phase 1 & 2",
   "n8n Mumbai Community Agents Edition: Agent Builder & Nod",
   "n8n Online Workshop · Manila · End 2026 Smarter: Discover Automation with n8n",
-  "【WACA主催】Genspark NOW vol.16",
+  "【WACA主催】Genspark NOW vol.16"
 ];
 
 function sample() {
@@ -192,10 +200,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 104 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 112 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 104);
+  assert.equal(data.events.length, 112);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),

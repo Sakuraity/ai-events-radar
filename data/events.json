@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-14T12:00:00+08:00",
+  "last_updated": "2026-12-15T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -1935,10 +1935,10 @@
       "platform": "Google Meet",
       "schedule": [
         {
-          "start": "2026-12-15T07:00:00+08:00",
-          "end": "2026-12-15T08:00:00+08:00",
-          "duration_minutes": 60,
-          "date": "2026-12-15",
+          "start": "2026-12-17T07:00:00+08:00",
+          "end": "2026-12-17T08:30:00+08:00",
+          "duration_minutes": 90,
+          "date": "2026-12-17",
           "label": null,
           "url": "https://luma.com/r0yrir43"
         }
@@ -1948,6 +1948,11 @@
           "type": "event",
           "label": "活动页",
           "url": "https://luma.com/r0yrir43"
+        },
+        {
+          "type": "host",
+          "label": "举办方主页",
+          "url": "https://www.growwithvesta.com"
         }
       ],
       "price": {
@@ -1965,12 +1970,11 @@
         "brand",
         "content"
       ],
-      "notes": "美东 12/14 6:00 PM 开始，1 小时。Luma 报名需审批。页面未提回放，也未给出主办方主页。",
+      "notes": "原定美东 12/14 6:00 PM，Luma 已改到美东 12/16 6:00–7:30 PM，90 分钟。Luma 报名需审批。页面未提回放。",
       "missing": [
-        "links.host",
         "speakers.title"
       ],
-      "last_updated": "2026-11-19T12:00:00+08:00",
+      "last_updated": "2026-12-15T12:00:00+08:00",
       "topics": [
         "个人品牌",
         "社媒运营",
@@ -2317,18 +2321,18 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "brand",
         "content"
       ],
-      "notes": "英国时间 12/1 10:30–11:30。每月一期的系列 masterclass。页面未写主讲人。",
+      "notes": "英国时间 12/1 10:30–11:30。每月一期的系列 masterclass。页面未写主讲人。 结束后两周活动页仍无回放，按无法获取回放记录。",
       "missing": [
         "speakers"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-15T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "内容策略"
@@ -4715,10 +4719,10 @@
       "platform": null,
       "schedule": [
         {
-          "start": "2026-12-10T03:00:00+08:00",
-          "end": "2026-12-10T04:00:00+08:00",
+          "start": "2026-12-17T02:00:00+08:00",
+          "end": "2026-12-17T03:00:00+08:00",
           "duration_minutes": 60,
-          "date": "2026-12-10",
+          "date": "2026-12-17",
           "label": null,
           "url": "https://luma.com/manus-flsl"
         }
@@ -4743,7 +4747,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "upcoming",
         "url": null
       },
       "tags": [
@@ -4751,12 +4755,12 @@
         "content",
         "workshop"
       ],
-      "notes": "精选。美西 12/9 11:00 AM–12:00 PM。Luma 页暂未写地点和平台，也未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。",
+      "notes": "精选。原定美西 12/9 11:00 AM，主办方邮件通知改到美西 12/16 10:00–11:00 AM。Luma 页暂未写地点和平台，也未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。",
       "missing": [
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-10T12:00:00+08:00",
+      "last_updated": "2026-12-15T12:00:00+08:00",
       "topics": [
         "内容策略",
         "社媒运营",
@@ -6858,6 +6862,499 @@
       "topics": [
         "品牌叙事",
         "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "manus-cult-brand-blueprint-2026-12",
+      "title": "Build Your 2027 Cult Brand: Blueprint with Alex Manderstam & Manus",
+      "summary": "Manus 官方社区的 60 分钟动手工作坊，品牌策略师 Alex Manderstam 带大家现场用 Manus 做调研，把受众洞察变成创意方向：找竞品没占的空白、读懂受众关心的文化、定出属于自己的创意方向。可以带自己的品牌，也可以用主办方给的品牌。结束后拿到一个互动品牌中心（定位、支柱、视觉方向）和一份带可直接复制提示词的内容日历，不需要 Manus 使用经验。",
+      "host": "Manus Community",
+      "speakers": [
+        {
+          "name": "Alex (Alexandra) Manderstam",
+          "title": "Brand strategist"
+        },
+        {
+          "name": "Manus 团队",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-16T02:00:00+08:00",
+          "end": "2026-12-16T03:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-16",
+          "label": null,
+          "url": "https://luma.com/manus-oxy7"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/manus-oxy7"
+        },
+        {
+          "type": "host",
+          "label": "Manus Community 日历",
+          "url": "https://luma.com/manuscommunity"
+        },
+        {
+          "type": "other",
+          "label": "Learn With Manus 资料页",
+          "url": "https://webinar.manus.im/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content",
+        "workshop"
+      ],
+      "notes": "精选。美西 12/15 10:00 AM，睡眠时段，适合看回放。本场页面没写是否有录像；同一日历有的场次写明不发录像。页面写留到最后的现场参会者有准备，站点通栏写直播中送免费 Manus credits，本场没有单独写。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "品牌叙事",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "heygen-christmas-special-2026",
+      "title": "HeyGen Christmas Special: Create your Christmas video",
+      "summary": "HeyGen 官方的 60 分钟现场动手工作坊：从零做一条圣诞视频，用提示词给数字人换圣诞造型，写节日开头和短脚本，在 Creative Studio 生成电影感圣诞画面做 B-roll，把产品或 logo 做成节日图。附带演示用 LiveAvatar 做能实时对话的圣诞老人数字人。适合想做节日营销视频或节日问候视频的人。",
+      "host": "HeyGen",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": "Wistia Live",
+      "schedule": [
+        {
+          "start": "2026-12-18T01:00:00+08:00",
+          "end": "2026-12-18T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://www.heygen.com/events/heygen-christmas-special-2026"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://www.heygen.com/events/heygen-christmas-special-2026"
+        },
+        {
+          "type": "host",
+          "label": "HeyGen Events",
+          "url": "https://www.heygen.com/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "太平洋时间 12/17 9:00 AM，上海睡眠时段。页面标为 Webinar，内容是动手工作坊。页面没写主讲人，也没提回放。",
+      "missing": [
+        "speakers",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "视觉与视频制作"
+      ]
+    },
+    {
+      "id": "gamma-brand-lab-live-grace-walker",
+      "title": "Brand Lab Live with Grace Walker, Creative Director at Spellbook",
+      "summary": "Gamma 新开的品牌与创意直播系列 Brand Lab Live 第一期。系列介绍写的是和优秀作品背后的创意人坦诚对话，带走能用到自己作品里的想法。本期由 Gamma 品牌与创意负责人主持，嘉宾是 Spellbook 创意总监 Grace Walker。",
+      "host": "Gamma",
+      "speakers": [
+        {
+          "name": "Jessica Rosenberg",
+          "title": "Head of Brand & Creative, Gamma"
+        },
+        {
+          "name": "Grace Walker",
+          "title": "Creative Director, Spellbook"
+        }
+      ],
+      "format": "Livestream",
+      "platform": "Goldcast",
+      "schedule": [
+        {
+          "start": "2026-12-18T02:00:00+08:00",
+          "end": "2026-12-18T02:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://gamma.registration.goldcast.io/webinar/3f3bd5a0-5379-4b08-9ab7-24b0fd4b9557"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://gamma.registration.goldcast.io/webinar/3f3bd5a0-5379-4b08-9ab7-24b0fd4b9557"
+        },
+        {
+          "type": "host",
+          "label": "Gamma Live 活动页",
+          "url": "https://lab.gamma.app/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand"
+      ],
+      "notes": "45 分钟。上海睡眠时段。偏对谈，内容细节页面写得少。页面没提回放；Gamma 往期直播会后给报名者发过录像。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "mia-2027-ai-growth-engine",
+      "title": "The 2027 AI Growth Engine: Winning AI Search (GEO), Signal-Based Outreach & Decision Intelligence",
+      "summary": "mia 联合创始人兼 CEO Sevil Kubilay 主讲的 60 分钟实操工作坊，面向成长期公司的创始人和增长负责人。内容分三部分：怎样检查和提高 ChatGPT、Claude、Perplexity、Gemini 推荐自家品牌的频率，现场查网站可见度；怎样从购买意向和竞品流失信号做外联；怎样把客户反馈和竞品动向整理成产品和 GTM 决策。报名时可留公司网址，现场抽公司做 AI 搜索可见度和竞品盲点检查，最后送 3 份完整审计报告。",
+      "host": "Sevil Kubilay（mia）",
+      "speakers": [
+        {
+          "name": "Sevil Kubilay",
+          "title": "Co-founder & CEO, mia"
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-19T23:00:00+08:00",
+          "end": "2027-01-20T00:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-19",
+          "label": null,
+          "url": "https://luma.com/3788ok48"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/3788ok48"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "visibility",
+        "workshop"
+      ],
+      "notes": "阿姆斯特丹时间 1/19 16:00，上海晚上可直播。Luma 地点类型标为线下，但地址写的是 Online，按线上记。主办方做决策智能平台，会带自家产品。页面没写直播平台，也没提回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "销售获客",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "renzo-claude-ai-marketing-partner",
+      "title": "Turn Claude Into Your AI Marketing Partner",
+      "summary": "The Growth Lab with Renzo 的 90 分钟工作坊，是上一期的续场，面向想把 AI 用成日常营销工具的小企业主。演示怎样把 Claude 接到 Google Analytics、Search Console、Google Business Profile 和邮件营销数据上分析表现，做竞品调研，找网站改进点，再做营销计划。不需要技术或营销背景。",
+      "host": "The Growth Lab with Renzo",
+      "speakers": [
+        {
+          "name": "Renzo Proano",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-17T01:00:00+08:00",
+          "end": "2026-12-17T02:30:00+08:00",
+          "duration_minutes": 90,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://luma.com/ask-j2pp"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/ask-j2pp"
+        },
+        {
+          "type": "host",
+          "label": "举办方网站",
+          "url": "https://renzoproano.com/"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "workshop"
+      ],
+      "notes": "美东 12/16 12:00 PM，上海睡眠时段。页面没提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM",
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "content-strategy-pdx-zero-click-content-system",
+      "title": "Zero Click Content System: Make One Idea Travel Further",
+      "summary": "Content Strategy PDX 的线上分享，主讲人是 Zero Click Marketing 创始人、SparkToro 首席布道者 Amanda Natividad。她讲自己的 Zero Click Marketing 体系：点击在下降、曝光在上升，不靠多产内容，而是把手上已有的素材改成受众所在平台上有用的内容，让一个好点子传播得更远，并讲清营销活动该完成什么任务、怎样衡量。面向内容策略和营销人员。",
+      "host": "Content Strategy PDX",
+      "speakers": [
+        {
+          "name": "Amanda Natividad",
+          "title": "Founder, Zero Click Marketing; Chief Evangelist, SparkToro"
+        }
+      ],
+      "format": "Webinar",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-13T07:00:00+08:00",
+          "end": "2027-01-13T08:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-13",
+          "label": null,
+          "url": "https://www.meetup.com/content-strategy-pdx/events/317752629/"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页（Meetup）",
+          "url": "https://www.meetup.com/content-strategy-pdx/events/317752629/"
+        },
+        {
+          "type": "other",
+          "label": "Luma 活动页",
+          "url": "https://luma.com/i7jazgbo"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "content"
+      ],
+      "notes": "太平洋时间 1/12 3:00 PM，上海清晨。Luma 页写明在 Meetup 报名。页面没写直播平台，也没提回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "内容策略"
+      ]
+    },
+    {
+      "id": "designlab-ai-video-brand-marketing",
+      "title": "AI Video for Brand & Marketing",
+      "summary": "Designlab 的两节直播工作坊：用 Figma Weave 做符合品牌的短营销视频。参加者为自己的产品写需求、画分镜，生成风格一致的镜头，加上 logo 和字体做成片，再剪成不同投放位置的版本。不需要剪辑或动画经验。",
+      "host": "Designlab",
+      "speakers": null,
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-27T01:00:00+08:00",
+          "end": "2027-01-27T04:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-27",
+          "label": "Session 1",
+          "url": "https://www.eventbrite.com/e/ai-video-for-brand-marketing-tickets-2005974577962"
+        },
+        {
+          "start": "2027-01-29T01:00:00+08:00",
+          "end": "2027-01-29T04:00:00+08:00",
+          "duration_minutes": 180,
+          "date": "2027-01-29",
+          "label": "Session 2",
+          "url": null
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页（Eventbrite）",
+          "url": "https://www.eventbrite.com/e/ai-video-for-brand-marketing-tickets-2005974577962"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 399,
+        "currency": "USD",
+        "note": "399–549 美元"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "付费。美东 1/26、1/28 12:00–15:00，两节都在上海睡眠时段。页面没写主讲人，也没提回放。",
+      "missing": [
+        "speakers",
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "视觉与视频制作",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "prohibition-the-geo-problem",
+      "title": "The GEO Problem: Why AI Isn't Recommending You and How to Change That",
+      "summary": "英国公关公司 Prohibition 的免费线上 webinar，60 分钟含问答，由创始人兼董事总经理和另一位董事主讲。讲 GEO 是什么、和 SEO 有什么不同，ChatGPT、Gemini、Perplexity 怎样决定点名哪些品牌，为什么赢得的媒体报道成了 AI 可见度的重要杠杆，以及检查品牌出现在哪里的步骤和工具。面向企业内的市场、传播和公关人员，来不了的报名者会收到录像。",
+      "host": "Prohibition PR",
+      "speakers": [
+        {
+          "name": "Chris Norton",
+          "title": "Founder and Managing Director, Prohibition"
+        },
+        {
+          "name": "Will Ockenden",
+          "title": "Director and co-owner, Prohibition"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Contrast",
+      "schedule": [
+        {
+          "start": "2026-12-16T18:30:00+08:00",
+          "end": "2026-12-16T19:30:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-16",
+          "label": null,
+          "url": "https://watch.getcontrast.io/register/prohibitionpr-the-geo-problem-why-ai-isn-t-recommending-you-and-how-to-change-that"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://prohibitionpr.co.uk/upcoming-events/"
+        },
+        {
+          "type": "register",
+          "label": "报名（Contrast）",
+          "url": "https://watch.getcontrast.io/register/prohibitionpr-the-geo-problem-why-ai-isn-t-recommending-you-and-how-to-change-that"
+        },
+        {
+          "type": "host",
+          "label": "Prohibition 活动主页（Contrast）",
+          "url": "https://watch.getcontrast.io/prohibitionpr"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": "报名者会后收到录像",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "visibility"
+      ],
+      "notes": "英国时间 12/16 10:30，上海傍晚可直播。主办方写明只面向企业内团队，代理和自由职业者请勿报名。",
+      "missing": [],
+      "last_updated": "2026-12-15T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度",
+        "品牌叙事"
       ]
     }
   ]
