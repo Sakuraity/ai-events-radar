@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-15T12:00:00+08:00",
+  "last_updated": "2026-12-16T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -2745,18 +2745,18 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "content",
         "workshop"
       ],
-      "notes": "美西时间 12/15 4:00–5:30 PM。Luma 单场票 50 美元；课程页另写 drop-in 为 100 美元且含该场录像，活动页未写公开回放。",
+      "notes": "美西时间 12/15 4:00–5:30 PM。Luma 单场票 50 美元；课程页另写 drop-in 为 100 美元且含该场录像，活动页未写公开回放。 已结束；录像只放在付费课程里，没有公开回放。",
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-11-25T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "内容策略",
         "社媒运营"
@@ -3297,9 +3297,9 @@
         "aigc",
         "workshop"
       ],
-      "notes": "12/2 场页面主讲写 Coming Soon，简介写由 COO Diana 主讲。Admin 101 面向 Team、Business、Enterprise 套餐的工作区管理员。 12/4 的 Getting started with Gamma 5 场会后半天内给报名者发了完整录像和精选（报名者可见）；12/2、12/3 两场暂未见录像。",
+      "notes": "12/2 场页面主讲写 Coming Soon，简介写由 COO Diana 主讲。Admin 101 面向 Team、Business、Enterprise 套餐的工作区管理员。 12/4 的 Getting started with Gamma 5 场会后半天内给报名者发了完整录像和精选（报名者可见）；12/2、12/3 两场暂未见录像。 12/2 的 Built to Spec 场会后两周仍未见录像，按无法获取回放记录。",
       "missing": [],
-      "last_updated": "2026-12-07T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "品牌叙事"
@@ -3407,20 +3407,20 @@
         "note": null
       },
       "replay": {
-        "channel": "HeyGen 活动页（往期网络研讨会都提供回放）",
-        "status": "upcoming",
-        "url": null
+        "channel": "HeyGen 活动页",
+        "status": "replay_available",
+        "url": "https://www.heygen.com/events/trust-at-scale-panel"
       },
       "tags": [
         "brand",
         "aigc",
         "content"
       ],
-      "notes": "精选。太平洋时间 12/15 10:00 AM。页面未列嘉宾姓名，只写来自 HeyGen、Gamma 和 MiniMax。",
+      "notes": "精选。太平洋时间 12/15 10:00 AM。页面未列嘉宾姓名，只写来自 HeyGen、Gamma 和 MiniMax。 已结束，完整回放（约 65 分钟）在同一活动页公开播放。",
       "missing": [
         "speakers"
       ],
-      "last_updated": "2026-11-30T12:45:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "内容策略",
@@ -4151,15 +4151,15 @@
       },
       "replay": {
         "channel": "页面未提回放；会后感谢邮件只给了折扣码",
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "brand"
       ],
-      "notes": "偏产品演示，含现场用产品做定位报告。页面未提回放。",
+      "notes": "偏产品演示，含现场用产品做定位报告。页面未提回放。 结束后两周活动页仍无回放，按无法获取回放记录。",
       "missing": [],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "品牌叙事"
       ]
@@ -4716,7 +4716,7 @@
         }
       ],
       "format": "Workshop",
-      "platform": null,
+      "platform": "Zoom",
       "schedule": [
         {
           "start": "2026-12-17T02:00:00+08:00",
@@ -4755,12 +4755,11 @@
         "content",
         "workshop"
       ],
-      "notes": "精选。原定美西 12/9 11:00 AM，主办方邮件通知改到美西 12/16 10:00–11:00 AM。Luma 页暂未写地点和平台，也未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。",
+      "notes": "精选。原定美西 12/9 11:00 AM，主办方邮件通知改到美西 12/16 10:00–11:00 AM。Luma 现已显示地点为 Zoom，页面未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。",
       "missing": [
-        "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "内容策略",
         "社媒运营",
@@ -5180,7 +5179,7 @@
       },
       "replay": {
         "channel": "报名者会后收到录像",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5189,7 +5188,7 @@
       ],
       "notes": "页面写明来不了也可以报名，会发录像。美西 12/15 07:00。主办方是 AI 搜索监测工具公司，内容用自家实验数据。上海晚上可直播。",
       "missing": [],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -5617,7 +5616,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5628,7 +5627,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-10T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "增长与 GTM",
         "销售获客"
@@ -5729,7 +5728,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5739,7 +5738,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-11T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "增长与 GTM"
       ]
@@ -5786,7 +5785,7 @@
       },
       "replay": {
         "channel": "报名者会后收到完整录像（页面写明）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5795,7 +5794,7 @@
       ],
       "notes": "页面写明现场参加送 Strawberry credits，报名者都会收到完整录像。主办方是产品公司，现场演示自家工具。上海晚上可直播。",
       "missing": [],
-      "last_updated": "2026-12-11T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "销售获客",
         "AI 工作流与智能体"
@@ -5847,7 +5846,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5859,7 +5858,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-11T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -5897,7 +5896,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5909,7 +5908,7 @@
         "speakers",
         "replay.channel"
       ],
-      "last_updated": "2026-12-11T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "AI 工作流与智能体"
@@ -6270,7 +6269,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -6281,7 +6280,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-14T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -6324,7 +6323,7 @@
       },
       "replay": {
         "channel": "报名者会后收到录像",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -6333,7 +6332,7 @@
       ],
       "notes": "系列第一期，之后每月一期。主办方是营销 AI 产品公司。睡眠时段，适合看录像。",
       "missing": [],
-      "last_updated": "2026-12-14T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "增长与 GTM",
         "AI 工作流与智能体"
@@ -6916,7 +6915,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -6928,7 +6927,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-16T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "内容策略"
@@ -7355,6 +7354,543 @@
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
+      ]
+    },
+    {
+      "id": "soulcraft-plan-your-2027-marketing-60-minutes",
+      "title": "Plan Your 2027 Marketing in 60 Minutes",
+      "summary": "Soulcraft 的免费动手工作坊，面向创始人，60 分钟内完成一页 2027 营销计划：定一个年度目标，写清对谁说、在哪里和什么时候出现、花多少钱、怎样衡量，以及年度大动作。主讲人是 Soulcraft 联合创始人兼 CMO Alexis Snelling；最后 10 分钟由有 30 年广告技术和 AI 预测分析经验的 David Snelling 现场回答数字问题。",
+      "host": "Soulcraft",
+      "speakers": [
+        {
+          "name": "Alexis Snelling",
+          "title": "Co-founder and CMO, Soulcraft"
+        },
+        {
+          "name": "David Snelling",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-18T02:00:00+08:00",
+          "end": "2026-12-18T03:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://luma.com/hcvd0c2e"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/hcvd0c2e"
+        },
+        {
+          "type": "host",
+          "label": "Soulcraft 活动日历",
+          "url": "https://luma.com/soulcraft"
+        },
+        {
+          "type": "host",
+          "label": "Soulcraft 官网",
+          "url": "https://soulcraft.com"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm",
+        "workshop"
+      ],
+      "notes": "美西 12/17 10:00–11:00 AM。上海睡眠时段。偏营销规划，没有讲 AI 工具用法。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "ascendra-2027-marketing-readiness-workshop",
+      "title": "2027 Marketing Readiness Workshop",
+      "summary": "Ascendra Media Agency 的 2.5 小时线上工作坊，帮品牌梳理现有营销，从定位、受众、产品和沟通方式里找增长机会，并用一份引导式工作表排出 2027 年的营销优先事项。面向创始人和企业主、营销人、内容创作者、经营个人品牌的人和自由职业者。三位引导人分别有娱乐法、营销传播和增长营销背景。",
+      "host": "Ascendra Media Agency",
+      "speakers": [
+        {
+          "name": "Ibukun Akinkuotu",
+          "title": "Entertainment Lawyer, Lifestyle Creator & Influencer"
+        },
+        {
+          "name": "Arike Samuel-Akinlolu",
+          "title": "Senior Marketing and Communications Specialist"
+        },
+        {
+          "name": "Radiance Badiru",
+          "title": "Growth Marketing Strategist, Founder of Ascendra Africa & Convener"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-20T01:00:00+08:00",
+          "end": "2026-12-20T03:30:00+08:00",
+          "duration_minutes": 150,
+          "date": "2026-12-20",
+          "label": null,
+          "url": "https://luma.com/peurp3ik"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/peurp3ik"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "brand",
+        "workshop"
+      ],
+      "notes": "西非时间 12/19 6:00–8:00 PM。上海睡眠时段。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "mrs-seo-seo-aeo-ai-101-workshop",
+      "title": "Free Online Webinar: SEO, AEO & AI 101",
+      "summary": "Mrs. SEO 创始人兼 CEO Stephanie Long 给自己管网站的小企业主讲的 45 分钟入门动手课：接通 Google Search Console，讲 AEO 是什么、ChatGPT 等 AI 工具怎样挑选推荐的商家，大家现场为自己的生意跑一次 AI 搜索，再现场点评一位志愿者的网站，最后列出按优先级排列的网站修改清单。Stephanie 曾在 University of Washington 教 SEO。页面写参会者会拿到录像回看。",
+      "host": "Mrs. SEO",
+      "speakers": [
+        {
+          "name": "Stephanie Long (Mrs. SEO)",
+          "title": "Founder and CEO, Mrs. SEO; former SEO lecturer, University of Washington"
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-17T02:00:00+08:00",
+          "end": "2026-12-17T02:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://www.eventbrite.com/e/online-seo-aeo-ai-101-workshop-registration-2004504523991"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://www.eventbrite.com/e/online-seo-aeo-ai-101-workshop-registration-2004504523991"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "报名页显示已售罄"
+      },
+      "replay": {
+        "channel": "页面写参会者会拿到录像",
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "visibility",
+        "workshop"
+      ],
+      "notes": "美国山地时间 12/16 11:00–11:45 AM。上海睡眠时段。需带电脑并能登录自己的网站后台。平台未写。",
+      "missing": [
+        "platform"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "AI 搜索可见度"
+      ]
+    },
+    {
+      "id": "her-ai-circle-2027-reset-personal-brand-ai",
+      "title": "The 2027 Reset: You, Your Brand & AI with Kezia",
+      "summary": "东南亚女性 AI 学习社群 Her AI Circle 的线上分享和问答，主讲人 Yessica Kezia 是 Founder & Creative Strategist。讲个人品牌和创意策略在 AI 时代怎样重新规划：AI 怎样改变品牌和创意工作，怎样用 AI 做内容、策略和定位，怎样作为人脱颖而出，建立反映自己而不是追潮流的品牌。面向想在 2027 年开始或更新个人品牌的人。",
+      "host": "Her AI Circle",
+      "speakers": [
+        {
+          "name": "Yessica Kezia",
+          "title": "Founder & Creative Strategist"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-17T20:00:00+08:00",
+          "end": "2026-12-17T21:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://luma.com/49hpwqrj"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/49hpwqrj"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批；仅限女性社群"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "雅加达时间 21:00–22:00。上海晚上可直播。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "ai-collective-dubai-off-your-plate",
+      "title": "Off Your Plate: Let AI Handle It (w/ The AI Collective)",
+      "summary": "AI Collective Dubai 的动手工作坊，分三个小组：销售与线索外联，调研线索并起草个性化的第一条消息；内容，做出听起来像自己的内容；个人行政，把会议记录变成任务和跟进邮件。每人带一件想交给 AI 的事，离开时做出可用的流程和模板，不需要编程。",
+      "host": "AI Collective Dubai",
+      "speakers": [
+        {
+          "name": "Théo Canale",
+          "title": null
+        },
+        {
+          "name": "Raeleen Murugan",
+          "title": null
+        },
+        {
+          "name": "Thamanna Razak",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-17T23:00:00+08:00",
+          "end": "2026-12-18T01:30:00+08:00",
+          "duration_minutes": 150,
+          "date": "2026-12-17",
+          "label": null,
+          "url": "https://luma.com/aic-du-12-17"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/aic-du-12-17"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批；名额很少"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm",
+        "aigc",
+        "workshop"
+      ],
+      "notes": "迪拜时间 12/17 7:00–8:30 PM。开场在深夜，后半段进入睡眠时段。页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "销售获客",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "nawaz-basha-content-mastery-founders",
+      "title": "Content Mastery for Founders/business owners",
+      "summary": "Nawaz Basha 面向创始人和企业主的线上内容分享，讲怎样用内容建立个人品牌、传达愿景、赢得信任、吸引对的受众，强调内容不只是发社媒帖子。页面没有写具体方法或议程。",
+      "host": null,
+      "speakers": [
+        {
+          "name": "Nawaz Basha",
+          "title": null
+        }
+      ],
+      "format": null,
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-20T18:30:00+08:00",
+          "end": "2026-12-20T20:30:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-20",
+          "label": null,
+          "url": "https://luma.com/3tgvl8r3"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/3tgvl8r3"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "印度时间 16:00–18:00。上海晚上可直播。页面未提回放。",
+      "missing": [
+        "host",
+        "speakers.title",
+        "format",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "avocado-social-responsible-ai-social-media",
+      "title": "Responsible AI for Social Media",
+      "summary": "Avocado Social 创始人 Alison Battisby 主讲的 1 小时线上培训，讲社媒团队怎样负责任地用 AI：AI 在哪里提效、在哪里抹平品牌语气，何时以及怎样向受众说明内容用了 AI，发布前怎样识别偏见和错误，数据隐私和最新规定，以及怎样避开泛泛内容和 AI slop。结束后拿到一份可用于下一条帖子的审核清单，并有问答。面向社媒经理、营销人和企业主。",
+      "host": "Avocado Social",
+      "speakers": [
+        {
+          "name": "Alison Battisby",
+          "title": "Founder, Avocado Social"
+        }
+      ],
+      "format": "Course",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2027-01-12T21:00:00+08:00",
+          "end": "2027-01-12T22:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-12",
+          "label": null,
+          "url": "https://www.eventbrite.co.uk/e/responsible-ai-for-social-media-tickets-2002141860200"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动与报名页",
+          "url": "https://www.eventbrite.co.uk/e/responsible-ai-for-social-media-tickets-2002141860200"
+        },
+        {
+          "type": "host",
+          "label": "Avocado Social（Eventbrite）",
+          "url": "https://www.eventbrite.co.uk/o/avocado-social-17147716619"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 118.8,
+        "currency": "GBP",
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "英国时间 1/12 1:00–2:00 PM GMT。上海晚上可直播。付费。平台未写，页面未提回放。",
+      "missing": [
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "社媒运营",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "ai-collective-make-ai-sound-like-you",
+      "title": "Sparks: Make AI Sound Like You (w/ The AI Collective)",
+      "summary": "The AI Collective 的 90 分钟小班动手工作坊，由 Convergence Collective 联合创始人兼首席战略与创新官 Eric Goodman 主讲。先定下想被记住的专长、服务对象和目标，用自己的一段文字或讲话找出自己声音的特点，再把价值观、受众、定位、故事和表达习惯整理成可复用的 Brand Brain，对比用与不用它的结果，最后完成一件像自己写的作品，例如 LinkedIn 帖子、自我介绍、外联消息或演讲提案。",
+      "host": "The AI Collective",
+      "speakers": [
+        {
+          "name": "Eric Goodman, Ph.D.",
+          "title": "Co-Founder and Chief Strategy and Innovation Officer, Convergence Collective"
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2027-01-15T01:00:00+08:00",
+          "end": "2027-01-15T02:30:00+08:00",
+          "duration_minutes": 90,
+          "date": "2027-01-15",
+          "label": null,
+          "url": "https://luma.com/aic-gl-12-15"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/aic-gl-12-15"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content",
+        "workshop"
+      ],
+      "notes": "美东 1/14 12:00–1:30 PM。上海睡眠时段。页面写明不录像，只能现场参加。",
+      "missing": [],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "品牌叙事"
+      ]
+    },
+    {
+      "id": "jolanta-jas-90-day-growth-workflow",
+      "title": "The NEW 90-Day Growth Workflow for 12x More Leads & 23x More Sales Opportunities",
+      "summary": "AI 产品与营销负责人 Jolanta Jas 的 45 分钟线上分享，总结多个公司项目里 AI 驱动增长的做法：90 天 AI 增长路线图，营销工作流、自动化配方和智能体，工具栈（数据补充、自动化、内容系统、CRM、GTM 工具），前后对比数据，以及把营销、产品、技术和收入团队连起来的运营模式。报名者可拿到 AI 增长手册、路线图工作簿、工具指南和清单。面向 CEO、创始人、CMO 和收入负责人。",
+      "host": null,
+      "speakers": [
+        {
+          "name": "Jolanta Jas",
+          "title": "AI Product & Marketing Leader"
+        }
+      ],
+      "format": "Masterclass",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2027-01-27T08:00:00+08:00",
+          "end": "2027-01-27T08:45:00+08:00",
+          "duration_minutes": 45,
+          "date": "2027-01-27",
+          "label": null,
+          "url": "https://luma.com/v7sxocux"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/v7sxocux"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm"
+      ],
+      "notes": "英国时间 1/27 00:00–00:45。上海清晨。标题里的增长数字是主讲人给出的案例结果。页面未提回放。",
+      "missing": [
+        "host",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-16T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM",
+        "AI 工作流与智能体"
       ]
     }
   ]

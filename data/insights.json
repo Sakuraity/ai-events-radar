@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-15T12:00:00+08:00",
+  "last_updated": "2026-12-16T12:00:00+08:00",
   "disclaimer": "初步观察。结论只依据当前站点已收录的场次，不代表整个行业，也不外推未收录的产品活动。",
   "sample": {
-    "event_count": 112,
-    "session_count": 144,
+    "event_count": 121,
+    "session_count": 153,
     "date_range": {
       "start": "2026-10-29",
       "end": "2027-03-02"
     },
-    "note": "日期范围为这些场次在 events.json 里出现的最早和最晚一场（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。12/15 新增 8 场（Manus 品牌工作坊、HeyGen 圣诞特别场、Gamma Brand Lab Live 等），12/14 新增 13 场（Manus 营销工作坊、HubSpot AEO 1 月两期、AI SEO & GEO 线上峰会、两场 Lovable 搭建课等），12/11 新增 7 场，12/10 新增 3 场，12/9 新增 8 场。下面各节分项数字仍按 11/30 的 60 场统计，之后再整体重算。"
+    "note": "日期范围为这些场次在 events.json 里出现的最早和最晚一场（按上海时区日期）。一场系列活动可能包含多场次，故场次数多于活动条数。12/16 新增 9 场（2027 营销计划工作坊、SEO/AEO 入门动手课、个人品牌与 AI 工作坊等），12/15 新增 8 场（Manus 品牌工作坊、HeyGen 圣诞特别场、Gamma Brand Lab Live 等），12/14 新增 13 场（Manus 营销工作坊、HubSpot AEO 1 月两期、AI SEO & GEO 线上峰会、两场 Lovable 搭建课等），12/11 新增 7 场，12/10 新增 3 场，12/9 新增 8 场。下面各节分项数字仍按 11/30 的 60 场统计，之后再整体重算。"
   },
   "sections": [
     {
