@@ -170,6 +170,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "her-ai-circle-2027-reset-personal-brand-ai",
     "manus-marketing-webathon-2026-12",
     "ai-collective-dubai-off-your-plate",
+    "lunar-strategy-4m-arr-gtm-playbook",
     "make-it-obvious-aeo-lunch-learn-us",
     "heygen-christmas-special-2026",
     "runway-catalog-to-campaigns-webinar",
@@ -179,6 +180,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "soulcraft-plan-your-2027-marketing-60-minutes",
     "synter-tnt-growth-ai-agents-digital-marketing",
     "mito-make-a-month-of-content-in-60-minutes",
+    "alberts-list-2-hours-to-freedom-personal-brand-ai",
     "n8n-mumbai-agents-edition-online",
     "ascendra-2027-marketing-readiness-workshop",
     "n8n-manila-online-workshop-2026-12",
@@ -187,6 +189,7 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "tenacious-marketing-recommended-by-ai-2026-12",
     "lovable-tabby-builder-series-2026-12",
     "codify-your-brand-ai-builders-israel",
+    "alberts-list-personal-brand-ai-2027",
     "intera-lovable-build-your-resolution",
     "lovable-build-your-best-year-virtual-buildathon",
     "designlab-figma-ai-brand-marketing",
@@ -235,12 +238,12 @@ test("topic selection keeps vocabulary order and drops unknown values", () => {
 
 test("topic counts use the fixed vocabulary", () => {
     assert.deepEqual(countByTopic(data.events), {
-    "内容策略": 24,
+    "内容策略": 26,
     "社媒运营": 10,
-    "个人品牌": 10,
+    "个人品牌": 12,
     "品牌叙事": 29,
-    "增长与 GTM": 27,
-    "AI 搜索可见度": 29,
+    "增长与 GTM": 28,
+    "AI 搜索可见度": 30,
     "AI 工作流与智能体": 50,
     "销售获客": 12,
     "视觉与视频制作": 16
@@ -264,11 +267,12 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 121);
+  assert.equal(ids(base).length, 124);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
     "ai-collective-dubai-off-your-plate",
+    "alberts-list-personal-brand-ai-2027",
     "avocado-social-responsible-ai-social-media",
     "build-with-ai-club-articles-ai-will-quote",
     "build-with-ai-club-voice-note-into-six-posts",
@@ -286,6 +290,7 @@ test("content topic filter is any-match and combines with the other filters", ()
     "hubspot-aeo-office-hours-2027-01",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "livestorm-be-the-answer-b2b-ai-search",
+    "lunar-strategy-4m-arr-gtm-playbook",
     "manus-cult-brand-blueprint-2026-12",
     "manus-hat-tip-linkedin-posts-into-pipeline",
     "manus-marketing-webathon-2026-12",
@@ -300,6 +305,7 @@ test("content topic filter is any-match and combines with the other filters", ()
   assert.deepEqual(ids({ ...base, when: "upcoming", price: "free", topics: ["内容策略", "社媒运营"] }), [
     "afp-office-hours-you-dont-need-50000-subscribers",
     "ai-collective-dubai-off-your-plate",
+    "alberts-list-personal-brand-ai-2027",
     "build-your-ai-content-machine",
     "content-strategy-pdx-zero-click-content-system",
     "content-strategy-you-can-sustain-ai",
@@ -310,6 +316,7 @@ test("content topic filter is any-match and combines with the other filters", ()
     "hubspot-aeo-office-hours-2027-01",
     "learnmore-ai-slop-vs-brand-gold-2026-12",
     "livestorm-be-the-answer-b2b-ai-search",
+    "lunar-strategy-4m-arr-gtm-playbook",
     "manus-cult-brand-blueprint-2026-12",
     "manus-hat-tip-linkedin-posts-into-pipeline",
     "manus-marketing-webathon-2026-12",

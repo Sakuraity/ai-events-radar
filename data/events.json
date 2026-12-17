@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-16T12:00:00+08:00",
+  "last_updated": "2026-12-17T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -138,9 +138,9 @@
         "aigc",
         "workshop"
       ],
-      "notes": "官网与 Luma 均写明每场 60 分钟、在 YouTube 直播；往期场次已有公开回放。开始时间与原表一致（周五 10am PT，对应上海次日 02:00）。 11/14 场回放已在 YouTube 公开。 1/20 场按 Luma 页（美西 1/19 6:00 PM）记；YouTube 直播预约页显示的是上海 1/13 10:00，两处不一致，以 Luma 为准。 12/5 场回放已在 YouTube 公开。12/7 主办方把原 12/12 的场次改到 12/17 11:00–12:00（上海时间，美西 12/16 7:00 PM）。",
+      "notes": "官网与 Luma 均写明每场 60 分钟、在 YouTube 直播；往期场次已有公开回放。开始时间与原表一致（周五 10am PT，对应上海次日 02:00）。 11/14 场回放已在 YouTube 公开。 1/20 场按 Luma 页（美西 1/19 6:00 PM）记；YouTube 直播预约页显示的是上海 1/13 10:00，两处不一致，以 Luma 为准。 12/5 场回放已在 YouTube 公开。12/7 主办方把原 12/12 的场次改到 12/17 11:00–12:00（上海时间，美西 12/16 7:00 PM）。 12/17 11:00 场已按期举行，回放之后再查。",
       "missing": [],
-      "last_updated": "2026-12-07T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "增长与 GTM"
@@ -205,7 +205,7 @@
           "end": "2026-12-03T05:00:00+08:00",
           "duration_minutes": 60,
           "date": "2026-12-03",
-          "label": "12/2 芝加哥 14:00",
+          "label": "已结束 · 12/2 芝加哥 14:00 · 满两周未见公开录屏，无法获取回放",
           "url": "https://luma.com/oly566wz"
         },
         {
@@ -329,9 +329,9 @@
       "tags": [
         "aigc"
       ],
-      "notes": "原表只写到「凌晨」、日期用的是上海日期。已按官方 Luma 日历校正：每周三芝加哥时间 14:00 开始、时长 1 小时；夏令时（11/1 前）对应上海次日 03:00，冬令时对应 04:00。后续场次已从官方日历补到 12/23。平台以 Luma 标注的 Discord 为准，部分场次同时有 X Space。10/28、11/4、11/11、11/18（上海 11/19）场已过约两周仍未见公开录屏，记为无法获取回放。11/25（上海 11/26）与 12/2（上海 12/3）场官方 X 仅见开场帖，尚无录屏，继续盯。",
+      "notes": "原表只写到「凌晨」、日期用的是上海日期。已按官方 Luma 日历校正：每周三芝加哥时间 14:00 开始、时长 1 小时；夏令时（11/1 前）对应上海次日 03:00，冬令时对应 04:00。后续场次已从官方日历补到 12/23。平台以 Luma 标注的 Discord 为准，部分场次同时有 X Space。10/28、11/4、11/11、11/18（上海 11/19）场已过约两周仍未见公开录屏，记为无法获取回放。11/25（上海 11/26）与 12/2（上海 12/3）场官方 X 仅见开场帖，尚无录屏，继续盯。 12/2（上海 12/3）场满两周仍未见公开录屏，记为无法获取回放。",
       "missing": [],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "视觉与视频制作"
       ]
@@ -584,16 +584,16 @@
       },
       "replay": {
         "channel": "Luma 活动页",
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "growth",
         "gtm"
       ],
-      "notes": "开始时间与原表一致。官方主办名称是 Queens Tech + Innovation Challenge。页面未承诺公开回放。",
+      "notes": "开始时间与原表一致。官方主办名称是 Queens Tech + Innovation Challenge。页面未承诺公开回放。 结束后两周活动页和公开检索仍无回放，按无法获取回放记录。",
       "missing": [],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "增长与 GTM"
       ]
@@ -781,7 +781,7 @@
       },
       "replay": {
         "channel": "报名者可见",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -791,7 +791,7 @@
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-12-02T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "销售获客"
@@ -1963,7 +1963,7 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -1974,7 +1974,7 @@
       "missing": [
         "speakers.title"
       ],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "个人品牌",
         "社媒运营",
@@ -2145,15 +2145,15 @@
       },
       "replay": {
         "channel": "页面未提回放",
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "brand"
       ],
-      "notes": "美东 12/2 14:00–15:00。免费，Luma 报名。页面未提回放。",
+      "notes": "美东 12/2 14:00–15:00。免费，Luma 报名。页面未提回放。 结束后两周活动页仍无回放，会后邮件只有要点，按无法获取回放记录。",
       "missing": [],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "品牌叙事"
       ]
@@ -2256,6 +2256,11 @@
           "type": "host",
           "label": "Fresh Egg 官网",
           "url": "https://www.freshegg.co.uk"
+        },
+        {
+          "type": "replay",
+          "label": "回放（YouTube，约 124 分钟）",
+          "url": "https://www.youtube.com/watch?v=yoiRj_yMpkM"
         }
       ],
       "price": {
@@ -2265,19 +2270,19 @@
         "note": null
       },
       "replay": {
-        "channel": "报名者可见（会后发送录像和 GEO 白皮书）",
-        "status": "upcoming",
-        "url": null
+        "channel": "YouTube（公开）/ 活动页",
+        "status": "replay_available",
+        "url": "https://www.youtube.com/watch?v=yoiRj_yMpkM"
       },
       "tags": [
         "brand",
         "visibility"
       ],
-      "notes": "英国时间 12/16 09:30–11:30。活动页内嵌报名表。页面未写明直播平台。",
+      "notes": "英国时间 12/16 09:30–11:30。活动页内嵌报名表。页面未写明直播平台。 已结束，完整录像（约 124 分钟）已在 YouTube 和活动页公开。",
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-11-23T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -2566,18 +2571,18 @@
       },
       "replay": {
         "channel": "系列页写明可获得录像",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
         "brand",
         "visibility"
       ],
-      "notes": "英国时间 12/16 10:00–11:00 GMT。页面未写直播平台。报名需登录英国政府 Business Academy。",
+      "notes": "英国时间 12/16 10:00–11:00 GMT。页面未写直播平台。报名需登录英国政府 Business Academy。 已结束；活动页写明录像只给参会者看 4 周，需登录观看。",
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-11-25T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -2937,6 +2942,11 @@
           "type": "host",
           "label": "Alknz Praxis 官网",
           "url": "https://www.alknzpraxis.com/"
+        },
+        {
+          "type": "replay",
+          "label": "回放（YouTube，约 79 分钟）",
+          "url": "https://www.youtube.com/watch?v=PS-pQDCvBZY"
         }
       ],
       "price": {
@@ -2946,20 +2956,19 @@
         "note": null
       },
       "replay": {
-        "channel": null,
-        "status": "awaiting_replay",
-        "url": null
+        "channel": "YouTube（Alknz Praxis 频道，公开）",
+        "status": "replay_available",
+        "url": "https://www.youtube.com/watch?v=PS-pQDCvBZY"
       },
       "tags": [
         "brand",
         "gtm"
       ],
-      "notes": "美中时间 12/2 3:00–4:30 PM CST。页面写 Live online，未写直播平台，也未提回放。",
+      "notes": "美中时间 12/2 3:00–4:30 PM CST。页面写 Live online，未写直播平台，也未提回放。 完整录像（约 79 分钟）已在主办方 YouTube 频道公开，视频标题为 Building a Brand People Trust。",
       "missing": [
-        "platform",
-        "replay.channel"
+        "platform"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "增长与 GTM"
@@ -3008,19 +3017,19 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "content",
         "visibility"
       ],
-      "notes": "页面未写时区；主办在柏林，按中欧冬季时间 CET 换算为上海 21:00–22:00。未写直播平台，也未提回放。报名页有提示称表单提交可能尚未接通。",
+      "notes": "页面未写时区；主办在柏林，按中欧冬季时间 CET 换算为上海 21:00–22:00。未写直播平台，也未提回放。报名页有提示称表单提交可能尚未接通。 结束后两周活动页仍无回放，按无法获取回放记录。",
       "missing": [
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "内容策略"
@@ -3073,7 +3082,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3086,7 +3095,7 @@
         "schedule.end",
         "replay.channel"
       ],
-      "last_updated": "2026-11-27T12:15:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "增长与 GTM"
@@ -4737,6 +4746,16 @@
           "type": "host",
           "label": "Manus 社区活动日历",
           "url": "https://luma.com/manuscommunity"
+        },
+        {
+          "type": "replay",
+          "label": "回放录像（Google Drive）",
+          "url": "https://drive.google.com/file/d/1dZ2cBpt7EHrDVp0_XngyceqBM-OiO0NI/view?usp=sharing"
+        },
+        {
+          "type": "other",
+          "label": "会后幻灯片",
+          "url": "https://workshop-mkvc9mmj.manus.space/"
         }
       ],
       "price": {
@@ -4746,20 +4765,18 @@
         "note": null
       },
       "replay": {
-        "channel": null,
-        "status": "upcoming",
-        "url": null
+        "channel": "Google Drive 录像（会后邮件发送，可公开打开）",
+        "status": "replay_available",
+        "url": "https://drive.google.com/file/d/1dZ2cBpt7EHrDVp0_XngyceqBM-OiO0NI/view?usp=sharing"
       },
       "tags": [
         "aigc",
         "content",
         "workshop"
       ],
-      "notes": "精选。原定美西 12/9 11:00 AM，主办方邮件通知改到美西 12/16 10:00–11:00 AM。Luma 现已显示地点为 Zoom，页面未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。",
-      "missing": [
-        "replay.channel"
-      ],
-      "last_updated": "2026-12-16T12:00:00+08:00",
+      "notes": "精选。原定美西 12/9 11:00 AM，主办方邮件通知改到美西 12/16 10:00–11:00 AM。Luma 现已显示地点为 Zoom，页面未提回放；同一日历上 11/19 的 Hat Tip 场会后在 Manus 官方 YouTube 发了完整录像。 已结束，完整录像和幻灯片在会后通过邮件发给报名者，录像链接可公开打开。",
+      "missing": [],
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "内容策略",
         "社媒运营",
@@ -5169,6 +5186,16 @@
           "type": "event",
           "label": "活动页",
           "url": "https://luma.com/6d5ijv79"
+        },
+        {
+          "type": "replay",
+          "label": "回放录像（Google Drive）",
+          "url": "https://drive.google.com/file/d/12ReaMurI4xZ58aiGygGmefNYLmMWfJBv/view"
+        },
+        {
+          "type": "other",
+          "label": "会后幻灯片（Google Drive）",
+          "url": "https://drive.google.com/file/d/15kUZBd5nVapqATR1bXjWcdc0Mrk5Ia-b/view"
         }
       ],
       "price": {
@@ -5178,17 +5205,17 @@
         "note": null
       },
       "replay": {
-        "channel": "报名者会后收到录像",
-        "status": "awaiting_replay",
-        "url": null
+        "channel": "Google Drive 录像（会后发给报名者，可公开打开）",
+        "status": "replay_available",
+        "url": "https://drive.google.com/file/d/12ReaMurI4xZ58aiGygGmefNYLmMWfJBv/view"
       },
       "tags": [
         "content",
         "visibility"
       ],
-      "notes": "页面写明来不了也可以报名，会发录像。美西 12/15 07:00。主办方是 AI 搜索监测工具公司，内容用自家实验数据。上海晚上可直播。",
+      "notes": "页面写明来不了也可以报名，会发录像。美西 12/15 07:00。主办方是 AI 搜索监测工具公司，内容用自家实验数据。上海晚上可直播。 已结束，会后邮件发来录像和幻灯片，录像在 Google Drive 可公开观看。",
       "missing": [],
-      "last_updated": "2026-12-16T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -5291,7 +5318,7 @@
       },
       "replay": {
         "channel": "主办方录像（页面写会录制）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5299,7 +5326,7 @@
       ],
       "notes": "主办方是非营利社群。UTC 12/16 17:00。页面写会录制，方便错过的人补看。睡眠时段。",
       "missing": [],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "品牌叙事"
       ]
@@ -5337,7 +5364,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5349,7 +5376,7 @@
         "speakers",
         "replay.channel"
       ],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -5446,16 +5473,16 @@
         "note": null
       },
       "replay": {
-        "channel": "无回放（页面写明不录制）",
-        "status": "upcoming",
+        "channel": "无回放（页面写明不录制；会后只发了幻灯片）",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "brand"
       ],
-      "notes": "维也纳时间 12/16 19:00。页面写明没有录像。讲者经营品牌工作室，可能带服务介绍。睡眠时段。",
+      "notes": "维也纳时间 12/16 19:00。页面写明没有录像。讲者经营品牌工作室，可能带服务介绍。睡眠时段。 已结束；会后发给报名者的只有幻灯片，没有录像。",
       "missing": [],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "个人品牌",
         "品牌叙事"
@@ -5494,18 +5521,18 @@
       },
       "replay": {
         "channel": "仅限 Skool 社群的 Business Pass 和高级会员",
-        "status": "upcoming",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
         "brand",
         "content"
       ],
-      "notes": "德国时间 12/16 18:30。页面写这 5 欧元是承诺费不是定价。录像只给会员，普通参会者拿不到。页面没写主讲人。睡眠时段。",
+      "notes": "德国时间 12/16 18:30。页面写这 5 欧元是承诺费不是定价。录像只给会员，普通参会者拿不到。页面没写主讲人。睡眠时段。 已结束；录像只给社群会员，按无法获取回放记录。",
       "missing": [
         "speakers"
       ],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "个人品牌",
         "社媒运营"
@@ -5675,7 +5702,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5685,7 +5712,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-10T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -6358,8 +6385,8 @@
       "schedule": [
         {
           "start": "2026-12-17T17:30:00+08:00",
-          "end": "2026-12-17T20:30:00+08:00",
-          "duration_minutes": 180,
+          "end": "2026-12-17T18:30:00+08:00",
+          "duration_minutes": 60,
           "date": "2026-12-17",
           "label": null,
           "url": "https://luma.com/6py8zlah"
@@ -6388,12 +6415,12 @@
         "visibility",
         "workshop"
       ],
-      "notes": "精选。上海傍晚到晚上可直播。需要提前登录 Claude。主办方是 SaaS 增长工具公司，现场用自家产品。页面没提回放。",
+      "notes": "精选。上海傍晚到晚上可直播。需要提前登录 Claude。主办方是 SaaS 增长工具公司，现场用自家产品。页面没提回放。 结束时间按活动页更正为 18:30（页面日程写 3:50 pm IST 问答收尾）。",
       "missing": [
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-14T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "增长与 GTM"
@@ -7151,7 +7178,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7163,7 +7190,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "增长与 GTM",
         "AI 工作流与智能体"
@@ -7341,7 +7368,7 @@
       },
       "replay": {
         "channel": "报名者会后收到录像",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7350,7 +7377,7 @@
       ],
       "notes": "英国时间 12/16 10:30，上海傍晚可直播。主办方写明只面向企业内团队，代理和自由职业者请勿报名。",
       "missing": [],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -7527,7 +7554,7 @@
       },
       "replay": {
         "channel": "页面写参会者会拿到录像",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7538,7 +7565,7 @@
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-12-16T12:00:00+08:00",
+      "last_updated": "2026-12-17T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -7891,6 +7918,183 @@
       "topics": [
         "增长与 GTM",
         "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "lunar-strategy-4m-arr-gtm-playbook",
+      "title": "How we took Lunar Strategy to $4M ARR (GTM Playbook)",
+      "summary": "Lunar Strategy 两位 Managing Partner 的免费线上分享，讲这家代理商从 2019 年零客户做到 400 万美元 ARR、累计服务 400 多家客户背后的 GTM 体系：卖给谁、卖什么固定项目以及怎样定价，六个获客渠道（团队在 X 上发内容、SEO 和 AI 搜索、自家播客、活动、效果广告、从触发事件出发的外联），所有渠道怎样汇到同一个免费 20 分钟通话，以及客户成果怎样变成拿下下一个客户的案例、每个渠道看哪些指标。面向代理商和 B2B 服务公司的创始人、营销负责人和销售负责人，会后发书面 GTM playbook。",
+      "host": "Lunar Strategy",
+      "speakers": [
+        {
+          "name": "Shann Holmberg",
+          "title": "Managing Partner, Lunar Strategy"
+        },
+        {
+          "name": "Jack Haldorsson",
+          "title": "Managing Partner, Lunar Strategy"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2026-12-18T00:00:00+08:00",
+          "end": "2026-12-18T01:20:00+08:00",
+          "duration_minutes": 80,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://luma.com/gtm-playbook"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "活动页",
+          "url": "https://luma.com/gtm-playbook"
+        },
+        {
+          "type": "host",
+          "label": "举办方日历（Espressio）",
+          "url": "https://luma.com/espressio"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "需主办方审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm"
+      ],
+      "notes": "精选。巴黎时间 12/17 17:00–18:20。上海睡眠时段。页面未提录像，写明会后发书面 GTM playbook。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-17T12:00:00+08:00",
+      "topics": [
+        "增长与 GTM",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "alberts-list-personal-brand-ai-2027",
+      "title": "How to Build Your Personal Brand with AI in 2027",
+      "summary": "求职与副业社群 Albert's List 的免费线上 webinar，主讲人是社群创始人 Albert Qian。讲怎样把简历、LinkedIn、作品集和过往项目里的素材变成面向 2027 年的个人品牌体系，演示用 ComfyUI 等 AI 工作流把已有职业素材转成 LinkedIn 帖子、短视频脚本、内容点子和视觉素材。也讨论 AI 智能体接手起草、排期、改写时人的判断放在哪里，以及怎样建立不随工具更新过时的流程。面向在职、待业、自由职业、做顾问或副业的职场人，偏职业发展。",
+      "host": "Albert's List（Albert's Job Listings and Referrals）",
+      "speakers": [
+        {
+          "name": "Albert Qian",
+          "title": "Founder, Albert's List; product marketing manager"
+        }
+      ],
+      "format": "Webinar",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2027-01-07T07:00:00+08:00",
+          "end": "2027-01-07T08:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-07",
+          "label": null,
+          "url": "https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Eventbrite 活动页",
+          "url": "https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694"
+        },
+        {
+          "type": "register",
+          "label": "Zoom 报名页",
+          "url": "https://us02web.zoom.us/webinar/register/WN_o2cUbEDURReL01gOAaF2YA"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "aigc",
+        "content"
+      ],
+      "notes": "美西 1/6 3:00–4:00 PM PST。上海睡眠时段末。偏求职和职业发展。页面未提回放。",
+      "missing": [
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-17T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "内容策略"
+      ]
+    },
+    {
+      "id": "alberts-list-2-hours-to-freedom-personal-brand-ai",
+      "title": "2 Hours to Freedom: Build Your Personal Brand with AI",
+      "summary": "Albert's List 的两小时线上动手工作坊，用 AI 搭建个人品牌和个人网站、博客。先用 ChatGPT 找出自己的优势和解决的问题、写个人品牌陈述，再用简历和 LinkedIn 生成个人网站，讲搜索引擎和 AI 助手怎样发现职业信息，用 ChatGPT 选题并写出第一篇博客，最后用 Cloudflare 发布网站。面向求职者、转行者、自由职业者、顾问和创业者，不需要编程或网页设计背景。",
+      "host": "Albert's List（Albert's Job Listings and Referrals）",
+      "speakers": [],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-18T06:00:00+08:00",
+          "end": "2026-12-18T08:00:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-18",
+          "label": null,
+          "url": "https://www.eventbrite.com/e/2-hours-to-freedom-build-your-personal-brand-with-ai-tickets-2004751487666"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Eventbrite 活动与报名页",
+          "url": "https://www.eventbrite.com/e/2-hours-to-freedom-build-your-personal-brand-with-ai-tickets-2004751487666"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 30.65,
+        "currency": "USD",
+        "note": "Eventbrite 显示票价 0–30.65 美元"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "brand",
+        "content"
+      ],
+      "notes": "美西 12/17 2:00–4:00 PM PST。上海睡眠时段。付费。页面未写主讲人和直播平台，也未提回放。",
+      "missing": [
+        "speakers",
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-17T12:00:00+08:00",
+      "topics": [
+        "个人品牌",
+        "AI 搜索可见度"
       ]
     }
   ]
