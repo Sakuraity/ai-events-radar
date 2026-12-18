@@ -187,9 +187,13 @@ test("seed events are grouped with upcoming first at 2026-11-12 19:26 Shanghai",
     "nawaz-basha-content-mastery-founders",
     "buildclub-ai-upgrade-small-business",
     "tenacious-marketing-recommended-by-ai-2026-12",
+    "meet-manus-2-first-venture-asset",
     "lovable-tabby-builder-series-2026-12",
     "codify-your-brand-ai-builders-israel",
+    "lovable-2026-review-2027-goals-vibe-coding",
     "alberts-list-personal-brand-ai-2027",
+    "ai-magnet-2027-workshop-series",
+    "lovable-ship-it-weekend-2027-01",
     "intera-lovable-build-your-resolution",
     "lovable-build-your-best-year-virtual-buildathon",
     "designlab-figma-ai-brand-marketing",
@@ -242,10 +246,10 @@ test("topic counts use the fixed vocabulary", () => {
     "社媒运营": 10,
     "个人品牌": 12,
     "品牌叙事": 29,
-    "增长与 GTM": 28,
+    "增长与 GTM": 30,
     "AI 搜索可见度": 30,
-    "AI 工作流与智能体": 50,
-    "销售获客": 12,
+    "AI 工作流与智能体": 54,
+    "销售获客": 13,
     "视觉与视频制作": 16
   });
 });
@@ -267,7 +271,7 @@ test("content topic filter is any-match and combines with the other filters", ()
       .sort();
   const base = { when: "all", price: "all", replay: "all", format: "all", topics: [], q: "" };
 
-  assert.equal(ids(base).length, 124);
+  assert.equal(ids(base).length, 128);
   assert.deepEqual(ids({ ...base, topics: ["内容策略", "社媒运营"] }), [
     "a-mini-masterclass-for-brands-using-ai-for-content",
     "afp-office-hours-you-dont-need-50000-subscribers",
@@ -367,6 +371,7 @@ test("only the daytime-or-evening seed events skip the sleep badge", () => {
     "manus-marketing-webathon-2026-12",
     "manus-run-your-business-workshop",
     "meet-manus-2-dubai-online",
+    "meet-manus-2-first-venture-asset",
     "mia-2027-ai-growth-engine",
     "n8n-automatic-lunch-ep0-nod",
     "n8n-kanpur-online-meetup-series",

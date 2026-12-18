@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "last_updated": "2026-12-17T12:00:00+08:00",
+  "last_updated": "2026-12-18T12:00:00+08:00",
   "events": [
     {
       "id": "twosetai-workshops",
@@ -1910,7 +1910,7 @@
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-11-20T11:50:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "增长与 GTM"
@@ -2019,7 +2019,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -2031,7 +2031,7 @@
         "schedule.end",
         "replay.channel"
       ],
-      "last_updated": "2026-11-20T11:50:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "增长与 GTM"
@@ -2509,7 +2509,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -2522,7 +2522,7 @@
         "schedule.end",
         "replay.channel"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -2571,7 +2571,7 @@
       },
       "replay": {
         "channel": "系列页写明可获得录像",
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -2582,7 +2582,7 @@
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-12-17T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "品牌叙事"
@@ -3205,7 +3205,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -3215,7 +3215,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -3688,7 +3688,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -3698,7 +3698,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-07T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -3741,7 +3741,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -3753,7 +3753,7 @@
         "speakers",
         "replay.channel"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体"
       ]
@@ -4435,7 +4435,7 @@
       },
       "replay": {
         "channel": "报名者邮件（会后发录像）",
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -4446,7 +4446,7 @@
       "missing": [
         "platform"
       ],
-      "last_updated": "2026-12-01T11:50:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "视觉与视频制作",
         "AI 工作流与智能体"
@@ -4503,7 +4503,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "awaiting_replay",
+        "status": "no_replay",
         "url": null
       },
       "tags": [
@@ -4516,7 +4516,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-04T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "品牌叙事",
         "视觉与视频制作"
@@ -4816,6 +4816,11 @@
           "type": "host",
           "label": "Perrill",
           "url": "https://www.perrill.com/"
+        },
+        {
+          "type": "replay",
+          "label": "Zoom 回放",
+          "url": "https://perrill.zoom.us/rec/share/tSS8-OcxRB9uZmWVs2e7az0Vttcr84COvkmw7dYLS1nPjRVJckHleL9tERhbDpNw.lcOLIxkaHQQfQDnF"
         }
       ],
       "price": {
@@ -4826,8 +4831,8 @@
       },
       "replay": {
         "channel": "报名者会后邮件（Zoom 录像，报名者可见）",
-        "status": "awaiting_replay",
-        "url": null
+        "status": "replay_available",
+        "url": "https://perrill.zoom.us/rec/share/tSS8-OcxRB9uZmWVs2e7az0Vttcr84COvkmw7dYLS1nPjRVJckHleL9tERhbDpNw.lcOLIxkaHQQfQDnF"
       },
       "tags": [
         "visibility"
@@ -4838,7 +4843,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-07T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -5410,6 +5415,11 @@
           "type": "event",
           "label": "活动页",
           "url": "https://luma.com/khi0jsiz"
+        },
+        {
+          "type": "replay",
+          "label": "YouTube 回放",
+          "url": "https://youtu.be/Qr8EhOzISxI"
         }
       ],
       "price": {
@@ -5419,9 +5429,9 @@
         "note": "需主办方审批"
       },
       "replay": {
-        "channel": "报名者会后收到回放和提示词",
-        "status": "upcoming",
-        "url": null
+        "channel": "YouTube（MITO 会后公开回放）",
+        "status": "replay_available",
+        "url": "https://youtu.be/Qr8EhOzISxI"
       },
       "tags": [
         "aigc",
@@ -5430,7 +5440,7 @@
       ],
       "notes": "美西 12/17 11:00。页面写现场参加送免费 credits，来不了可以报名后收回放。主办方是产品公司，现场用 MITO 演示。睡眠时段。",
       "missing": [],
-      "last_updated": "2026-12-09T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "视觉与视频制作",
         "内容策略"
@@ -5983,7 +5993,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -5995,7 +6005,7 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-11T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "增长与 GTM"
@@ -6175,7 +6185,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -6187,7 +6197,7 @@
         "speakers",
         "replay.channel"
       ],
-      "last_updated": "2026-12-14T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "内容策略",
         "AI 工作流与智能体",
@@ -6407,7 +6417,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -6420,7 +6430,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-17T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度",
         "增长与 GTM"
@@ -6468,7 +6478,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -6478,7 +6488,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-14T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 搜索可见度"
       ]
@@ -6998,7 +7008,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7010,7 +7020,7 @@
         "speakers",
         "replay.channel"
       ],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "视觉与视频制作"
       ]
@@ -7062,7 +7072,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7072,7 +7082,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-15T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "品牌叙事"
       ]
@@ -7435,7 +7445,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7447,7 +7457,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-16T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "增长与 GTM"
       ]
@@ -7608,7 +7618,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7619,7 +7629,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-16T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "个人品牌",
         "内容策略"
@@ -7671,7 +7681,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7684,7 +7694,7 @@
         "speakers.title",
         "replay.channel"
       ],
-      "last_updated": "2026-12-16T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "AI 工作流与智能体",
         "销售获客",
@@ -7967,7 +7977,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -7978,7 +7988,7 @@
       "missing": [
         "replay.channel"
       ],
-      "last_updated": "2026-12-17T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "增长与 GTM",
         "内容策略"
@@ -8078,7 +8088,7 @@
       },
       "replay": {
         "channel": null,
-        "status": "upcoming",
+        "status": "awaiting_replay",
         "url": null
       },
       "tags": [
@@ -8091,10 +8101,297 @@
         "platform",
         "replay.channel"
       ],
-      "last_updated": "2026-12-17T12:00:00+08:00",
+      "last_updated": "2026-12-18T12:00:00+08:00",
       "topics": [
         "个人品牌",
         "AI 搜索可见度"
+      ]
+    },
+    {
+      "id": "lovable-ship-it-weekend-2027-01",
+      "title": "Ship It Weekend: Build an App with Lovable",
+      "summary": "Lovable 社区组织的 24 小时线上黑客松，零代码也能用自然语言让 Lovable 搭出可发布应用。周五开场揭晓主题并开通免费 Lovable Pro 账号与 100 credits，周六自主搭建并有两场 30 分钟答疑，周六晚提交进入公开投票，周日 Top 10 面向评委做 3 分钟路演和 2 分钟问答角逐前三名。适合想周末从零做出并上线一个完整 AI 应用的非技术创作者和产品人。",
+      "host": "Pedro Costa（Lovable Community）",
+      "speakers": [
+        {
+          "name": "Pedro Costa",
+          "title": null
+        }
+      ],
+      "format": "Hackathon",
+      "platform": "Google Meet",
+      "schedule": [
+        {
+          "start": "2027-01-09T01:00:00+08:00",
+          "end": "2027-01-11T03:00:00+08:00",
+          "duration_minutes": null,
+          "date": "2027-01-09",
+          "label": "1/9 01:00 开场揭题，周六自主搭建（19:00 与次日 00:00 答疑），1/11 01:00 决赛路演",
+          "url": "https://luma.com/xddz83f6"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Luma 活动与报名页",
+          "url": "https://luma.com/xddz83f6"
+        },
+        {
+          "type": "host",
+          "label": "Lovable Community Events",
+          "url": "https://community.lovable.app/events"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "aigc",
+        "workshop"
+      ],
+      "notes": "精选。美东 2027/1/8 12:00 PM 至 1/10 2:00 PM（17:00 UTC 开场、1/10 17:00 UTC 决赛）。开场与决赛在上海睡眠时段，周六搭建按自己节奏完成。所有参与者赠送 Lovable Pro 与 100 credits；页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-18T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "meet-manus-2-first-venture-asset",
+      "title": "Meet Manus 2.0 | Turning an Idea into a First Venture Asset",
+      "summary": "两小时线上动手工作坊，围绕一个真实商业想法，现场用 Manus 2.0 做出第一份可展示的创业资产。流程包括用价值主张画布梳理问题与客户、用蓝海思路避开红海、用基于 Manus 搭建的 Diamond Grader 给想法打分，再以 Manus 2.0 为副驾产出一页项目简报、落地页或可点击原型并获取现场反馈。适合准创始人、做副业的职场人和准备启动新项目的人。",
+      "host": "Cyrille C. Catel",
+      "speakers": [
+        {
+          "name": "Cyrille C. Catel",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": null,
+      "schedule": [
+        {
+          "start": "2026-12-22T22:30:00+08:00",
+          "end": "2026-12-23T00:30:00+08:00",
+          "duration_minutes": 120,
+          "date": "2026-12-22",
+          "label": null,
+          "url": "https://luma.com/rk8mted8"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Luma 活动与购票页",
+          "url": "https://luma.com/rk8mted8"
+        }
+      ],
+      "price": {
+        "type": "paid",
+        "amount": 240,
+        "currency": "AED",
+        "note": "Luma 票价 AED 240.00"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "gtm",
+        "workshop"
+      ],
+      "notes": "迪拜时间 12/22 18:30–20:30 GMT+4，上海晚间开场至次日 00:30。需自备 Manus 账号（免费版可用）。页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "platform",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-18T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "增长与 GTM"
+      ]
+    },
+    {
+      "id": "lovable-2026-review-2027-goals-vibe-coding",
+      "title": "2026 Year in Review → 2027 Business Goals: Beginner Vibe Coding with Lovable",
+      "summary": "面向零基础创业者的两小时半线上 Lovable 动手工作坊，用自然语言把年度复盘和新年业务规划做成实用网页工具。内容涵盖 Lovable 快速入门、引导式梳理 2026 关键收获、搭建一页式年度回顾页，以及生成 2027 业务目标与月度复盘面板，并配合 Zoom 分组讨论交流。适合非技术背景的小企业主与独立创业者。",
+      "host": "Kerry McKenzie",
+      "speakers": [
+        {
+          "name": "Kerry McKenzie",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2026-12-29T00:30:00+08:00",
+          "end": "2026-12-29T03:00:00+08:00",
+          "duration_minutes": 150,
+          "date": "2026-12-29",
+          "label": null,
+          "url": "https://luma.com/nq77vkwq"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "Luma 活动与报名页",
+          "url": "https://luma.com/nq77vkwq"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": "免费需审批"
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "workshop"
+      ],
+      "notes": "美东 12/28 11:30 AM–2:00 PM EST，上海睡眠时段。主要面向加拿大青年与女性创业者，免费需主办方审批；页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-18T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体"
+      ]
+    },
+    {
+      "id": "ai-magnet-2027-workshop-series",
+      "title": "AI Magnet 2027 Workshop Series",
+      "summary": "Web Strategy Plus 与 AI Magnet Community Hub 推出的 2027 年度月度线上工作坊系列，共 12 场实战课，覆盖 AI 助手搭建、AI 销售心理学、AI 获客流水线、AI 营销部门、AI 搜索可见度与无代码建站。首场「Build Your AI Workforce」由 Michelle Hummel 带队，现场围绕每周重复任务定义第一个 AI 角色、写指令并设定人工复核节点。适合中小企业主、营销与增长从业者。",
+      "host": "Web Strategy Plus / AI Magnet Community Hub",
+      "speakers": [
+        {
+          "name": "Michelle Hummel",
+          "title": null
+        }
+      ],
+      "format": "Workshop",
+      "platform": "Zoom",
+      "schedule": [
+        {
+          "start": "2027-01-08T02:00:00+08:00",
+          "end": "2027-01-08T03:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-01-08",
+          "label": "Workshop 1: Build Your AI Workforce",
+          "url": "https://us06web.zoom.us/meeting/register/PIJUnnWZRCqcPkA7EOPFyA"
+        },
+        {
+          "start": "2027-02-05T02:00:00+08:00",
+          "end": "2027-02-05T03:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-02-05",
+          "label": "Workshop 2: Psychology of AI-Powered Selling",
+          "url": "https://us06web.zoom.us/meeting/register/xgVwk_52RCevXq4RtJvo2w"
+        },
+        {
+          "start": "2027-03-05T02:00:00+08:00",
+          "end": "2027-03-05T03:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-03-05",
+          "label": "Workshop 3: Build an AI Sales Machine",
+          "url": "https://us06web.zoom.us/meeting/register/lYnZ-rgET26N6daU32PkmA"
+        },
+        {
+          "start": "2027-04-02T01:00:00+08:00",
+          "end": "2027-04-02T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-04-02",
+          "label": "Workshop 4: Build Your AI Marketing Department",
+          "url": "https://us06web.zoom.us/meeting/register/6AtqNdCSR2qtZ4N8Qzckag"
+        },
+        {
+          "start": "2027-05-07T01:00:00+08:00",
+          "end": "2027-05-07T02:00:00+08:00",
+          "duration_minutes": 60,
+          "date": "2027-05-07",
+          "label": "Workshop 5: Get Discovered by AI Search",
+          "url": "https://us06web.zoom.us/meeting/register/M24uDhfWRQ2DEYixXeT6OQ"
+        }
+      ],
+      "links": [
+        {
+          "type": "event",
+          "label": "系列活动主页",
+          "url": "https://webstrategyplus.com/events/ai-magnet-2027"
+        },
+        {
+          "type": "register",
+          "label": "第 1 场 Zoom 报名页",
+          "url": "https://us06web.zoom.us/meeting/register/PIJUnnWZRCqcPkA7EOPFyA"
+        },
+        {
+          "type": "register",
+          "label": "第 2 场 Zoom 报名页",
+          "url": "https://us06web.zoom.us/meeting/register/xgVwk_52RCevXq4RtJvo2w"
+        },
+        {
+          "type": "register",
+          "label": "第 3 场 Zoom 报名页",
+          "url": "https://us06web.zoom.us/meeting/register/lYnZ-rgET26N6daU32PkmA"
+        },
+        {
+          "type": "register",
+          "label": "第 4 场 Zoom 报名页",
+          "url": "https://us06web.zoom.us/meeting/register/6AtqNdCSR2qtZ4N8Qzckag"
+        },
+        {
+          "type": "register",
+          "label": "第 5 场 Zoom 报名页",
+          "url": "https://us06web.zoom.us/meeting/register/M24uDhfWRQ2DEYixXeT6OQ"
+        }
+      ],
+      "price": {
+        "type": "free",
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "replay": {
+        "channel": null,
+        "status": "upcoming",
+        "url": null
+      },
+      "tags": [
+        "growth",
+        "gtm",
+        "workshop"
+      ],
+      "notes": "全年 12 场月度系列，美东每月首个周四 1:00–2:00 PM ET（上海次日 02:00–03:00，夏令时 01:00–02:00），上海睡眠时段。此处列出前 5 场已放出的 Zoom 报名场次；页面未提回放。",
+      "missing": [
+        "speakers.title",
+        "replay.channel"
+      ],
+      "last_updated": "2026-12-18T12:00:00+08:00",
+      "topics": [
+        "AI 工作流与智能体",
+        "销售获客",
+        "增长与 GTM"
       ]
     }
   ]

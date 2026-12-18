@@ -23,11 +23,13 @@ import {
 
 const SEED_TITLES = [
   "2 Hours to Freedom: Build Your Personal Brand with AI",
+  "2026 Year in Review → 2027 Business Goals: Beginner Vibe Coding with Lovable",
   "2027 Marketing Readiness Workshop",
   "5 Steps to Make AI Search a Revenue Channel | Live Online Workshop",
   "A Mini-Masterclass for Brands Using AI for Content",
   "AEO Lunch & Learn: Get Your Tech Company Discovered in AI Search | US Edition",
   "AI Helps Everyone Argue Faster. Now What?（Fireside & Firefights: AI Edition）",
+  "AI Magnet 2027 Workshop Series",
   "AI SEO & GEO Online Summit | January 27, 2027",
   "AI Slop vs Brand Gold: Protecting What Makes Your Brand Unique",
   "AI Video for Brand & Marketing",
@@ -99,6 +101,7 @@ const SEED_TITLES = [
   "Make a Month of Content in 60 Minutes: AI Images, Video & Ads, Live",
   "Meet Manus 2.0 | Dubai | Online",
   "Meet Manus 2.0 | FRANÇAIS | Session en Ligne",
+  "Meet Manus 2.0 | Turning an Idea into a First Venture Asset",
   "Midjourney Office Hours（David Holz）",
   "More Pipeline, Less Budget: 5 Practical AI Tactics for B2B Growth",
   "Notion Labs UAE: Build, Ask & Learn (online)",
@@ -114,6 +117,7 @@ const SEED_TITLES = [
   "Roundtable around AEO - \"Your Buyer Asked ChatGPT, Claude, Gemini. It Named Your Competitor.\"",
   "Run Your Business with Manus",
   "SEJ Live: Headed into 2027 – Your AI Search Strategy for What's Next",
+  "Ship It Weekend: Build an App with Lovable",
   "Sparks: Make AI Sound Like You (w/ The AI Collective)",
   "Stand out on LinkedIn: Personal branding in the age of AI",
   "Stop Being the Middleman: Become the Marketer-in-the-Loop.",
@@ -212,10 +216,10 @@ test("schema keys stay aligned with the validator", () => {
   assert.equal(EVENT_KEYS.includes("urls"), false);
 });
 
-test("seed file is public-safe schema v2 and matches the 124 source titles", () => {
+test("seed file is public-safe schema v2 and matches the 128 source titles", () => {
   assert.deepEqual(validateEvents(data), []);
   assert.equal(data.schema_version, 2);
-  assert.equal(data.events.length, 124);
+  assert.equal(data.events.length, 128);
   assert.deepEqual(
     data.events.map((event) => event.title).sort(),
     [...SEED_TITLES].sort(),
